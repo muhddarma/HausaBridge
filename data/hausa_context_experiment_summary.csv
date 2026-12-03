@@ -1,0 +1,4 @@
+condition,total,extractable,omitted,fused,uncertain,extraction_rate,omission_rate,conditional_score,end_to_end_score
+A_baseline,5,5,0,0,0,100.0,0.0,10.0,10.0
+B_short_context,5,3,1,0,1,60.0,20.0,0.0,0.0
+C_situational_context,5,0,4,1,0,0.0,80.0,,0.0
