@@ -1,65 +1,342 @@
-## Expanded Semantic Evaluation Dataset
+# HausaBridge Dataset Documentation
+
+## Overview
+
+The HausaBridge development dataset is a collection of Hausa proverbs and contemporary figurative expressions designed to investigate the capabilities and limitations of Hausa–English neural machine translation.
+
+The dataset focuses on the preservation of intended meaning rather than literal word-for-word translation alone.
+
+It is currently an exploratory development resource, not an independently validated benchmark.
+
+## Dataset Objectives
+
+- Document Hausa figurative expressions.
+- Preserve intended cultural and figurative meanings.
+- Identify translation errors in pretrained multilingual models.
+- Compare human evaluation with automatic evaluation metrics.
+- Support future research into Hausa machine translation.
+
+## Dataset Development History
+
+| Date | Research stage | Expressions |
+|---|---|---:|
+| November 30, 2026 | Initial proverb development dataset | 8 |
+| December 1, 2026 | Automatic evaluation of initial dataset | 8 |
+| December 2, 2026 | Semantic evaluation and dataset expansion | 20 |
+| December 3, 2026 | Context-assisted translation pilot | 5 selected existing expressions |
+
+The context-assisted experiment generated 15 translation outputs from five existing expressions. These outputs do not increase the main development dataset size.
+
+## Current Development Dataset
+
+| Category | Count |
+|---|---:|
+| Hausa proverbs | 14 |
+| Contemporary figurative expressions | 6 |
+| Total expressions | 20 |
+
+The contemporary expressions explore modern themes such as technology, productivity, knowledge and personal responsibility. They are not claimed to be established traditional proverbs.
+
+## Available Dataset Files
+
+### 1. Initial Development Dataset
+
+**File:** `hausa_proverbs_development.csv`
+
+Contains eight Hausa proverbs, English reference meanings, baseline model translations and human ratings.
+
+**Dimensions:** 8 rows × 5 columns.
+
+### 2. Evaluated Development Dataset
+
+**File:** `hausa_proverbs_evaluated.csv`
+
+Extends the initial dataset with sentence-level BLEU, chrF and normalized human scores.
+
+**Dimensions:** 8 rows × 8 columns.
+
+### 3. Expanded Semantic Development Dataset
 
 **File:** `hausa_proverbs_semantic_development.csv`
 
-**Date:** December 2, 2026
+Contains 20 expressions with automatic evaluation metrics, semantic similarity scores and additional linguistic and annotation metadata where available.
 
-### Dataset Overview
+**Dimensions:** 20 rows × 15 columns.
 
-The expanded HausaBridge development dataset contains 20 Hausa figurative expressions and 15 data columns.
+Some optional metadata is missing for earlier expressions because it was not collected during the initial dataset development stage. Missing metadata has not been fabricated.
 
-- 14 proverb-labelled expressions.
-- 6 contemporary technology-related figurative expressions.
-- English figurative reference translations.
-- Literal English translations where available.
-- NLLB baseline translations.
-- Human evaluation ratings and annotation history where available.
-- BLEU, chrF, and MiniLM semantic similarity scores.
+### 4. Raw Context-Assisted Experiment
 
-### Models
+**File:** `hausa_context_experiment_raw.csv`
 
-- Translation: `facebook/nllb-200-distilled-600M`
-- Semantic evaluation: `sentence-transformers/all-MiniLM-L6-v2`
+Contains the original model inputs and outputs from the three-condition contextual translation experiment.
 
-### Human Evaluation Results
+**Dimensions:** 15 rows × 4 columns.
 
-| Rating | Count | Percentage |
+### 5. Annotated Context-Assisted Experiment
+
+**File:** `hausa_context_experiment_annotated.csv`
+
+Contains raw translations, initial annotations, reviewed annotations, extraction classifications, extracted translations, English reference meanings and end-to-end evaluation ratings.
+
+### 6. Context Experiment Summary
+
+**File:** `hausa_context_experiment_summary.csv`
+
+Contains aggregate evaluation statistics for the baseline, short-context and situational-context conditions.
+
+**Dimensions:** 3 rows × 10 columns.
+
+### 7. Context Experiment Paired Comparison
+
+**File:** `hausa_context_experiment_paired.csv`
+
+Contains expression-level comparisons between the baseline and context-assisted conditions.
+
+The five selected expressions are represented as rows, with condition ratings and changes from baseline.
+
+## Dataset Collection Methodology
+
+Expressions and intended meanings were contributed or reviewed by a native Hausa speaker.
+
+English references aim to communicate intended figurative meanings rather than requiring strictly literal translations.
+
+AI assistance was used for experimental design, annotation review, code development and documentation.
+
+The expressions were selected for exploratory research rather than through representative random sampling.
+
+Independent verification of the provenance and traditional status of all expressions remains future work.
+
+## Dataset Column Descriptions
+
+| Column | Description |
+|---|---|
+| hausa | Original Hausa expression |
+| english_reference | Intended English meaning |
+| literal_translation | Literal English rendering, where available |
+| category | Expression category |
+| theme | Linguistic or conceptual theme |
+| baseline_translation | Original pretrained model translation |
+| human_rating | Reviewed human evaluation rating |
+| initial_human_rating | Human rating before review, where recorded |
+| annotation_reason | Explanation of reviewed annotation |
+| initial_annotation_reason | Original annotation explanation, where recorded |
+| annotation_method | Method used to produce annotations |
+| human_score_percent | Human rating normalized to a percentage |
+| bleu | Sentence-level BLEU score |
+| chrf | Sentence-level chrF score |
+| semantic_similarity | Cosine similarity between English prediction and reference embeddings |
+
+Not every dataset version contains every column.
+
+## Human Annotation Guidelines
+
+The following rubric is used to evaluate the preservation of intended meaning.
+
+| Rating | Classification | Description |
+|---|---|---|
+| 0 | Incorrect | Intended meaning is not adequately preserved |
+| 1 | Partially correct | Some important meaning is preserved, but significant information is missing or distorted |
+| 2 | Correct | Intended meaning is adequately preserved |
+
+A literal translation may receive a correct rating if it successfully communicates the intended figurative meaning.
+
+Annotations are currently based on one native Hausa speaker with AI-assisted review.
+
+## Weighted Human Evaluation
+
+The weighted human score is calculated as:
+
+Weighted human score = Sum of human ratings / Maximum possible human score × 100
+
+The maximum possible human score is twice the number of evaluated expressions.
+
+This metric is not equivalent to the fully correct translation rate.
+
+## Initial Eight-Expression Dataset Results
+
+| Human rating | Count |
+|---|---:|
+| Correct | 0 |
+| Partially correct | 4 |
+| Incorrect | 4 |
+
+**Weighted human score:** 25.00%
+
+### Automatic Evaluation
+
+| Metric | Score |
+|---|---:|
+| Corpus BLEU | 0.88 |
+| Corpus chrF | 14.02 |
+| Mean sentence BLEU | 3.32 |
+| Mean sentence chrF | 14.63 |
+
+### Correlation with Human Ratings
+
+| Metric | Pearson | Spearman |
 |---|---:|---:|
-| Incorrect (0) | 7 | 35% |
-| Partially correct (1) | 7 | 35% |
-| Fully correct (2) | 6 | 30% |
+| BLEU | 0.1302 | -0.1646 |
+| chrF | 0.0002 | 0.0000 |
+| MiniLM semantic similarity | -0.4793 | -0.4364 |
 
-Overall weighted human evaluation score: **47.50%**
+The initial sample demonstrated limited agreement between automatic evaluation metrics and human judgments.
 
-Fully correct translation rate: **30.00%**
+## Expanded 20-Expression Dataset Results
 
-### Automated Evaluation Results
+| Human rating | Count |
+|---|---:|
+| Correct | 6 |
+| Partially correct | 7 |
+| Incorrect | 7 |
+| Total | 20 |
 
-| Metric | Mean score | Pearson | Spearman |
+**Weighted human score:** 47.50%
+
+**Fully correct translation rate:** 30.00%
+
+### Mean Automatic Evaluation Scores
+
+| Metric | Mean |
+|---|---:|
+| Sentence BLEU | 4.2053 |
+| Sentence chrF | 15.7428 |
+| Semantic cosine similarity | 0.2624 |
+
+### Category-Level Evaluation
+
+| Category | Expressions | Weighted human score |
+|---|---:|---:|
+| Hausa proverbs | 14 | 28.57% |
+| Contemporary figurative expressions | 6 | 91.67% |
+
+### Correlation with Human Ratings
+
+| Metric | Pearson | Spearman |
+|---|---:|---:|
+| BLEU | 0.0282 | 0.0594 |
+| chrF | 0.5412 | 0.5333 |
+| MiniLM semantic similarity | 0.0982 | 0.0973 |
+
+These results are exploratory and should not be interpreted as definitive estimates of metric reliability.
+
+## Context-Assisted Translation Dataset
+
+Five expressions with previously unsuccessful baseline translations were selected for a pilot experiment.
+
+Three conditions were evaluated:
+
+- A: Baseline translation.
+- B: Short contextual phrase followed by the proverb.
+- C: Situational sentence followed by the proverb.
+
+The experiment generated 15 outputs.
+
+### Extraction Classification
+
+| Status | Description |
+|---|---|
+| Extractable | An identifiable proverb translation is present |
+| Omitted | No identifiable proverb translation is present |
+| Fused | Context and proverb cannot be reliably separated |
+| Uncertain | Correspondence between source proverb and generated text cannot be confidently established |
+
+Extraction failures are assigned missing proverb-only human ratings and zero end-to-end ratings.
+
+### Additional Experimental Columns
+
+| Column | Description |
+|---|---|
+| condition | Experimental translation condition |
+| input_text | Complete model input |
+| raw_translation | Unmodified model output |
+| initial_extraction_status | Extraction status before review |
+| extraction_status | Reviewed extraction status |
+| extracted_translation | Identifiable proverb translation |
+| end_to_end_rating | Human rating with extraction failures counted as zero |
+| historical_human_rating | Previous rating from the development dataset |
+
+### Context Experiment Results
+
+| Metric | Baseline | Short context | Situational context |
 |---|---:|---:|---:|
-| Sentence BLEU | 4.2053 | 0.0282 | 0.0594 |
-| Sentence chrF | 15.7428 | 0.5412 | 0.5333 |
-| MiniLM similarity | 0.2624 | 0.0982 | 0.0973 |
+| Extractable | 5 | 3 | 0 |
+| Omitted | 0 | 1 | 4 |
+| Fused | 0 | 0 | 1 |
+| Uncertain | 0 | 1 | 0 |
+| Extraction rate | 100% | 60% | 0% |
+| Omission rate | 0% | 20% | 80% |
+| Conditional weighted score | 10% | 0% | Undefined |
+| End-to-end weighted score | 10% | 0% | 0% |
 
-chrF demonstrated the strongest observed positive association with human judgments in the combined dataset and both expression categories.
+Neither contextual condition improved the end-to-end score of any selected expression.
 
-### Data Quality
+Original and reviewed annotations are preserved to document the evaluation process.
 
-- Total expressions: 20
-- Duplicate Hausa expressions: 0
-- Missing required evaluation values: 0
-- All human ratings conform to the 0–2 annotation rubric.
+One regenerated baseline translation received a different human rating from its historical annotation despite having identical translation text. This difference is retained for transparency.
 
-### Research Limitations
+## Dataset Quality Control
 
-This is an exploratory development dataset rather than an independent test benchmark.
+Quality-control procedures include:
 
-Expressions were non-randomly selected, and human annotations were approved by one native Hausa speaker with AI-assisted review. Initial and revised annotations are retained where available.
+- Duplicate expression detection.
+- Required-field missing-value checks.
+- Human-rating validity checks.
+- Experimental condition validation.
+- Duplicate experimental pair detection.
+- Verification that extracted translations occur in the original model outputs.
+- Preservation of raw translation outputs.
+- Preservation of initial and reviewed annotations where available.
+- UTF-8 encoding for Hausa orthographic characters.
 
-Some historical metadata is missing because additional annotation fields were introduced during dataset expansion. Missing historical information has not been fabricated.
+Missing optional metadata and undefined conditional scores are retained where appropriate.
 
-The traditional provenance of proverb-labelled expressions has not been independently verified. Contemporary expressions are classified separately.
+## Dataset Splitting and Data Leakage
 
-The small sample size, unequal category sizes, and use of a single figurative reference per expression limit the generalizability of the findings.
+The current 20-expression dataset is a development dataset.
 
-Future work will focus on larger representative datasets, independent human annotators, multiple reference translations, and improved figurative translation methods.
+Because the expressions have already been examined during model evaluation and experimental design, they should not be presented as an untouched independent test set.
+
+Future research will require separately collected training, validation and test datasets, with checks for duplicate and near-duplicate expressions.
+
+## Dataset Limitations
+
+- Small development sample.
+- Non-random expression selection.
+- Single native-speaker annotator.
+- AI-assisted and non-blinded annotation.
+- No independent inter-annotator agreement measurements.
+- Limited English reference meanings.
+- Incomplete optional metadata for earlier expressions.
+- Unverified provenance for some expressions.
+- Limited model diversity.
+- Selection bias and floor effects in the contextual translation experiment.
+- No independent test set or formal statistical significance testing.
+
+## Responsible Use
+
+This dataset is intended for educational and exploratory research into Hausa natural language processing.
+
+It should not be treated as a definitive representation of Hausa cultural knowledge or as an independently validated translation benchmark.
+
+Researchers should consider linguistic diversity, cultural context, alternative interpretations and dataset provenance when using these expressions.
+
+Dataset redistribution rights require further review. Third-party model outputs and resources remain subject to applicable terms.
+
+## Versioning Policy
+
+Earlier dataset files are preserved to maintain a transparent research history.
+
+New dataset versions are stored separately rather than overwriting previous experimental datasets.
+
+Current dataset statistics are updated as the development dataset expands, while historical experimental results remain documented.
+
+---
+
+**Dataset development started:** November 30, 2026
+
+**Last update:** December 3, 2026
+
+**Current development dataset size:** 20 expressions
+
+**Status:** Exploratory development dataset.
