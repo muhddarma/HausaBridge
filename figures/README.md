@@ -1,4 +1,52 @@
-# Research Figures
+# HausaBridge Research Figures
 
-Visualizations generated during HausaBridge
-research experiments.
+## Overview
+
+This directory contains visualizations generated during HausaBridge research experiments.
+
+The figures support the interpretation and documentation of experimental results involving Hausa natural language processing, machine translation and figurative language evaluation.
+
+## Available Figures
+
+### Context-Assisted Translation Completeness
+
+**Date:** December 3, 2026
+
+**File:** `context_translation_completeness.png`
+
+![Context-Assisted Translation Completeness](context_translation_completeness.png)
+
+This stacked bar chart compares proverb translation completeness across three experimental conditions:
+
+- Baseline translation.
+- Short-context translation.
+- Situational-context translation.
+
+Each condition contains five expressions.
+
+| Extraction status | Baseline | Short context | Situational context |
+|---|---:|---:|---:|
+| Extractable | 5 | 3 | 0 |
+| Omitted | 0 | 1 | 4 |
+| Fused | 0 | 0 | 1 |
+| Uncertain | 0 | 1 | 0 |
+
+The results indicate that the tested contextual augmentation methods were associated with reduced proverb extraction success in this pilot experiment.
+
+The findings are limited to the selected development examples and should not be generalized to all Hausa expressions.
+
+**Source notebook:** [Context-Assisted Translation](../notebooks/05_context_assisted_translation.ipynb)
+
+**Source data:** [Experimental Summary](../data/hausa_context_experiment_summary.csv)
+
+## Visualization Policy
+
+Research visualizations are generated from experimental data using Python and Matplotlib.
+
+Figures should preserve the original experimental results, use clearly labeled axes and include appropriate explanations of limitations.
+
+Future figures will be added to this directory as the research progresses.
+
+---
+
+**Last updated:** December 3, 2026
