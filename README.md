@@ -65,3 +65,5 @@ The experiment is exploratory and limited by its small, deliberately selected de
 ![Translation Completeness](figures/context_translation_completeness.png)
 
 **Experiment notebook:** [Context-Assisted Translation](notebooks/05_context_assisted_translation.ipynb)
+
+![Translation Completeness](figures/context_translation_completeness.png)
