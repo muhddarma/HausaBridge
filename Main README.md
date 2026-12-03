@@ -1,0 +1,537 @@
+# HausaBridge
+
+### Investigating Hausa–English Neural Machine Translation and Figurative Language Understanding
+
+## Project Overview
+
+HausaBridge is an independent artificial intelligence and natural language processing (NLP) research project investigating the capabilities and limitations of neural machine translation systems for the Hausa language.
+
+The project focuses particularly on Hausa proverbs, idiomatic expressions, figurative language and culturally dependent meanings that may not be adequately preserved by conventional machine translation systems.
+
+HausaBridge combines computational experiments, native-speaker linguistic knowledge, human evaluation and automatic evaluation metrics to investigate these challenges.
+
+## Research Motivation
+
+As a native Hausa speaker, I recognize the importance of language in preserving cultural identity, traditional knowledge and communication.
+
+Hausa proverbs often convey meanings that extend beyond their literal words. Although modern multilingual translation models can translate ordinary sentences, they may struggle to preserve the cultural and figurative meanings of traditional expressions.
+
+This project is motivated by my interest in artificial intelligence, low-resource language processing and the development of more inclusive language technologies for African languages.
+
+## Research Objectives
+
+- Investigate the performance of pretrained Hausa–English translation models.
+- Identify common errors in figurative and culturally dependent translations.
+- Develop a structured Hausa figurative-language development dataset.
+- Explore tokenization, embeddings and transformer attention mechanisms.
+- Compare automatic translation evaluation metrics with native-speaker judgments.
+- Investigate semantic similarity as a translation evaluation method.
+- Explore contextual augmentation and future fine-tuning approaches.
+- Contribute to the development of inclusive African language technologies.
+
+## Technologies and Tools
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming and experimental implementation |
+| PyTorch | Deep learning and tensor operations |
+| Hugging Face Transformers | Pretrained language models |
+| NLLB-200 | Hausa–English neural machine translation |
+| SentencePiece | Subword tokenization |
+| Pandas | Dataset preparation and analysis |
+| Matplotlib | Research visualization |
+| SacreBLEU | BLEU and chrF evaluation |
+| Sentence Transformers | Semantic similarity evaluation |
+| SciPy | Statistical correlation analysis |
+| Scikit-learn | Dataset splitting |
+| Google Colab | Experimental computing environment |
+| GitHub | Version control and research documentation |
+
+## Research Model
+
+The primary translation model used in HausaBridge is:
+
+`facebook/nllb-200-distilled-600M`
+
+The model supports multilingual translation, including Hausa and English.
+
+| Language | Model language code |
+|---|---|
+| Hausa | `hau_Latn` |
+| English | `eng_Latn` |
+
+The model is used for pretrained inference in the experiments completed so far. No fine-tuning of its parameters has yet been performed.
+
+---
+
+## Research Progress
+
+### Day 1 — Baseline Translation Evaluation
+
+**Date:** November 29, 2026
+
+The initial experiment investigated the ability of NLLB-200 to translate ordinary Hausa sentences and figurative expressions into English.
+
+A total of 13 expressions were evaluated using a preliminary human-rating rubric.
+
+| Category | Result |
+|---|---:|
+| Total expressions | 13 |
+| Correct translations | 5 |
+| Partially correct translations | 4 |
+| Incorrect translations | 4 |
+| Overall weighted human score | 53.85% |
+| Ordinary sentence weighted score | 85.71% |
+| Proverb weighted score | 16.67% |
+
+The preliminary results indicated that the model performed better on ordinary sentences than on the selected proverbs.
+
+These initial ratings were exploratory and included AI-assisted judgments.
+
+**Example:**
+
+- Hausa: Mahaƙurci, wadaci.
+- Model translation: He is patient, he is a man of integrity.
+- Intended meaning: A patient person eventually prospers.
+
+The model preserved the concept of patience but failed to communicate the intended relationship between patience and prosperity.
+
+**Notebook:** [Baseline Translation](notebooks/01_baseline_translation.ipynb)
+
+---
+
+### Day 2 — Tokenization, Embeddings and Dataset Development
+
+**Date:** November 30, 2026
+
+This stage investigated how Hausa and English text is represented numerically inside the translation model.
+
+#### Tokenization Analysis
+
+Five Hausa–English sentence pairs were compared.
+
+| Metric | Hausa | English |
+|---|---:|---:|
+| Total tokens | 31 | 34 |
+| Average tokens per sentence | 6.2 | 6.8 |
+
+The selected Hausa sentences required approximately 8.82% fewer tokens than their English counterparts.
+
+This observation applies only to the small sample and does not establish a general tokenization advantage for Hausa.
+
+#### Embedding Analysis
+
+The model's input embedding dimension was identified as 1,024.
+
+Cosine similarity was used to explore relationships between selected Hausa word embeddings.
+
+| Word pair | Cosine similarity |
+|---|---:|
+| karatu — ilimi | 0.3123 |
+| karatu — abinci | 0.1957 |
+| karatu — makaranta | 0.3356 |
+
+The selected education-related words showed greater similarity to karatu than the unrelated comparison word abinci.
+
+These results provide preliminary observations about the model's raw input embeddings rather than proof of linguistic understanding.
+
+#### Dataset Development
+
+An initial structured dataset containing eight Hausa proverbs was created.
+
+| Human evaluation category | Count |
+|---|---:|
+| Correct | 0 |
+| Partially correct | 4 |
+| Incorrect | 4 |
+| Total | 8 |
+| Weighted human score | 25.00% |
+
+**Notebook:** [Tokenization and Dataset Development](notebooks/02_tokenization_and_dataset.ipynb)
+
+**Dataset:** [Initial Development Dataset](data/hausa_proverbs_development.csv)
+
+---
+
+### Day 3 — Transformer Architecture and Translation Evaluation
+
+**Date:** December 1, 2026
+
+This stage investigated transformer architecture, attention mechanisms and automatic translation evaluation.
+
+#### Model Architecture
+
+| Architectural component | Value |
+|---|---:|
+| Model parameters | 615,073,792 |
+| Vocabulary size | 256,206 |
+| Hidden dimension | 1,024 |
+| Encoder layers | 12 |
+| Decoder layers | 12 |
+| Attention heads per attention module | 16 |
+| Attention head dimension | 64 |
+| Feed-forward dimension | 4,096 |
+
+#### Attention Analysis
+
+Encoder self-attention was examined using the Hausa sentence:
+
+Ina son karatu.
+
+Attention matrices were visualized and compared between the first and final encoder layers.
+
+The end-of-sequence token received the largest average incoming attention weight in both examined layers.
+
+| Layer | Average incoming attention to end-of-sequence token |
+|---|---:|
+| First encoder layer | 38.34% |
+| Final encoder layer | 55.88% |
+
+The observed increase was approximately 17.55 percentage points using unrounded values.
+
+Attention weights were not interpreted as direct proof of linguistic understanding.
+
+#### Automatic Translation Evaluation
+
+BLEU and chrF were used to evaluate the initial eight-proverb development dataset.
+
+| Evaluation metric | Score |
+|---|---:|
+| Corpus BLEU | 0.88 |
+| Corpus chrF | 14.02 |
+| Mean sentence BLEU | 3.32 |
+| Mean sentence chrF | 14.63 |
+| Weighted human score | 25.00% |
+
+#### Correlation with Human Evaluation
+
+| Metric | Pearson correlation | Spearman correlation |
+|---|---:|---:|
+| BLEU | 0.1302 | -0.1646 |
+| chrF | 0.0002 | 0.0000 |
+
+The results showed limited alignment between automatic evaluation metrics and human judgments within this small development sample.
+
+A controlled example also demonstrated that lexical-overlap metrics can assign higher scores to contradictory sentences than to meaningful paraphrases.
+
+**Notebook:** [Transformers and Evaluation](notebooks/03_transformers_and_evaluation.ipynb)
+
+**Dataset:** [Evaluated Development Dataset](data/hausa_proverbs_evaluated.csv)
+
+---
+
+### Day 4 — Semantic Evaluation and Dataset Expansion
+
+**Date:** December 2, 2026
+
+This stage investigated sentence-level semantic similarity and expanded the HausaBridge development dataset.
+
+#### Semantic Evaluation Model
+
+`sentence-transformers/all-MiniLM-L6-v2`
+
+The model generates 384-dimensional sentence embeddings and was applied to English model predictions and English reference meanings.
+
+#### Controlled Semantic Similarity Experiment
+
+| Sentence pair | Cosine similarity |
+|---|---:|
+| I love reading. — I enjoy studying. | 0.5545 |
+| I love reading. — I do not love reading. | 0.7330 |
+| I love reading. — The car is parked outside. | -0.0027 |
+
+The contradictory sentence received a higher similarity score than the meaningful paraphrase.
+
+This demonstrated that embedding-based similarity does not necessarily guarantee semantic equivalence or correct handling of negation.
+
+#### Initial Eight-Expression Evaluation
+
+| Metric | Pearson correlation | Spearman correlation |
+|---|---:|---:|
+| BLEU | 0.1302 | -0.1646 |
+| chrF | 0.0002 | 0.0000 |
+| MiniLM semantic similarity | -0.4793 | -0.4364 |
+
+Semantic similarity did not demonstrate reliable agreement with human judgments in this initial sample.
+
+#### Dataset Expansion
+
+The development dataset was expanded from eight to 20 expressions.
+
+| Category | Number of expressions |
+|---|---:|
+| Hausa proverbs | 14 |
+| Contemporary figurative expressions | 6 |
+| Total | 20 |
+
+The contemporary expressions explore figurative meanings involving technology, knowledge, productivity and modern life. They are not presented as verified traditional Hausa proverbs.
+
+#### Human Evaluation Results
+
+| Rating | Count |
+|---|---:|
+| Correct | 6 |
+| Partially correct | 7 |
+| Incorrect | 7 |
+| Total | 20 |
+
+**Overall weighted human score:** 47.50%
+
+**Fully correct translation rate:** 30.00%
+
+#### Category-Level Comparison
+
+| Category | Weighted human score |
+|---|---:|
+| Hausa proverbs | 28.57% |
+| Contemporary figurative expressions | 91.67% |
+
+The difference was approximately 63.10 percentage points.
+
+The model performed better on the selected contemporary expressions than on the selected traditional-style proverbs. However, differences in expression construction, familiarity, difficulty and annotation may contribute to this result.
+
+#### Expanded Dataset Correlation Analysis
+
+| Metric | Pearson correlation | Spearman correlation |
+|---|---:|---:|
+| BLEU | 0.0282 | 0.0594 |
+| chrF | 0.5412 | 0.5333 |
+| MiniLM semantic similarity | 0.0982 | 0.0973 |
+
+Among the three metrics, chrF demonstrated the strongest positive association with human ratings in the expanded development sample.
+
+These findings remain exploratory and require validation using larger, independently evaluated datasets.
+
+**Notebook:** [Semantic Evaluation and Dataset Expansion](notebooks/04_semantic_evaluation_and_dataset_expansion.ipynb)
+
+**Dataset:** [Expanded Semantic Development Dataset](data/hausa_proverbs_semantic_development.csv)
+
+---
+
+### Day 5 — Gradient Descent and Context-Assisted Translation
+
+**Date:** December 3, 2026
+
+This stage explored foundational machine learning optimization concepts and investigated whether additional Hausa linguistic context improves figurative translation.
+
+#### Dataset Splitting
+
+A synthetic dataset containing 100 example identifiers was used to demonstrate reproducible dataset splitting.
+
+| Dataset split | Examples |
+|---|---:|
+| Training | 80 |
+| Validation | 10 |
+| Test | 10 |
+
+No overlapping identifiers were found between the three splits.
+
+The actual HausaBridge development dataset was not treated as an independent test set.
+
+#### Gradient Descent Experiment
+
+A simple mathematical optimization experiment investigated the effect of different learning rates over 20 gradient descent iterations.
+
+| Learning rate | Final loss |
+|---|---:|
+| 0.01 | 44.570040 |
+| 0.1 | 0.013292 |
+| 0.5 | 0.000000 |
+| 1.1 | 146977.156797 |
+
+A learning rate of 0.5 reached the optimum in this specific quadratic optimization problem, while a learning rate of 1.1 caused divergence.
+
+These results illustrate optimization principles and do not establish an optimal learning rate for neural machine translation models.
+
+#### Context-Assisted Translation Experiment
+
+**Research question:** Can additional Hausa linguistic context improve the preservation of figurative meaning without updating the model's parameters?
+
+Five previously unsuccessful proverb translations were selected from the development dataset.
+
+Each expression was evaluated under three conditions:
+
+- Condition A: Proverb without additional context.
+- Condition B: Proverb with a short contextual phrase.
+- Condition C: Proverb with a complete situational sentence.
+
+A total of 15 translation outputs were generated using the same pretrained model and generation settings.
+
+Short contexts were supplied by a native Hausa speaker. Situational contexts were AI-drafted and native-speaker-reviewed.
+
+#### Experimental Results
+
+| Metric | Baseline | Short context | Situational context |
+|---|---:|---:|---:|
+| Total expressions | 5 | 5 | 5 |
+| Extractable | 5 | 3 | 0 |
+| Omitted | 0 | 1 | 4 |
+| Fused | 0 | 0 | 1 |
+| Uncertain | 0 | 1 | 0 |
+| Extraction rate | 100% | 60% | 0% |
+| Omission rate | 0% | 20% | 80% |
+| Conditional weighted score | 10% | 0% | Undefined |
+| End-to-end weighted score | 10% | 0% | 0% |
+
+#### Paired Comparison
+
+| Outcome | Short context | Situational context |
+|---|---:|---:|
+| Improved | 0 | 0 |
+| Unchanged | 4 | 4 |
+| Deteriorated | 1 | 1 |
+
+Neither context-assisted condition improved the end-to-end scores under the adopted evaluation protocol.
+
+The four unchanged expressions already had zero baseline scores, creating a floor effect that prevented further numerical deterioration.
+
+#### Translation Completeness Visualization
+
+![Context-Assisted Translation Completeness](figures/context_translation_completeness.png)
+
+#### Interpretation
+
+The findings suggest that additional context may introduce translation completeness problems in this experimental setup.
+
+Four situational-context outputs appeared to omit the proverb entirely, while one combined the context and proverb into a fused translation.
+
+The mechanism responsible for this behavior has not been established.
+
+Original and reviewed annotations are preserved to support research transparency.
+
+**Notebook:** [Context-Assisted Translation](notebooks/05_context_assisted_translation.ipynb)
+
+**Experimental datasets:**
+
+- [Raw Translation Outputs](data/hausa_context_experiment_raw.csv)
+- [Annotated Translation Outputs](data/hausa_context_experiment_annotated.csv)
+- [Experimental Summary](data/hausa_context_experiment_summary.csv)
+- [Paired Comparison](data/hausa_context_experiment_paired.csv)
+
+---
+
+## Human Evaluation Methodology
+
+Translations are evaluated according to their preservation of intended meaning.
+
+| Rating | Interpretation |
+|---|---|
+| 0 | Incorrect translation |
+| 1 | Partially correct translation |
+| 2 | Correct translation |
+
+The weighted human score is calculated as the sum of human ratings divided by the maximum possible score, multiplied by 100.
+
+This weighted score is distinct from the percentage of fully correct translations.
+
+For contextual translation experiments, extraction failures are recorded separately from incorrect but extractable translations.
+
+Annotations are currently provided by one native Hausa speaker with AI-assisted review. They have not been independently validated by multiple annotators.
+
+## Repository Structure
+
+```text
+HausaBridge/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── data/
+│   ├── README.md
+│   ├── hausa_proverbs_development.csv
+│   ├── hausa_proverbs_evaluated.csv
+│   ├── hausa_proverbs_semantic_development.csv
+│   ├── hausa_context_experiment_raw.csv
+│   ├── hausa_context_experiment_annotated.csv
+│   ├── hausa_context_experiment_summary.csv
+│   └── hausa_context_experiment_paired.csv
+├── notebooks/
+│   ├── 01_baseline_translation.ipynb
+│   ├── 02_tokenization_and_dataset.ipynb
+│   ├── 03_transformers_and_evaluation.ipynb
+│   ├── 04_semantic_evaluation_and_dataset_expansion.ipynb
+│   └── 05_context_assisted_translation.ipynb
+└── figures/
+    ├── README.md
+    └── context_translation_completeness.png
+```
+
+## Current Research Status
+
+- [x] Baseline translation evaluation
+- [x] Hausa and English tokenization analysis
+- [x] Input embedding analysis
+- [x] Initial proverb dataset development
+- [x] Transformer architecture investigation
+- [x] Attention visualization
+- [x] BLEU and chrF evaluation
+- [x] Semantic similarity evaluation
+- [x] Development dataset expansion
+- [x] Category-level comparison
+- [x] Gradient descent experiments
+- [x] Context-assisted translation pilot experiment
+- [ ] Larger and more diverse dataset development
+- [ ] Independent native-speaker annotation
+- [ ] Independent test dataset construction
+- [ ] Fine-tuning experiments
+- [ ] Comparative evaluation of additional translation models
+- [ ] Research report preparation
+
+## Research Limitations
+
+- The current development dataset contains only 20 expressions.
+- Examples were not randomly sampled from the broader Hausa language.
+- Annotations are based on one native speaker with AI-assisted review.
+- Human evaluation was not blinded.
+- Independent inter-annotator agreement has not been measured.
+- The historical and reviewed ratings are not always identical.
+- English reference meanings may not capture every valid interpretation.
+- The provenance and traditional status of all expressions have not been independently verified.
+- Most translation experiments use a single pretrained model.
+- Contextual inputs differ in wording, length, content and authorship.
+- No independent test set or formal statistical significance testing has been completed.
+
+The reported findings should therefore be interpreted as exploratory research rather than general conclusions about Hausa machine translation.
+
+## Future Work
+
+Future stages of HausaBridge will investigate:
+
+- Larger Hausa figurative-language datasets.
+- Improved linguistic annotation and provenance documentation.
+- Multiple independent native-speaker evaluations.
+- Alternative contextual translation methods.
+- Fine-tuning multilingual translation models.
+- Evaluation of translation completeness and semantic preservation.
+- Comparisons between pretrained and adapted translation systems.
+- Construction of an independently evaluated Hausa figurative-language benchmark.
+
+## References and Resources
+
+- [NLLB-200 Model](https://huggingface.co/facebook/nllb-200-distilled-600M)
+- [No Language Left Behind Research Paper](https://arxiv.org/abs/2207.04672)
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
+- [MiniLM Sentence Transformer](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+- [Hugging Face Transformers](https://huggingface.co/docs/transformers/)
+- [PyTorch](https://pytorch.org/)
+- [SacreBLEU](https://github.com/mjpost/sacrebleu)
+
+## License
+
+Original project code is provided under the MIT License.
+
+Third-party models, libraries and external resources remain subject to their respective licenses and usage conditions. Dataset redistribution rights and expression provenance require further review.
+
+## Acknowledgments
+
+HausaBridge is an independent educational research project combining native Hausa linguistic knowledge, hands-on programming, experimental analysis and AI-assisted learning and research guidance.
+
+The project is committed to transparent documentation, responsible AI development and the inclusion of African languages in artificial intelligence research.
+
+---
+
+**Project started:** November 29, 2026
+
+**Last research update:** December 3, 2026
+
+**Status:** Active development and exploratory research.
+
