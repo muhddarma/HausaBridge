@@ -1,0 +1,4 @@
+evaluation_type,examples,mse
+training,100,0.0014150404604151845
+interpolation,5,0.0008953440701588988
+extrapolation,5,15.626312255859375
