@@ -50,3 +50,26 @@ Future figures will be added to this directory as the research progresses.
 ---
 
 **Last updated:** December 3, 2026
+
+## Day 6: Neural Network Training
+
+### Training Loss
+
+![Training Loss](quadratic_training_loss.png)
+
+Training MSE decreased from 17.336542
+to 0.001415 over 500 epochs.
+
+### Interpolation and Extrapolation
+
+![Generalization](quadratic_generalization.png)
+
+The trained neural network performed well
+within its training range but demonstrated
+larger errors outside that range.
+
+Source:
+[Day 6 Notebook](../notebooks/06_neural_networks_and_backpropagation.ipynb)
+
+Experimental data:
+[Quadratic Experiment](../experiments/quadratic/)
