@@ -1,0 +1,48 @@
+# HausaBridge Model Artifacts
+
+## Quadratic Neural Network
+
+File: quadratic_model.pth
+
+Created: December 4, 2026
+
+### Model Details
+
+- Framework: PyTorch
+- Architecture: 1 → 16 → 16 → 1
+- Hidden activation: ReLU
+- Trainable parameters: 321
+- Optimizer: Adam
+- Learning rate: 0.01
+- Training epochs: 500
+- File size: 4,469 bytes
+
+### Performance
+
+- Initial MSE: 17.336542
+- Final MSE: 0.001415
+- Loss reduction: 99.9918%
+
+### Restoration
+
+The model was saved using torch.save()
+and model.state_dict().
+
+Successful restoration was verified using
+load_state_dict() and torch.allclose().
+
+The architecture must be recreated before
+loading the saved parameters.
+
+Only load checkpoints from trusted sources.
+
+### Source Notebook
+
+[Day 6 Notebook](../notebooks/06_neural_networks_and_backpropagation.ipynb)
+
+### Important Note
+
+This is an educational regression model,
+not a Hausa-English translation model.
+
+Optimizer state is not included.
