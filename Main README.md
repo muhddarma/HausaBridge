@@ -535,3 +535,61 @@ The project is committed to transparent documentation, responsible AI developmen
 
 **Status:** Active development and exploratory research.
 
+## Day 6: Neural Network Training and Generalization
+
+Date: December 4, 2026
+
+To develop the foundations required for neural machine translation fine-tuning, a small feedforward neural network was implemented and trained using PyTorch.
+
+### Experimental Configuration
+
+- Mathematical target: y = x²
+- Training examples: 100
+- Architecture: 1 → 16 → 16 → 1
+- Trainable parameters: 321
+- Activation function: ReLU
+- Optimizer: Adam
+- Learning rate: 0.01
+- Training epochs: 500
+- Hardware: CPU
+
+### Results
+
+| Metric | Result |
+|---|---:|
+| Initial training MSE | 17.336542 |
+| Final training MSE | 0.001415 |
+| Training loss reduction | 99.9918% |
+| Interpolation MSE | 0.000895 |
+| Extrapolation MSE | 15.626312 |
+| Interpolation MAE | 0.028023 |
+| Extrapolation MAE | 3.319975 |
+
+### Training Performance
+
+![Training Loss](figures/quadratic_training_loss.png)
+
+### Generalization Performance
+
+![Generalization](figures/quadratic_generalization.png)
+
+### Key Findings
+
+The trained network accurately approximated the quadratic relationship within its training range but demonstrated substantially higher errors outside that range.
+
+The model was successfully saved and restored, reproducing its original predictions within numerical tolerance.
+
+These results demonstrate the importance of independent evaluation when investigating model generalization.
+
+### Research Limitations
+
+This educational experiment used synthetic data, one architecture, one training configuration, and ten deliberately selected evaluation examples. It does not establish translation performance or generalization across all neural networks.
+
+### Research Artifacts
+
+- [Experiment notebook](notebooks/06_neural_networks_and_backpropagation.ipynb)
+- [Experimental results](experiments/quadratic/)
+- [Saved model](models/quadratic_model.pth)
+
+This experiment provides foundational training experience for future HausaBridge fine-tuning experiments.
+
