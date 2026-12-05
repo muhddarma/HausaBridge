@@ -1,0 +1,9 @@
+experiment,metric,value
+NLLB batch preparation,valid_target_positions,44.0
+NLLB batch preparation,ignored_target_positions,11.0
+Dataset preparation,normalized_exact_source_overlap,0.0
+Synthetic LoRA,initial_mse,1.4389351606369019
+Synthetic LoRA,updated_mse,1.4376119375228882
+NLLB forward pass,model_loss,1.16015625
+NLLB forward pass,independent_fp32_loss,1.1604669094085693
+NLLB forward pass,absolute_loss_difference,0.00031065940856933594
