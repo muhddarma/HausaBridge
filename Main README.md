@@ -593,3 +593,130 @@ This educational experiment used synthetic data, one architecture, one training 
 
 This experiment provides foundational training experience for future HausaBridge fine-tuning experiments.
 
+## Day 7 — Translation Training and Fine-Tuning Preparation
+
+**Date:** December 5, 2026
+
+### Research Objectives
+
+- Understand logits and Softmax probabilities.
+- Investigate cross-entropy loss.
+- Implement teacher-forcing alignment.
+- Apply padding and label masking.
+- Prepare actual NLLB translation batches.
+- Investigate dataset leakage prevention.
+- Implement synthetic Low-Rank Adaptation.
+- Verify actual NLLB forward propagation.
+
+### Demonstration Dataset
+
+Five AI-assisted Hausa-English translation
+pairs were reviewed and approved by a
+native Hausa speaker.
+
+| Metric | Result |
+|---|---:|
+| Translation pairs | 5 |
+| Metadata columns | 9 |
+| Missing values | 0 |
+| Duplicate pair IDs | 0 |
+| Native speaker approvals | 5 |
+| Normalized exact source overlap with development dataset | 0 |
+
+### Tokenization Results
+
+| Metric | Hausa | English |
+|---|---:|---:|
+| Valid tokens | 44 | 44 |
+| Average sequence length | 8.80 | 8.80 |
+| Padding percentage | 26.67% | 20.00% |
+
+![NLLB tokenization comparison](figures/nllb_tokenization_comparison.png)
+
+### Low-Rank Adaptation Experiment
+
+A simplified LoRA implementation was
+developed using PyTorch.
+
+| Metric | Result |
+|---|---:|
+| Original matrix parameters | 1,048,576 |
+| LoRA rank | 8 |
+| LoRA alpha | 16 |
+| Trainable adapter parameters | 16,384 |
+| Trainable parameter reduction | 98.4375% |
+| Initial MSE | 1.438935 |
+| Updated MSE | 1.437612 |
+
+The frozen weight matrix remained unchanged
+after one synthetic optimization step.
+
+![LoRA parameter efficiency](figures/lora_rank_parameter_efficiency.png)
+
+### Actual NLLB Forward Propagation
+
+The pretrained NLLB-200-distilled-600M model
+was loaded successfully on a Tesla T4 GPU
+using FP16 precision.
+
+| Metric | Result |
+|---|---:|
+| Model parameters | 615,073,792 |
+| Allocated GPU memory | 1.1496 GiB |
+| Logits shape | [5, 11, 256206] |
+| Valid target positions | 44 |
+| Ignored target positions | 11 |
+| Model loss | 1.16015625 |
+| Independent FP32 loss | 1.1604669094 |
+| Absolute loss difference | 0.0003106594 |
+
+Manual decoder input preparation matched
+the model's internal implementation.
+
+Independent cross-entropy calculation
+approximately matched the model loss.
+
+### Research Significance
+
+Day 7 established a functional preprocessing
+and forward-propagation pipeline for future
+parameter-efficient translation fine-tuning.
+
+### Research Limitations
+
+The demonstration dataset is small.
+
+The LoRA experiment used synthetic data.
+
+Exact duplicate checks do not establish
+complete absence of data leakage.
+
+No NLLB fine-tuning was performed.
+
+No translation accuracy improvement
+has yet been established.
+
+### Research Resources
+
+- [Day 7 notebook](notebooks/07_translation_training_and_finetuning_preparation.ipynb)
+- [Demonstration dataset](data/hausa_translation_demonstration.csv)
+- [Fine-tuning preparation experiments](experiments/finetuning_preparation/)
+
+## Current Project Status
+
+- Research days completed: 7
+- Research notebooks: 7
+- Protected development expressions: 20
+- Additional demonstration translation pairs: 5
+- Native Hausa linguistic review: Ongoing
+- Baseline translation evaluation: Completed
+- Semantic evaluation: Completed
+- Context-assisted translation pilot: Completed
+- Neural network training experiments: Completed
+- Synthetic LoRA implementation: Completed
+- NLLB preprocessing and forward-pass verification: Completed
+- Actual NLLB fine-tuning: Pending
+- Independent final test dataset: Pending
+
+Last updated: December 5, 2026
+
