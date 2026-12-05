@@ -1,0 +1,6 @@
+pair_id,hausa,english,source_language,target_language,category,provenance,native_speaker_review,dataset_role
+DEMO_001,Na sha ruwa.,I drank water.,hau_Latn,eng_Latn,ordinary_sentence,AI-assisted,approved,demonstration
+DEMO_002,Mahaifiyata tana dafa abinci.,My mother is cooking food.,hau_Latn,eng_Latn,ordinary_sentence,AI-assisted,approved,demonstration
+DEMO_003,Za mu tafi makaranta gobe da safe.,We will go to school tomorrow morning.,hau_Latn,eng_Latn,ordinary_sentence,AI-assisted,approved,demonstration
+DEMO_004,Yau ana ruwa.,It is raining today.,hau_Latn,eng_Latn,ordinary_sentence,AI-assisted,approved,demonstration
+DEMO_005,Ina koyon yadda ake amfani da kwamfuta.,I am learning how to use a computer.,hau_Latn,eng_Latn,ordinary_sentence,AI-assisted,approved,demonstration
