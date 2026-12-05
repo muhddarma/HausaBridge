@@ -335,6 +335,64 @@ Current dataset statistics are updated as the development dataset expands, while
 
 **Dataset development started:** November 30, 2026
 
+## Day 7 — Translation Demonstration Dataset
+
+File: `hausa_translation_demonstration.csv`
+
+### Purpose
+
+Demonstrate the preprocessing and batch
+preparation pipeline required for future
+Hausa-English neural machine translation
+fine-tuning.
+
+### Dataset Statistics
+
+- Translation pairs: 5
+- Metadata columns: 9
+- Missing values: 0
+- Duplicate pair IDs: 0
+- Normalized Hausa duplicates: 0
+- Normalized English duplicates: 0
+- Native speaker approvals: 5
+
+### Data Dictionary
+
+| Column | Description |
+|---|---|
+| pair_id | Unique demonstration identifier |
+| hausa | Hausa source sentence |
+| english | English reference translation |
+| source_language | NLLB source language identifier |
+| target_language | NLLB target language identifier |
+| category | Linguistic category |
+| provenance | Origin of the translation pair |
+| native_speaker_review | Linguistic review status |
+| dataset_role | Intended dataset purpose |
+
+### Provenance
+
+The translation pairs were AI-assisted
+and reviewed by a native Hausa speaker.
+
+### Dataset Separation
+
+All five examples have the dataset role
+`demonstration`.
+
+No normalized exact Hausa source overlap
+was detected with the existing 20-expression
+development dataset.
+
+This does not establish complete semantic
+independence or absence of pretraining overlap.
+
+The demonstration dataset must not be
+presented as an independent test dataset.
+
+All previous development dataset versions
+remain preserved.
+
 **Last update:** December 3, 2026
 
 **Current development dataset size:** 20 expressions
