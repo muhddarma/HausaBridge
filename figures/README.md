@@ -73,3 +73,38 @@ Source:
 
 Experimental data:
 [Quadratic Experiment](../experiments/quadratic/)
+
+## Day 7 — Fine-Tuning Preparation Figures
+
+### NLLB Hausa-English Tokenization Comparison
+
+![Tokenization comparison](nllb_tokenization_comparison.png)
+
+Compares non-padding token counts across
+five reviewed Hausa-English demonstration
+translation pairs.
+
+Both languages contained 44 valid tokens
+in this small batch, including language
+identifiers and EOS tokens.
+
+### LoRA Rank Parameter Efficiency
+
+![LoRA parameter efficiency](lora_rank_parameter_efficiency.png)
+
+Compares trainable adapter parameter counts
+for ranks 4, 8, 16, 32 and 64.
+
+The experiment uses a synthetic weight
+matrix with dimensions 1024 x 1024.
+
+The figure demonstrates parameter scaling,
+not actual translation quality.
+
+### Reproducibility
+
+Both figures were generated in the
+[Day 7 notebook](../notebooks/07_translation_training_and_finetuning_preparation.ipynb).
+
+Supporting results are available in the
+[fine-tuning preparation directory](../experiments/finetuning_preparation/).
