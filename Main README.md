@@ -791,3 +791,20 @@ No NLLB fine-tuning was performed.
 - External corpus permission verification: Pending
 
 **Last updated:** December 6, 2026
+
+HausaBridge/
+├── notebooks/
+│   └── 08_corpus_discovery_and_data_collection.ipynb
+├── experiments/
+│   └── corpus_quality/
+│       ├── README.md
+│       ├── corpus_provenance.csv
+│       ├── corpus_quality_summary.csv
+│       ├── annotation_group_summary.csv
+│       ├── screening_confusion_matrix.csv
+│       ├── adjusted_confusion_matrix.csv
+│       └── screening_metrics_comparison.csv
+└── figures/
+    ├── corpus_length_distribution.png
+    ├── length_screening_performance.png
+    └── sampling_adjusted_screening.png
