@@ -108,3 +108,31 @@ Both figures were generated in the
 
 Supporting results are available in the
 [fine-tuning preparation directory](../experiments/finetuning_preparation/).
+
+## Day 8 — Corpus Quality Assessment
+
+### Corpus Length Distribution
+
+**File:** `corpus_length_distribution.png`
+
+Compares Hausa and English whitespace-delimited sentence lengths across the first 100 streamed parallel records using shared histogram bin boundaries.
+
+![Corpus length distribution](corpus_length_distribution.png)
+
+### Length-Based Screening Performance
+
+**File:** `length_screening_performance.png`
+
+Displays precision, recall, specificity, accuracy and F1-score for length-based screening using 20 disproportionately sampled human-reviewed records.
+
+![Length-based screening performance](length_screening_performance.png)
+
+### Sampling-Adjusted Screening Comparison
+
+**File:** `sampling_adjusted_screening.png`
+
+Compares raw annotation-sample metrics with stratified point estimates for the original 100-record sample.
+
+![Sampling-adjusted screening comparison](sampling_adjusted_screening.png)
+
+The adjusted metrics account for different sampling proportions but do not establish full-corpus performance.
