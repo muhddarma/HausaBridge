@@ -720,3 +720,55 @@ has yet been established.
 
 Last updated: December 5, 2026
 
+## Day 8 — Corpus Discovery and Data Quality Assessment
+
+**Date:** December 6, 2026
+
+HausaBridge investigated an external Hausa-English parallel corpus to assess its suitability for future machine translation research.
+
+### Completed Experiments
+
+- External corpus discovery and version tracking
+- Structural quality analysis
+- Native-speaker semantic annotation
+- Automated length-based screening evaluation
+- Stratified sampling estimation
+- Corpus provenance and licensing documentation
+
+### Key Results
+
+| Metric | Result |
+|---|---:|
+| External records sampled | 100 |
+| Human-reviewed records | 20 |
+| Length-flagged records | 11 |
+| Raw semantic score | 85.00% |
+| Raw fully correct rate | 75.00% |
+| Estimated semantic score | 83.67% |
+| Estimated problematic-pair rate | 31.67% |
+| Raw screening F1-score | 25.00% |
+| Sampling-adjusted screening F1-score | 9.375% |
+
+### Major Research Finding
+
+Length-ratio screening alone was insufficient for reliably identifying semantically problematic translation pairs in the examined sample.
+
+The experiment highlights the importance of native-speaker evaluation, responsible data selection and sampling-aware statistical analysis.
+
+### Research Visualization
+
+![Sampling-adjusted screening performance](figures/sampling_adjusted_screening.png)
+
+### Research Resources
+
+- [Day 8 notebook](notebooks/08_corpus_discovery_and_data_collection.ipynb)
+- [Corpus quality experiment](experiments/corpus_quality/README.md)
+
+### Research Integrity
+
+The external corpus assessment remains exploratory. The initial sample is not necessarily representative of the full corpus.
+
+Underlying source permissions remain unverified. No external sentence pairs have been approved for training or redistribution.
+
+No NLLB fine-tuning was performed.
+
