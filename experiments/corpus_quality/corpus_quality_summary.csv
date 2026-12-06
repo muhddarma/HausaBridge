@@ -1,0 +1,14 @@
+metric,value,unit
+Sampled records,100.0,count
+Reviewed records,20.0,count
+Flagged records,11.0,count
+Unflagged records,89.0,count
+Human correct,15.0,count
+Human partial,4.0,count
+Human incorrect,1.0,count
+Raw semantic score,85.0,percent
+Raw fully correct rate,75.0,percent
+Raw problem rate,25.0,percent
+Estimated semantic score,83.66666666666667,percent
+Estimated fully correct rate,68.33333333333334,percent
+Estimated problem rate,31.666666666666664,percent
