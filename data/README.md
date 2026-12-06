@@ -398,3 +398,22 @@ remain preserved.
 **Current development dataset size:** 20 expressions
 
 **Status:** Exploratory development dataset.
+
+## External Corpus Assessment — Day 8
+
+An exploratory assessment of the MT560-derived Hausa-English parallel corpus was conducted on December 6, 2026.
+
+The assessment included 100 streamed sentence pairs and 20 native-speaker annotations.
+
+External sentence pairs are not included in this directory because underlying source permissions remain unverified.
+
+Aggregate statistics and provenance metadata are available in the [corpus quality experiment](../experiments/corpus_quality/README.md).
+
+### Dataset Separation
+
+- The existing 20 development expressions remain protected from training.
+- The five translation demonstration pairs remain a separate educational dataset.
+- External corpus records remain under exploratory assessment.
+- No external records have been approved for model training or redistribution.
+
+Existing HausaBridge datasets have been preserved without modification.
