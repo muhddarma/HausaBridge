@@ -1,6 +1,5 @@
 
 
-
 HausaBridge
 Investigating Hausa–English Neural Machine Translation and Figurative Language Understanding
 Project Overview
@@ -502,6 +501,80 @@ Underlying source permissions remain unverified. No external sentence pairs have
 
 No NLLB fine-tuning was performed.
 
+Day 9 — Corpus Cleaning and Linguistic Annotation
+Date: December 7, 2026
+
+Day 9 developed a non-destructive, Unicode-aware screening and linguistic annotation workflow using deliberately constructed, AI-assisted examples.
+
+Normalization and Duplicate Detection
+Safe NFC normalization, case folding and whitespace standardization preserved all nine Hausa special characters across ten controlled examples. Destructive ASCII cleaning preserved none and affected six examples.
+Among 12 controlled translation pairs, two exact duplicate occurrences and four normalized duplicate occurrences were identified, leaving eight unique normalized pairs.
+Three sources had multiple target alternatives, affecting nine records. Six unique alternatives were reviewed. Potential conflicts are not necessarily errors; tense/aspect ambiguity remains a limitation.
+Near-Duplicate Screening
+Among eight controlled comparisons, the 80% SequenceMatcher threshold flagged six, including two identical normalized pairs. A contradictory negation pair scored 87.5% similarity. Textual similarity is not semantic equivalence.
+
+NormalizationNear-duplicate thresholds
+
+Linguistic Annotation and Simulated Agreement
+Ten controlled pairs received preliminary native-speaker ratings. Five AI-assisted classification suggestions were accepted. The weighted semantic score remained 35%; classification refinement did not improve the translations themselves.
+
+Error category	Original	Adjudicated
+None	2	2
+Omission	2	1
+Addition	1	2
+Mistranslation	5	1
+Negation error	0	2
+Misalignment	0	1
+Multiple	0	1
+Uncertain	0	0
+Simulated agreement metric	Result
+Comparisons	10
+Observed agreement	80%
+Expected chance agreement	35%
+Unweighted Cohen's Kappa	0.6923
+Linear weighted Kappa	0.7727
+Quadratic weighted Kappa	0.8507
+These simulated annotations demonstrate methodology, not independent human reliability.
+
+Linguistic errorsSimulated agreement
+
+Integrated Corpus Screening Pipeline
+The six-stage workflow combines structural validation, normalization, duplicate detection, potential conflict detection, near-duplicate screening and review status assignment.
+
+Metric	Result
+Original and retained records	20
+Structural issues	4
+Hausa special character preservation	100%
+Exact duplicate occurrences	1
+Normalized duplicate occurrences	2
+Potential conflict records	8
+Unique valid sources	11
+Pairwise comparisons	55
+Near-duplicate comparisons at 80%	4
+Near-duplicate affected records	7
+Records requiring review	15 (75%)
+Records passing screening	5 (25%)
+Records deleted	0
+Training-approved records	0
+Pipeline results
+
+Similarity threshold	Flagged comparisons	Review rate
+70%	6	75%
+80%	4	75%
+85%	2	70%
+90%	1	65%
+95%	0	60%
+100%	0	60%
+Reducing review workload does not establish better screening quality. The threshold and review priority are exploratory. All original records were preserved, and passing screening does not establish training eligibility.
+
+Research Artifacts and Integrity
+Fifteen research CSV tables and five PNG figures were exported. All 20 passed readability and structural checks; SHA-256 fingerprints matched the archived copies. A separate integrity manifest records these fingerprints. These checks do not establish semantic correctness or redistribution rights.
+
+Day 9 notebook
+Corpus cleaning experiments
+Artifact integrity manifest
+No external corpus records were used in these controlled experiments. The protected development dataset and demonstration pairs remain separate. No NLLB fine-tuning was performed.
+
 Human Evaluation Methodology
 Translations are evaluated according to their preservation of intended meaning.
 
@@ -540,7 +613,8 @@ HausaBridge/
 │   ├── 05_context_assisted_translation.ipynb
 │   ├── 06_neural_networks_and_backpropagation.ipynb
 │   ├── 07_translation_training_and_finetuning_preparation.ipynb
-│   └── 08_corpus_discovery_and_data_collection.ipynb
+│   ├── 08_corpus_discovery_and_data_collection.ipynb
+│   └── 09_corpus_cleaning_and_linguistic_annotation.ipynb
 ├── experiments/
 │   ├── quadratic/
 │   │   ├── README.md
@@ -553,14 +627,32 @@ HausaBridge/
 │   │   ├── lora_rank_comparison.csv
 │   │   ├── nllb_decoder_alignment.csv
 │   │   └── day7_experiment_summary.csv
-│   └── corpus_quality/
+│   ├── corpus_quality/
+│   │   ├── README.md
+│   │   ├── corpus_provenance.csv
+│   │   ├── corpus_quality_summary.csv
+│   │   ├── annotation_group_summary.csv
+│   │   ├── screening_confusion_matrix.csv
+│   │   ├── adjusted_confusion_matrix.csv
+│   │   └── screening_metrics_comparison.csv
+│   └── corpus_cleaning/
 │       ├── README.md
-│       ├── corpus_provenance.csv
-│       ├── corpus_quality_summary.csv
-│       ├── annotation_group_summary.csv
-│       ├── screening_confusion_matrix.csv
-│       ├── adjusted_confusion_matrix.csv
-│       └── screening_metrics_comparison.csv
+│       ├── annotation_kappa_summary.csv
+│       ├── artifact_integrity_manifest.csv
+│       ├── duplicate_detection_results.csv
+│       ├── linguistic_annotation_results.csv
+│       ├── linguistic_error_summary.csv
+│       ├── near_duplicate_comparisons.csv
+│       ├── near_duplicate_threshold_summary.csv
+│       ├── normalization_summary.csv
+│       ├── pipeline_audit_summary.csv
+│       ├── pipeline_near_duplicate_matches.csv
+│       ├── pipeline_review_status_summary.csv
+│       ├── pipeline_screening_results.csv
+│       ├── pipeline_threshold_sensitivity.csv
+│       ├── simulated_annotation_agreement.csv
+│       ├── translation_conflict_review.csv
+│       └── translation_conflict_summary.csv
 ├── models/
 │   ├── README.md
 │   └── quadratic_model.pth
@@ -573,10 +665,15 @@ HausaBridge/
     ├── lora_rank_parameter_efficiency.png
     ├── corpus_length_distribution.png
     ├── length_screening_performance.png
-    └── sampling_adjusted_screening.png
+    ├── sampling_adjusted_screening.png
+    ├── annotation_agreement_comparison.png
+    ├── corpus_cleaning_pipeline_results.png
+    ├── hausa_normalization_comparison.png
+    ├── linguistic_error_distribution.png
+    └── near_duplicate_threshold_sensitivity.png
 Current Project Status
-Research days documented: 8
-Research notebooks: 8
+Research days documented: 9
+Research notebooks: 9
 Protected development expressions: 20
 Separate translation demonstration pairs: 5
 External corpus records assessed: 100
@@ -587,10 +684,15 @@ Semantic and contextual evaluation: Completed
 Neural network training experiments: Completed
 NLLB fine-tuning preparation: Completed
 Exploratory corpus quality assessment: Completed
+Controlled corpus screening: Completed
+Controlled pipeline records retained: 20/20
+Controlled pipeline records requiring review: 15
+Day 9 research artifacts: 20 plus one integrity manifest
+Training-approved corpus records: 0
 Actual NLLB fine-tuning: Pending
 Independent held-out translation evaluation: Pending
 External corpus permission verification: Pending
-Last updated: December 6, 2026
+Last updated: December 7, 2026
 
 Research Checklist
 
@@ -627,6 +729,18 @@ Exploratory external corpus quality assessment
 Stratified sampling and screening evaluation
 
 Corpus provenance documentation
+
+Unicode-aware corpus normalization
+
+Duplicate and conflict screening
+
+Linguistic error categorization
+
+Simulated annotation agreement
+
+Integrated screening and threshold sensitivity
+
+Research artifact integrity checks
 External corpus permission verification
 Larger and more diverse dataset development
 Independent native-speaker annotation
@@ -663,11 +777,19 @@ Sampling-adjusted estimates lack confidence intervals and do not establish full-
 
 Underlying external corpus permissions remain unverified.
 
+Day 9 controlled samples are deliberately constructed and not representative.
+
+Simulated agreement does not establish independent annotation reliability.
+
+Similarity thresholds and review priorities are not validated; pairwise comparison counts grow quadratically.
+
 The reported findings should therefore be interpreted as exploratory research rather than general conclusions about Hausa machine translation.
 
 Future Work
 Future stages of HausaBridge will investigate:
 
+Leakage-aware corpus splitting and independent evaluation.
+Permission verification before training-data selection.
 Larger Hausa figurative-language datasets.
 Improved linguistic annotation and provenance documentation.
 Multiple independent native-speaker evaluations.
@@ -696,7 +818,7 @@ The project is committed to transparent documentation, responsible AI developmen
 
 Project started: November 29, 2026
 
-Last research update: December 6, 2026
+Last research update: December 7, 2026
 
 Status: Active development and exploratory research.
 
@@ -704,4 +826,3 @@ Status: Active development and exploratory research.
 
 
 
-60%
