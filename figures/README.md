@@ -136,3 +136,46 @@ Compares raw annotation-sample metrics with stratified point estimates for the o
 ![Sampling-adjusted screening comparison](sampling_adjusted_screening.png)
 
 The adjusted metrics account for different sampling proportions but do not establish full-corpus performance.
+
+## Day 9 — Corpus Cleaning and Linguistic Annotation
+
+### Hausa Character Preservation
+
+![Normalization](hausa_normalization_comparison.png)
+
+Comparison of destructive ASCII normalization and
+Unicode-aware normalization on controlled Hausa text.
+
+### Near-Duplicate Threshold Sensitivity
+
+![Threshold sensitivity](near_duplicate_threshold_sensitivity.png)
+
+Effect of similarity thresholds on flagged sentence
+comparisons, including negation-related examples.
+
+### Linguistic Error Distribution
+
+![Linguistic errors](linguistic_error_distribution.png)
+
+Comparison of preliminary and adjudicated linguistic
+error classifications for ten controlled pairs.
+
+### Simulated Annotation Agreement
+
+![Annotation agreement](annotation_agreement_comparison.png)
+
+Comparison of unweighted, linear weighted, and
+quadratic weighted Cohen's Kappa using simulated
+annotation sequences.
+
+This figure does not represent independently
+measured human annotation reliability.
+
+### Integrated Corpus Cleaning Pipeline
+
+![Pipeline results](corpus_cleaning_pipeline_results.png)
+
+Primary review status distribution for 20 controlled
+translation pairs processed by the six-stage pipeline.
+
+All figures were exported at 300 DPI.
