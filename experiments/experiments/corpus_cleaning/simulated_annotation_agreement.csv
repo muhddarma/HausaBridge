@@ -1,0 +1,11 @@
+pair_id,annotator_a,annotator_b,agreement,provenance,rating_difference
+SIM_001,2,2,True,Controlled annotation simulation,0
+SIM_002,1,1,True,Controlled annotation simulation,0
+SIM_003,1,2,False,Controlled annotation simulation,1
+SIM_004,0,0,True,Controlled annotation simulation,0
+SIM_005,0,0,True,Controlled annotation simulation,0
+SIM_006,0,0,True,Controlled annotation simulation,0
+SIM_007,0,1,False,Controlled annotation simulation,1
+SIM_008,2,2,True,Controlled annotation simulation,0
+SIM_009,0,0,True,Controlled annotation simulation,0
+SIM_010,1,1,True,Controlled annotation simulation,0

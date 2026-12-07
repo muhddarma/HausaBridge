@@ -1,0 +1,11 @@
+pair_id,hausa,english,human_rating,error_type,reviewer_notes,review_status,provenance,suggested_error_type,classification_disagreement,adjudication_status,adjudication_decision,final_error_type
+LING_001,Ina son karatu.,I love reading.,2,none,,reviewed,AI-assisted controlled example,none,False,no_change_required,not_required,none
+LING_002,Yara suna wasa a makaranta.,Children are playing.,1,omission,,reviewed,AI-assisted controlled example,omission,False,no_change_required,not_required,omission
+LING_003,Na sha ruwa.,I drank cold water.,1,addition,,reviewed,AI-assisted controlled example,addition,False,no_change_required,not_required,addition
+LING_004,Mahaifiyata tana dafa abinci.,My mother is eating food.,0,mistranslation,,reviewed,AI-assisted controlled example,mistranslation,False,no_change_required,not_required,mistranslation
+LING_005,Ba na son karatu.,I love reading.,0,mistranslation,,reviewed,AI-assisted controlled example,negation_error,True,resolved,accept,negation_error
+LING_006,Yau ana ruwa.,The market is closed.,0,mistranslation,,reviewed,AI-assisted controlled example,misalignment,True,resolved,accept,misalignment
+LING_007,Za mu tafi makaranta gobe da safe.,We went to the market yesterday.,0,mistranslation,,reviewed,AI-assisted controlled example,multiple,True,resolved,accept,multiple
+LING_008,Ƙoƙari yana da amfani.,Effort is useful.,2,none,,reviewed,AI-assisted controlled example,none,False,no_change_required,not_required,none
+LING_009,Ina koyon Hausa.,I am not learning Hausa.,0,mistranslation,,reviewed,AI-assisted controlled example,negation_error,True,resolved,accept,negation_error
+LING_010,Yara suna wasa.,Children are playing football.,1,omission,,reviewed,AI-assisted controlled example,addition,True,resolved,accept,addition

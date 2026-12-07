@@ -1,0 +1,7 @@
+pair_id,hausa,english,hausa_normalized,english_normalized,exact_duplicate,normalized_duplicate,formatting_duplicate,unique_target_count,potential_conflict,human_rating,review_status,reviewer,interpretation_note
+CTRL_001,Ina son karatu.,I love reading.,ina son karatu.,i love reading.,False,False,False,2,True,2,reviewed,native_speaker,
+CTRL_004,Ina son karatu.,I love cooking.,ina son karatu.,i love cooking.,False,False,False,2,True,0,reviewed,native_speaker,
+CTRL_005,Na sha ruwa.,I drank water.,na sha ruwa.,i drank water.,False,False,False,2,True,2,reviewed,native_speaker,
+CTRL_007,Na sha ruwa.,I have drunk water.,na sha ruwa.,i have drunk water.,False,False,False,2,True,0,reviewed,native_speaker,Potential tense/aspect ambiguity; original rating retained.
+CTRL_008,Yara suna wasa.,Children are playing.,yara suna wasa.,children are playing.,False,False,False,2,True,2,reviewed,native_speaker,
+CTRL_009,Yara suna wasa.,The market is closed.,yara suna wasa.,the market is closed.,False,False,False,2,True,0,reviewed,native_speaker,

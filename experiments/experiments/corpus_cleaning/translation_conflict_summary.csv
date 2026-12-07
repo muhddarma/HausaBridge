@@ -1,0 +1,4 @@
+hausa_normalized,unique_alternatives,correct_translations,partial_translations,incorrect_translations,uncertain_translations,classification
+ina son karatu.,2,1,0,1,0,contains_rated_error
+na sha ruwa.,2,1,0,1,0,contains_rated_error
+yara suna wasa.,2,1,0,1,0,contains_rated_error

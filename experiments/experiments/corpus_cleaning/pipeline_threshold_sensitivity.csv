@@ -1,0 +1,7 @@
+threshold,flagged_comparisons,affected_sources,near_duplicate_records,total_review_records,passed_screening_records,review_rate_percent
+0.7,6,4,7,15,5,75.0
+0.8,4,4,7,15,5,75.0
+0.85,2,3,6,14,6,70.0
+0.9,1,2,5,13,7,65.0
+0.95,0,0,0,12,8,60.0
+1.0,0,0,0,12,8,60.0

@@ -1,0 +1,6 @@
+review_status,count,percentage
+conflict_review,6,30.0
+passed_automated_screening,5,25.0
+structural_issue,4,20.0
+near_duplicate_review,3,15.0
+duplicate_review,2,10.0

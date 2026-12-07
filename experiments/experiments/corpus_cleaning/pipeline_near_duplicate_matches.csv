@@ -1,0 +1,5 @@
+source_a,source_b,similarity_score,similarity_percent
+ina son karatu.,ba na son karatu.,0.875,87.5
+ina son karatu.,ina son karatu sosai.,0.8333333333333334,83.33333333333334
+ina son karatu.,ina son karatu!,0.9333333333333333,93.33333333333333
+ba na son karatu.,ina son karatu!,0.8125,81.25

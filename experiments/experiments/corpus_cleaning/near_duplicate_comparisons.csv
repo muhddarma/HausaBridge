@@ -1,0 +1,9 @@
+text_a,text_b,similarity_score,similarity_percent,near_duplicate_flag
+Ina son karatu.,Ina son karatu.,1.0,100.0,True
+Ina son karatu.,INA SON KARATU.,1.0,100.0,True
+Ina son karatu.,Ina son karatu!,0.9333333333333333,93.33333333333333,True
+Ina son karatu.,Ina son karatu sosai.,0.8333333333333334,83.33333333333334,True
+Ina son karatu.,Ba na son karatu.,0.875,87.5,True
+Ƙasa,Kasa,0.75,75.0,False
+Na sha ruwa.,Na sha ruwan.,0.96,96.0,True
+Yara suna wasa.,Kasuwa tana buɗe.,0.4375,43.75,False

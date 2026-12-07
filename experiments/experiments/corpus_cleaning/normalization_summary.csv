@@ -1,0 +1,3 @@
+method,total_examples,original_characters,preserved_characters,lost_characters,preservation_rate,loss_rate,affected_examples,affected_example_rate
+destructive,10,9,0,9,0.0,100.0,6,60.0
+safe,10,9,9,0,100.0,0.0,0,0.0

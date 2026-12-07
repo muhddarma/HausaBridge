@@ -1,0 +1,4 @@
+method,kappa_score
+Unweighted,0.6923076923076923
+Linear weighted,0.7727272727272727
+Quadratic weighted,0.8507462686567164

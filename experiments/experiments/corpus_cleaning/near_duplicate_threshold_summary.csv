@@ -1,0 +1,8 @@
+threshold,total_comparisons,flagged_comparisons,exact_normalized_matches,nonidentical_flagged,flagged_rate,negation_flagged
+0.7,8,7,2,5,87.5,True
+0.75,8,7,2,5,87.5,True
+0.8,8,6,2,4,75.0,True
+0.85,8,5,2,3,62.5,True
+0.9,8,4,2,2,50.0,False
+0.95,8,3,2,1,37.5,False
+1.0,8,2,2,0,25.0,False

@@ -1,0 +1,13 @@
+pair_id,hausa,english,hausa_normalized,english_normalized,exact_duplicate,normalized_duplicate,formatting_duplicate,unique_target_count,potential_conflict
+CTRL_001,Ina son karatu.,I love reading.,ina son karatu.,i love reading.,False,False,False,2,True
+CTRL_002,Ina son karatu.,I love reading.,ina son karatu.,i love reading.,True,True,False,2,True
+CTRL_003,  INA SON KARATU.  ,I love reading.,ina son karatu.,i love reading.,False,True,True,2,True
+CTRL_004,Ina son karatu.,I love cooking.,ina son karatu.,i love cooking.,False,False,False,2,True
+CTRL_005,Na sha ruwa.,I drank water.,na sha ruwa.,i drank water.,False,False,False,2,True
+CTRL_006,Na sha ruwa.,I drank water.,na sha ruwa.,i drank water.,True,True,False,2,True
+CTRL_007,Na sha ruwa.,I have drunk water.,na sha ruwa.,i have drunk water.,False,False,False,2,True
+CTRL_008,Yara suna wasa.,Children are playing.,yara suna wasa.,children are playing.,False,False,False,2,True
+CTRL_009,Yara suna wasa.,The market is closed.,yara suna wasa.,the market is closed.,False,False,False,2,True
+CTRL_010,Ƙoƙari yana da amfani.,Effort is useful.,ƙoƙari yana da amfani.,effort is useful.,False,False,False,1,False
+CTRL_011,  ƘOƘARI YANA DA AMFANI. ,Effort is useful.,ƙoƙari yana da amfani.,effort is useful.,False,True,True,1,False
+CTRL_012,Haƙuri yana da kyau.,Patience is good.,haƙuri yana da kyau.,patience is good.,False,False,False,1,False

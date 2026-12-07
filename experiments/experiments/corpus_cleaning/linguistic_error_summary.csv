@@ -1,0 +1,9 @@
+error_type,original_count,adjudicated_count,adjudicated_percent
+none,2,2,20.0
+omission,2,1,10.0
+addition,1,2,20.0
+mistranslation,5,1,10.0
+negation_error,0,2,20.0
+misalignment,0,1,10.0
+multiple,0,1,10.0
+uncertain,0,0,0.0

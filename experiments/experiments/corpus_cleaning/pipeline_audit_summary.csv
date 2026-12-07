@@ -1,0 +1,12 @@
+metric,count
+Total original records,20
+Total retained records,20
+Structural issues,4
+Exact duplicates,1
+Normalized duplicates,2
+Potential conflict records,8
+Near-duplicate records,7
+Records requiring review,15
+Records passing screening,5
+Records deleted,0
+Training-approved records,0
