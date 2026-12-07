@@ -417,3 +417,28 @@ Aggregate statistics and provenance metadata are available in the [corpus qualit
 - No external records have been approved for model training or redistribution.
 
 Existing HausaBridge datasets have been preserved without modification.
+
+## Day 9 — Controlled Corpus Cleaning Experiments
+
+Day 9 introduced controlled AI-assisted examples for
+normalization, duplicate detection, linguistic error
+categorization, and corpus screening experiments.
+
+These experimental records are stored separately in:
+
+[Corpus Cleaning Experiments](../experiments/corpus_cleaning/)
+
+The integrated screening corpus contains 20 controlled
+translation pairs, of which 15 require further review.
+
+All original records were preserved.
+
+These examples are not an approved training corpus.
+
+The protected 20-expression development dataset,
+five translation demonstration pairs, and external
+corpus assessment remain separate.
+
+No existing development datasets were modified.
+No external corpus records were redistributed.
+No records were approved for training.
