@@ -442,3 +442,47 @@ corpus assessment remain separate.
 No existing development datasets were modified.
 No external corpus records were redistributed.
 No records were approved for training.
+
+## Day 10 — Dataset Splitting and Data Leakage
+
+Date: December 8, 2026
+
+A separate controlled corpus containing 30 AI-assisted Hausa-English parallel records distributed across 10 predefined sentence groups was constructed to investigate dataset partitioning and leakage prevention.
+
+### Dataset Integrity
+
+- Total controlled records: 30
+- Predefined sentence groups: 10
+- Records retained: 30
+- Records deleted: 0
+- Training-approved records: 0
+- Record retention rate: 100%
+
+### Dataset Partitioning
+
+Both conventional random splitting and group-aware splitting produced 24 training records, 3 validation records and 3 test records.
+
+Conventional random splitting produced five cross-partition groups, while group-aware splitting produced zero predefined group overlap.
+
+### Dataset Separation
+
+The controlled splitting corpus remains separate from:
+
+- The 20 protected HausaBridge development expressions.
+- The five translation demonstration pairs.
+- The external corpus assessed during Day 8.
+- The controlled corpus cleaning experiments conducted during Day 9.
+
+These datasets must not automatically be combined into a training corpus.
+
+### Research Resources
+
+Day 10 controlled datasets, partition assignments and leakage audit results are documented in:
+
+[Dataset Splitting Experiments](../experiments/dataset_splitting/README.md)
+
+### Responsible Dataset Usage
+
+Structural integrity does not establish linguistic quality, independent evaluation validity or legal permission for model training.
+
+All controlled records remain unapproved for training. Provenance, licensing, linguistic review and independent evaluation requirements must be addressed before actual NLLB fine-tuning.
