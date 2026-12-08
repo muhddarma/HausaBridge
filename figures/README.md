@@ -179,3 +179,49 @@ Primary review status distribution for 20 controlled
 translation pairs processed by the six-stage pipeline.
 
 All figures were exported at 300 DPI.
+
+## Day 10 — Dataset Splitting and Data Leakage
+
+### Figure 1 — Exact Cross-Split Leakage
+
+![Exact Cross-Split Leakage](exact_cross_split_leakage.png)
+
+Compares exact source, target and parallel-pair overlap across conventional random dataset partitions.
+
+### Figure 2 — Normalized Cross-Split Leakage
+
+![Normalized Cross-Split Leakage](normalized_cross_split_leakage.png)
+
+Demonstrates the effect of Unicode-aware normalization on leakage detection. Combined evaluation pair overlap increased from 33.33% to 66.67%.
+
+### Figure 3 — Similarity Threshold Sensitivity
+
+![Similarity Threshold Sensitivity](similarity_threshold_sensitivity.png)
+
+Compares precision, recall, F1 score and evaluation flag rates across character similarity thresholds.
+
+The highest observed F1 score was 94.74% at a threshold of 75% in the controlled corpus.
+
+### Figure 4 — Splitting Strategy Leakage Comparison
+
+![Splitting Strategy Leakage Comparison](splitting_strategy_leakage_comparison.png)
+
+Compares nine detected overlap metrics between conventional random splitting and group-aware splitting.
+
+All nine audited metrics returned zero for the group-aware evaluation records.
+
+### Figure 5 — Sentence Group Distribution Comparison
+
+![Sentence Group Distribution Comparison](sentence_group_distribution_comparison.png)
+
+Visualizes the distribution of ten predefined sentence groups across training, validation and test partitions.
+
+Conventional random splitting produced five cross-partition groups, while group-aware splitting kept every predefined group within one partition.
+
+### Research Interpretation
+
+These figures represent exploratory experiments using 30 controlled parallel records.
+
+The results demonstrate reduced detected overlap rather than proof of complete leakage prevention or improved translation accuracy.
+
+All original records were preserved. No actual NLLB fine-tuning was performed.
