@@ -1,0 +1,4 @@
+split_a,split_b,shared_exact_sources,shared_exact_targets,shared_exact_pairs
+train,validation,0,3,0
+train,test,2,3,2
+validation,test,0,1,0

@@ -1,0 +1,10 @@
+metric,random_flagged_records,group_flagged_records,random_rate_percent,group_rate_percent,percentage_point_reduction
+exact_source_overlap,2,0,33.33333333333333,0.0,33.33333333333333
+exact_target_overlap,6,0,100.0,0.0,100.0
+exact_pair_overlap,2,0,33.33333333333333,0.0,33.33333333333333
+normalized_source_overlap,4,0,66.66666666666666,0.0,66.66666666666666
+normalized_target_overlap,6,0,100.0,0.0,100.0
+normalized_pair_overlap,4,0,66.66666666666666,0.0,66.66666666666666
+similarity_flag_75,6,0,100.0,0.0,100.0
+similarity_flag_80,5,0,83.33333333333334,0.0,83.33333333333334
+group_overlap,6,0,100.0,0.0,100.0

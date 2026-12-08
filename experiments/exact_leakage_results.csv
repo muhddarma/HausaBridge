@@ -1,0 +1,7 @@
+pair_id,group_id,split,hausa,english,exact_source_overlap,exact_target_overlap,exact_pair_overlap
+SPLIT_024,G08,validation,Kasuwa a buɗe take.,The market is open.,False,True,False
+SPLIT_009,G03,validation,Yara suna yin wasa.,Children are playing.,False,True,False
+SPLIT_018,G06,validation,  HAƘURI YANA DA KYAU.  ,Patience is good.,False,True,False
+SPLIT_028,G10,test,Za mu tafi makaranta gobe.,We will go to school tomorrow.,True,True,True
+SPLIT_016,G06,test,Haƙuri yana da kyau.,Patience is good.,True,True,True
+SPLIT_010,G04,test,Yau ana ruwa.,It is raining today.,False,True,False

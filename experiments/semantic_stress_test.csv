@@ -1,0 +1,7 @@
+comparison_id,source_a,source_b,relationship,expected_semantic_match,character_similarity,similarity_percent,predicted_match,classification_correct
+SEM_001,Yara suna wasa.,Yara suna yin wasa.,Paraphrase,True,0.8823529411764706,88.23529411764706,True,True
+SEM_002,Kasuwa tana buɗe.,Kasuwa a buɗe take.,Paraphrase,True,0.7777777777777778,77.77777777777779,True,True
+SEM_003,Ina son karatu.,Ba na son karatu.,Negation,False,0.875,87.5,True,False
+SEM_004,Kasuwa tana buɗe.,Kasuwa ba ta buɗe.,Negation,False,0.8571428571428571,85.71428571428571,True,False
+SEM_005,Na sha ruwa.,Na sha ruwa!,Punctuation variation,True,0.9166666666666666,91.66666666666666,True,True
+SEM_006,Ina son karatu.,Yara suna wasa.,Unrelated meaning,False,0.4,40.0,False,True

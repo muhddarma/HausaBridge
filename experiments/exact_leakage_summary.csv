@@ -1,0 +1,4 @@
+split,total_records,source_overlap_records,target_overlap_records,pair_overlap_records,source_overlap_rate,target_overlap_rate,pair_overlap_rate
+validation,3,0,3,0,0.0,100.0,0.0
+test,3,2,3,2,66.66666666666666,100.0,66.66666666666666
+combined,6,2,6,2,33.33333333333333,100.0,33.33333333333333

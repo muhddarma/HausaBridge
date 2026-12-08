@@ -1,0 +1,7 @@
+integrity_check,Conventional random,Group-aware
+All required partitions present,True,True
+No missing required values,True,True
+Original dataset preserved,True,True
+Unique record IDs,True,True
+Valid partition names,True,True
+Zero cross-partition group overlap,False,True

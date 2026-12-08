@@ -1,0 +1,13 @@
+strategy,pair_id,group_id,split,hausa,english,exact_source_overlap,exact_target_overlap,exact_pair_overlap,normalized_source_overlap,normalized_target_overlap,normalized_pair_overlap,best_character_similarity,similarity_flag_75,similarity_flag_80,group_overlap
+Conventional random,SPLIT_024,G08,validation,Kasuwa a buɗe take.,The market is open.,False,True,False,False,True,False,0.7777777777777778,True,False,True
+Conventional random,SPLIT_009,G03,validation,Yara suna yin wasa.,Children are playing.,False,True,False,False,True,False,0.8823529411764706,True,True,True
+Conventional random,SPLIT_018,G06,validation,  HAƘURI YANA DA KYAU.  ,Patience is good.,False,True,False,True,True,True,1.0,True,True,True
+Conventional random,SPLIT_028,G10,test,Za mu tafi makaranta gobe.,We will go to school tomorrow.,True,True,True,True,True,True,1.0,True,True,True
+Conventional random,SPLIT_016,G06,test,Haƙuri yana da kyau.,Patience is good.,True,True,True,True,True,True,1.0,True,True,True
+Conventional random,SPLIT_010,G04,test,Yau ana ruwa.,It is raining today.,False,True,False,True,True,True,1.0,True,True,True
+Group-aware,SPLIT_004,G02,validation,Na sha ruwa.,I drank water.,False,False,False,False,False,False,0.64,False,False,False
+Group-aware,SPLIT_005,G02,validation,NA SHA RUWA.,I drank water.,False,False,False,False,False,False,0.64,False,False,False
+Group-aware,SPLIT_006,G02,validation,Na sha ruwa!,I drank water.,False,False,False,False,False,False,0.56,False,False,False
+Group-aware,SPLIT_025,G09,test,Mahaifiyata tana dafa abinci.,My mother is cooking food.,False,False,False,False,False,False,0.5490196078431373,False,False,False
+Group-aware,SPLIT_026,G09,test,MAHAIFIYATA TANA DAFA ABINCI.,My mother is cooking food.,False,False,False,False,False,False,0.5490196078431373,False,False,False
+Group-aware,SPLIT_027,G09,test,Mahaifiyata tana dafa abinci!,My mother is cooking food.,False,False,False,False,False,False,0.5490196078431373,False,False,False

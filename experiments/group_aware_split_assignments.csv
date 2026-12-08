@@ -1,0 +1,31 @@
+pair_id,group_id,hausa,english,provenance,training_approved,split
+SPLIT_001,G01,Ina son karatu.,I love reading.,AI-assisted controlled splitting example,False,train
+SPLIT_002,G01,Ina son karatu.,I love reading.,AI-assisted controlled splitting example,False,train
+SPLIT_003,G01,  INA SON KARATU.  ,I love reading.,AI-assisted controlled splitting example,False,train
+SPLIT_007,G03,Yara suna wasa.,Children are playing.,AI-assisted controlled splitting example,False,train
+SPLIT_008,G03,Yara suna wasa.,Children are playing.,AI-assisted controlled splitting example,False,train
+SPLIT_009,G03,Yara suna yin wasa.,Children are playing.,AI-assisted controlled splitting example,False,train
+SPLIT_010,G04,Yau ana ruwa.,It is raining today.,AI-assisted controlled splitting example,False,train
+SPLIT_011,G04,  Yau ana ruwa.  ,It is raining today.,AI-assisted controlled splitting example,False,train
+SPLIT_012,G04,Ana ruwa yau.,It is raining today.,AI-assisted controlled splitting example,False,train
+SPLIT_013,G05,Ƙoƙari yana da amfani.,Effort is useful.,AI-assisted controlled splitting example,False,train
+SPLIT_014,G05,ƘOƘARI YANA DA AMFANI.,Effort is useful.,AI-assisted controlled splitting example,False,train
+SPLIT_015,G05,Ƙoƙari yana da amfani!,Effort is useful.,AI-assisted controlled splitting example,False,train
+SPLIT_016,G06,Haƙuri yana da kyau.,Patience is good.,AI-assisted controlled splitting example,False,train
+SPLIT_017,G06,Haƙuri yana da kyau.,Patience is good.,AI-assisted controlled splitting example,False,train
+SPLIT_018,G06,  HAƘURI YANA DA KYAU.  ,Patience is good.,AI-assisted controlled splitting example,False,train
+SPLIT_019,G07,Ɗalibi yana karatu.,A student is reading.,AI-assisted controlled splitting example,False,train
+SPLIT_020,G07,ƊALIBI YANA KARATU.,A student is reading.,AI-assisted controlled splitting example,False,train
+SPLIT_021,G07,Ɗalibi yana karatu!,A student is reading.,AI-assisted controlled splitting example,False,train
+SPLIT_022,G08,Kasuwa tana buɗe.,The market is open.,AI-assisted controlled splitting example,False,train
+SPLIT_023,G08,Kasuwa tana buɗe.,The market is open.,AI-assisted controlled splitting example,False,train
+SPLIT_024,G08,Kasuwa a buɗe take.,The market is open.,AI-assisted controlled splitting example,False,train
+SPLIT_028,G10,Za mu tafi makaranta gobe.,We will go to school tomorrow.,AI-assisted controlled splitting example,False,train
+SPLIT_029,G10,Za mu tafi makaranta gobe.,We will go to school tomorrow.,AI-assisted controlled splitting example,False,train
+SPLIT_030,G10,Gobe za mu tafi makaranta.,We will go to school tomorrow.,AI-assisted controlled splitting example,False,train
+SPLIT_004,G02,Na sha ruwa.,I drank water.,AI-assisted controlled splitting example,False,validation
+SPLIT_005,G02,NA SHA RUWA.,I drank water.,AI-assisted controlled splitting example,False,validation
+SPLIT_006,G02,Na sha ruwa!,I drank water.,AI-assisted controlled splitting example,False,validation
+SPLIT_025,G09,Mahaifiyata tana dafa abinci.,My mother is cooking food.,AI-assisted controlled splitting example,False,test
+SPLIT_026,G09,MAHAIFIYATA TANA DAFA ABINCI.,My mother is cooking food.,AI-assisted controlled splitting example,False,test
+SPLIT_027,G09,Mahaifiyata tana dafa abinci!,My mother is cooking food.,AI-assisted controlled splitting example,False,test

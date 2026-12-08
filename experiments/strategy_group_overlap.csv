@@ -1,0 +1,7 @@
+strategy,split_a,split_b,shared_groups,overlapping_group_ids
+Conventional random,train,validation,3,"G03, G06, G08"
+Conventional random,train,test,3,"G04, G06, G10"
+Conventional random,validation,test,1,G06
+Group-aware,train,validation,0,
+Group-aware,train,test,0,
+Group-aware,validation,test,0,

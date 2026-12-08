@@ -1,0 +1,145 @@
+evaluation_id,evaluation_split,evaluation_source,training_id,training_source,similarity_score,similarity_percent,same_group,similarity_flag
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_029,Za mu tafi makaranta gobe.,0.4,40.0,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_025,Mahaifiyata tana dafa abinci.,0.25,25.0,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_013,Ƙoƙari yana da amfani.,0.2926829268292683,29.268292682926827,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_001,Ina son karatu.,0.23529411764705882,23.52941176470588,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_005,NA SHA RUWA.,0.3870967741935484,38.70967741935484,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_017,Haƙuri yana da kyau.,0.41025641025641024,41.02564102564102,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_006,Na sha ruwa!,0.3225806451612903,32.25806451612903,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.2926829268292683,29.268292682926827,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_012,Ana ruwa yau.,0.5,50.0,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_023,Kasuwa tana buɗe.,0.7777777777777778,77.77777777777779,True,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_002,Ina son karatu.,0.23529411764705882,23.52941176470588,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_003,  INA SON KARATU.  ,0.23529411764705882,23.52941176470588,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.25,25.0,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_004,Na sha ruwa.,0.3870967741935484,38.70967741935484,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_022,Kasuwa tana buɗe.,0.7777777777777778,77.77777777777779,True,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_027,Mahaifiyata tana dafa abinci!,0.20833333333333334,20.833333333333336,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_019,Ɗalibi yana karatu.,0.21052631578947367,21.052631578947366,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_030,Gobe za mu tafi makaranta.,0.35555555555555557,35.55555555555556,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_021,Ɗalibi yana karatu!,0.15789473684210525,15.789473684210526,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_008,Yara suna wasa.,0.23529411764705882,23.52941176470588,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_011,  Yau ana ruwa.  ,0.3125,31.25,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_015,Ƙoƙari yana da amfani!,0.24390243902439024,24.390243902439025,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_020,ƊALIBI YANA KARATU.,0.21052631578947367,21.052631578947366,False,False
+SPLIT_024,validation,Kasuwa a buɗe take.,SPLIT_007,Yara suna wasa.,0.23529411764705882,23.52941176470588,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_029,Za mu tafi makaranta gobe.,0.3111111111111111,31.11111111111111,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_025,Mahaifiyata tana dafa abinci.,0.4166666666666667,41.66666666666667,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_013,Ƙoƙari yana da amfani.,0.34146341463414637,34.146341463414636,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_001,Ina son karatu.,0.29411764705882354,29.411764705882355,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_005,NA SHA RUWA.,0.5161290322580645,51.61290322580645,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_017,Haƙuri yana da kyau.,0.41025641025641024,41.02564102564102,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_006,Na sha ruwa!,0.45161290322580644,45.16129032258064,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.34146341463414637,34.146341463414636,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_012,Ana ruwa yau.,0.5,50.0,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_023,Kasuwa tana buɗe.,0.3888888888888889,38.88888888888889,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_002,Ina son karatu.,0.29411764705882354,29.411764705882355,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_003,  INA SON KARATU.  ,0.29411764705882354,29.411764705882355,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.4166666666666667,41.66666666666667,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_004,Na sha ruwa.,0.5161290322580645,51.61290322580645,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_022,Kasuwa tana buɗe.,0.3888888888888889,38.88888888888889,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_027,Mahaifiyata tana dafa abinci!,0.375,37.5,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_019,Ɗalibi yana karatu.,0.3157894736842105,31.57894736842105,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_030,Gobe za mu tafi makaranta.,0.26666666666666666,26.666666666666668,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_021,Ɗalibi yana karatu!,0.2631578947368421,26.31578947368421,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_008,Yara suna wasa.,0.8823529411764706,88.23529411764706,True,True
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_011,  Yau ana ruwa.  ,0.5625,56.25,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_015,Ƙoƙari yana da amfani!,0.2926829268292683,29.268292682926827,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_020,ƊALIBI YANA KARATU.,0.3157894736842105,31.57894736842105,False,False
+SPLIT_009,validation,Yara suna yin wasa.,SPLIT_007,Yara suna wasa.,0.8823529411764706,88.23529411764706,True,True
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_029,Za mu tafi makaranta gobe.,0.391304347826087,39.130434782608695,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_025,Mahaifiyata tana dafa abinci.,0.5306122448979592,53.06122448979592,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_013,Ƙoƙari yana da amfani.,0.6666666666666666,66.66666666666666,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_001,Ina son karatu.,0.5142857142857142,51.42857142857142,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_005,NA SHA RUWA.,0.4375,43.75,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_017,Haƙuri yana da kyau.,1.0,100.0,True,True
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_006,Na sha ruwa!,0.375,37.5,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.6666666666666666,66.66666666666666,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_012,Ana ruwa yau.,0.6060606060606061,60.60606060606061,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_023,Kasuwa tana buɗe.,0.4864864864864865,48.64864864864865,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_002,Ina son karatu.,0.5142857142857142,51.42857142857142,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_003,  INA SON KARATU.  ,0.5142857142857142,51.42857142857142,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.5306122448979592,53.06122448979592,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_004,Na sha ruwa.,0.4375,43.75,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_022,Kasuwa tana buɗe.,0.4864864864864865,48.64864864864865,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_027,Mahaifiyata tana dafa abinci!,0.4897959183673469,48.97959183673469,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_019,Ɗalibi yana karatu.,0.6153846153846154,61.53846153846154,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_030,Gobe za mu tafi makaranta.,0.34782608695652173,34.78260869565217,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_021,Ɗalibi yana karatu!,0.5641025641025641,56.41025641025641,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_008,Yara suna wasa.,0.45714285714285713,45.714285714285715,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_011,  Yau ana ruwa.  ,0.5454545454545454,54.54545454545454,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_015,Ƙoƙari yana da amfani!,0.6190476190476191,61.904761904761905,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_020,ƊALIBI YANA KARATU.,0.6153846153846154,61.53846153846154,False,False
+SPLIT_018,validation,  HAƘURI YANA DA KYAU.  ,SPLIT_007,Yara suna wasa.,0.45714285714285713,45.714285714285715,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_029,Za mu tafi makaranta gobe.,1.0,100.0,True,True
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_025,Mahaifiyata tana dafa abinci.,0.32727272727272727,32.72727272727273,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_013,Ƙoƙari yana da amfani.,0.2916666666666667,29.166666666666668,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_001,Ina son karatu.,0.43902439024390244,43.90243902439025,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_005,NA SHA RUWA.,0.2631578947368421,26.31578947368421,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_017,Haƙuri yana da kyau.,0.21739130434782608,21.73913043478261,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_006,Na sha ruwa!,0.21052631578947367,21.052631578947366,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.2916666666666667,29.166666666666668,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_012,Ana ruwa yau.,0.3076923076923077,30.76923076923077,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_023,Kasuwa tana buɗe.,0.5116279069767442,51.162790697674424,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_002,Ina son karatu.,0.43902439024390244,43.90243902439025,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_003,  INA SON KARATU.  ,0.43902439024390244,43.90243902439025,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.32727272727272727,32.72727272727273,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_004,Na sha ruwa.,0.2631578947368421,26.31578947368421,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_022,Kasuwa tana buɗe.,0.5116279069767442,51.162790697674424,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_027,Mahaifiyata tana dafa abinci!,0.2909090909090909,29.09090909090909,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_019,Ɗalibi yana karatu.,0.35555555555555557,35.55555555555556,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_030,Gobe za mu tafi makaranta.,0.8076923076923077,80.76923076923077,True,True
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_021,Ɗalibi yana karatu!,0.3111111111111111,31.11111111111111,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_008,Yara suna wasa.,0.34146341463414637,34.146341463414636,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_011,  Yau ana ruwa.  ,0.2564102564102564,25.64102564102564,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_015,Ƙoƙari yana da amfani!,0.25,25.0,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_020,ƊALIBI YANA KARATU.,0.35555555555555557,35.55555555555556,False,False
+SPLIT_028,test,Za mu tafi makaranta gobe.,SPLIT_007,Yara suna wasa.,0.34146341463414637,34.146341463414636,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_029,Za mu tafi makaranta gobe.,0.391304347826087,39.130434782608695,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_025,Mahaifiyata tana dafa abinci.,0.5306122448979592,53.06122448979592,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_013,Ƙoƙari yana da amfani.,0.6666666666666666,66.66666666666666,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_001,Ina son karatu.,0.5142857142857142,51.42857142857142,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_005,NA SHA RUWA.,0.4375,43.75,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_017,Haƙuri yana da kyau.,1.0,100.0,True,True
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_006,Na sha ruwa!,0.375,37.5,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.6666666666666666,66.66666666666666,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_012,Ana ruwa yau.,0.6060606060606061,60.60606060606061,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_023,Kasuwa tana buɗe.,0.4864864864864865,48.64864864864865,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_002,Ina son karatu.,0.5142857142857142,51.42857142857142,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_003,  INA SON KARATU.  ,0.5142857142857142,51.42857142857142,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.5306122448979592,53.06122448979592,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_004,Na sha ruwa.,0.4375,43.75,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_022,Kasuwa tana buɗe.,0.4864864864864865,48.64864864864865,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_027,Mahaifiyata tana dafa abinci!,0.4897959183673469,48.97959183673469,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_019,Ɗalibi yana karatu.,0.6153846153846154,61.53846153846154,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_030,Gobe za mu tafi makaranta.,0.34782608695652173,34.78260869565217,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_021,Ɗalibi yana karatu!,0.5641025641025641,56.41025641025641,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_008,Yara suna wasa.,0.45714285714285713,45.714285714285715,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_011,  Yau ana ruwa.  ,0.5454545454545454,54.54545454545454,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_015,Ƙoƙari yana da amfani!,0.6190476190476191,61.904761904761905,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_020,ƊALIBI YANA KARATU.,0.6153846153846154,61.53846153846154,False,False
+SPLIT_016,test,Haƙuri yana da kyau.,SPLIT_007,Yara suna wasa.,0.45714285714285713,45.714285714285715,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_029,Za mu tafi makaranta gobe.,0.41025641025641024,41.02564102564102,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_025,Mahaifiyata tana dafa abinci.,0.42857142857142855,42.857142857142854,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_013,Ƙoƙari yana da amfani.,0.4,40.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_001,Ina son karatu.,0.42857142857142855,42.857142857142854,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_005,NA SHA RUWA.,0.72,72.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_017,Haƙuri yana da kyau.,0.42424242424242425,42.42424242424242,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_006,Na sha ruwa!,0.64,64.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_014,ƘOƘARI YANA DA AMFANI.,0.4,40.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_012,Ana ruwa yau.,0.6923076923076923,69.23076923076923,True,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_023,Kasuwa tana buɗe.,0.6,60.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_002,Ina son karatu.,0.42857142857142855,42.857142857142854,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_003,  INA SON KARATU.  ,0.42857142857142855,42.857142857142854,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_026,MAHAIFIYATA TANA DAFA ABINCI.,0.42857142857142855,42.857142857142854,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_004,Na sha ruwa.,0.72,72.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_022,Kasuwa tana buɗe.,0.6,60.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_027,Mahaifiyata tana dafa abinci!,0.38095238095238093,38.095238095238095,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_019,Ɗalibi yana karatu.,0.5,50.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_030,Gobe za mu tafi makaranta.,0.358974358974359,35.8974358974359,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_021,Ɗalibi yana karatu!,0.4375,43.75,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_008,Yara suna wasa.,0.6428571428571429,64.28571428571429,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_011,  Yau ana ruwa.  ,1.0,100.0,True,True
+SPLIT_010,test,Yau ana ruwa.,SPLIT_015,Ƙoƙari yana da amfani!,0.34285714285714286,34.285714285714285,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_020,ƊALIBI YANA KARATU.,0.5,50.0,False,False
+SPLIT_010,test,Yau ana ruwa.,SPLIT_007,Yara suna wasa.,0.6428571428571429,64.28571428571429,False,False

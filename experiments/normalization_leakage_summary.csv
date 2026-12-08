@@ -1,0 +1,4 @@
+split,total_records,exact_overlap_records,normalized_overlap_records,additional_records_detected,exact_overlap_rate,normalized_overlap_rate,percentage_point_increase,relative_increase_percent
+validation,3,0,1,1,0.0,33.33333333333333,33.33333333333333,
+test,3,2,3,1,66.66666666666666,100.0,33.33333333333334,50.0
+combined,6,2,4,2,33.33333333333333,66.66666666666666,33.33333333333333,100.0

@@ -1,0 +1,4 @@
+split_a,split_b,shared_record_ids,shared_groups,overlapping_group_ids
+train,validation,0,3,"G03, G06, G08"
+train,test,0,3,"G04, G06, G10"
+validation,test,0,1,G06

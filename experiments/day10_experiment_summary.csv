@@ -1,0 +1,3 @@
+strategy,random_seed,total_records,training_records,validation_records,test_records,total_groups,cross_partition_groups,group_overlap_rate_percent,affected_records,affected_record_rate_percent,evaluation_records,exact_pair_overlap_percent,normalized_pair_overlap_percent,similarity_flag_75_percent,similarity_flag_80_percent,maximum_character_similarity_percent,record_retention_percent,structural_verdict,training_approved_records,model_finetuning_performed
+Conventional random,42,30,24,3,3,10,5,50.0,15,50.0,6,33.33333333333333,66.66666666666666,100.0,83.33333333333334,100.0,100.0,FAIL — Partition integrity review required,0,False
+Group-aware,42,30,24,3,3,10,0,0.0,0,0.0,6,0.0,0.0,0.0,0.0,64.0,100.0,PASS — Structural integrity checks passed,0,False

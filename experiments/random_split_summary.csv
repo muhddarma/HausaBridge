@@ -1,0 +1,4 @@
+split,records,percentage,unique_ids,unique_groups
+train,24,80.0,24,10
+validation,3,10.0,3,3
+test,3,10.0,3,3
