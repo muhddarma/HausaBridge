@@ -225,3 +225,47 @@ These figures represent exploratory experiments using 30 controlled parallel rec
 The results demonstrate reduced detected overlap rather than proof of complete leakage prevention or improved translation accuracy.
 
 All original records were preserved. No actual NLLB fine-tuning was performed.
+
+## Day 11 — Parameter-Efficient Fine-Tuning and LoRA Configuration
+
+### Figure 1 — LoRA Parameter Efficiency
+
+![LoRA Parameter Efficiency](lora_parameter_efficiency.png)
+
+Compares the trainable parameter requirements of full NLLB fine-tuning and rank-8 LoRA adaptation using a logarithmic scale.
+
+### Figure 2 — LoRA Rank Sensitivity
+
+![LoRA Rank Sensitivity](lora_rank_sensitivity.png)
+
+Illustrates the analytical relationship between LoRA rank and adapter parameter count.
+
+Only the selected rank-8 configuration was instantiated for experimental verification.
+
+### Figure 3 — Target Module Comparison
+
+![LoRA Target Module Comparison](lora_target_module_comparison.png)
+
+Compares estimated adapter parameter requirements across alternative attention projection selections.
+
+### Figure 4 — Forward-Pass Comparison
+
+![LoRA Forward-Pass Comparison](lora_forward_pass_comparison.png)
+
+Compares cross-entropy loss before and after standard LoRA initialization using the same demonstration batch.
+
+### Figure 5 — Gradient Propagation
+
+![LoRA Gradient Propagation](lora_gradient_propagation.png)
+
+Illustrates gradient propagation across frozen pretrained parameters and LoRA A and B matrices.
+
+The reported gradient statistic is the sum of individual parameter-tensor gradient norms.
+
+### Research Interpretation
+
+These figures investigate adapter configuration, parameter efficiency and computational consistency.
+
+They do not establish translation accuracy improvement or comparative training memory savings.
+
+No optimizer updates or corpus-based NLLB fine-tuning were performed.
