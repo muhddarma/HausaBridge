@@ -1,0 +1,13 @@
+component,attention_type,projection,module_count,weight_parameters
+decoder,cross_attention,k_proj,12,12582912
+decoder,cross_attention,out_proj,12,12582912
+decoder,cross_attention,q_proj,12,12582912
+decoder,cross_attention,v_proj,12,12582912
+decoder,self_attention,k_proj,12,12582912
+decoder,self_attention,out_proj,12,12582912
+decoder,self_attention,q_proj,12,12582912
+decoder,self_attention,v_proj,12,12582912
+encoder,self_attention,k_proj,12,12582912
+encoder,self_attention,out_proj,12,12582912
+encoder,self_attention,q_proj,12,12582912
+encoder,self_attention,v_proj,12,12582912

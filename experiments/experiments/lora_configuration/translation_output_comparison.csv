@@ -1,0 +1,6 @@
+pair_id,hausa,english,baseline_translation,initialized_lora_translation,translation_identical
+DEMO_001,Na sha ruwa.,I drank water.,I drank water.,I drank water.,True
+DEMO_002,Mahaifiyata tana dafa abinci.,My mother is cooking food.,My mother was a cook.,My mother was a cook.,True
+DEMO_003,Za mu tafi makaranta gobe da safe.,We will go to school tomorrow morning.,We go to school in the morning.,We go to school in the morning.,True
+DEMO_004,Yau ana ruwa.,It is raining today.,Today it is raining.,Today it is raining.,True
+DEMO_005,Ina koyon yadda ake amfani da kwamfuta.,I am learning how to use a computer.,I was learning to use a computer.,I was learning to use a computer.,True

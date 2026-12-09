@@ -1,0 +1,654 @@
+parameter_name,shape,parameter_count,trainable,is_lora_parameter,dtype
+base_model.model.model.shared.weight,"(256206, 1024)",262354944,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.0.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.0.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.0.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.0.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.0.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.0.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.0.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.0.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.1.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.1.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.1.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.1.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.1.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.1.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.1.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.1.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.2.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.2.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.2.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.2.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.2.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.2.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.2.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.2.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.3.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.3.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.3.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.3.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.3.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.3.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.3.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.3.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.4.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.4.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.4.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.4.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.4.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.4.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.4.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.4.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.5.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.5.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.5.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.5.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.5.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.5.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.5.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.5.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.6.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.6.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.6.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.6.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.6.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.6.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.6.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.6.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.7.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.7.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.7.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.7.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.7.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.7.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.7.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.7.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.8.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.8.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.8.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.8.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.8.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.8.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.8.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.8.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.9.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.9.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.9.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.9.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.9.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.9.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.9.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.9.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.10.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.10.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.10.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.10.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.10.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.10.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.10.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.10.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.11.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.11.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.11.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.encoder.layers.11.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.11.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.encoder.layers.11.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.encoder.layers.11.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layers.11.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.encoder.layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.0.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.0.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.0.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.0.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.0.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.1.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.1.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.1.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.1.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.1.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.2.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.2.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.2.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.2.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.2.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.3.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.3.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.3.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.3.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.3.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.4.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.4.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.4.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.4.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.4.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.5.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.5.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.5.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.5.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.5.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.6.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.6.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.6.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.6.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.6.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.7.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.7.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.7.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.7.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.7.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.8.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.8.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.8.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.8.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.8.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.9.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.9.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.9.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.9.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.9.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.10.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.10.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.10.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.10.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.10.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.self_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.self_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.self_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.self_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.self_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.k_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.k_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.v_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.v_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.v_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.encoder_attn.v_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.encoder_attn.q_proj.base_layer.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.q_proj.base_layer.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.q_proj.lora_A.default.weight,"(8, 1024)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.encoder_attn.q_proj.lora_B.default.weight,"(1024, 8)",8192,True,True,torch.float32
+base_model.model.model.decoder.layers.11.encoder_attn.out_proj.weight,"(1024, 1024)",1048576,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn.out_proj.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.encoder_attn_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.fc1.weight,"(4096, 1024)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.11.fc1.bias,"(4096,)",4096,False,False,torch.float16
+base_model.model.model.decoder.layers.11.fc2.weight,"(1024, 4096)",4194304,False,False,torch.float16
+base_model.model.model.decoder.layers.11.fc2.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.final_layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layers.11.final_layer_norm.bias,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layer_norm.weight,"(1024,)",1024,False,False,torch.float16
+base_model.model.model.decoder.layer_norm.bias,"(1024,)",1024,False,False,torch.float16

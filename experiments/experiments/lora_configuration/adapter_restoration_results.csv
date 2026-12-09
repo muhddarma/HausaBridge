@@ -1,0 +1,7 @@
+metric,value
+baseline_loss,1.16015625
+restored_adapter_loss,1.16015625
+maximum_logit_difference,0.0
+restored_logits_equivalent,True
+restored_adapter_weights_identical,True
+adapter_checkpoint_mib,4.519218444824219

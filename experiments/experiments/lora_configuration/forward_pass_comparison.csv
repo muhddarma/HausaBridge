@@ -1,0 +1,8 @@
+metric,value
+baseline_loss,1.16015625
+initialized_lora_loss,1.16015625
+absolute_loss_difference,0.0
+maximum_logit_difference,0.0
+mean_logit_difference,0.0
+logits_equivalent,True
+generated_ids_identical,True

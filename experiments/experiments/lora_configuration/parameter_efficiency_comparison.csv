@@ -1,0 +1,3 @@
+configuration,base_parameters,adapter_parameters,total_parameters,trainable_parameters,frozen_parameters,trainable_percentage
+Full fine-tuning,615073792,0,615073792,615073792,0,100.0
+LoRA rank 8,615073792,1179648,616253440,1179648,615073792,0.1914225419983051

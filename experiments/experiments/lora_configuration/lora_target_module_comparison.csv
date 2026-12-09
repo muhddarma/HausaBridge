@@ -1,0 +1,6 @@
+configuration,targets,rank,target_module_count,adapter_parameters,trainable_percentage
+Query only,q_proj,8,36,589824,0.0958029652348337
+Value only,v_proj,8,36,589824,0.0958029652348337
+Query and value,"q_proj, v_proj",8,72,1179648,0.1914225419983051
+"Query, key and value","q_proj, k_proj, v_proj",8,108,1769472,0.2868592563572195
+All attention projections,"q_proj, k_proj, v_proj, out_proj",8,144,2359296,0.38211363236820894

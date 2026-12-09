@@ -1,0 +1,3 @@
+matrix_type,matrix_count,total_parameters,nonzero_elements,zero_initialized_matrices
+A,72,589824,589824,0
+B,72,589824,0,72
