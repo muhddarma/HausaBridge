@@ -46,3 +46,42 @@ This is an educational regression model,
 not a Hausa-English translation model.
 
 Optimizer state is not included.
+
+## Day 11 — Initialized NLLB LoRA Adapter
+
+### Base Model
+
+facebook/nllb-200-distilled-600M
+
+### Adapter Configuration
+
+| Component | Value |
+|---|---|
+| Adaptation method | LoRA |
+| Task | Sequence-to-sequence language modeling |
+| Rank | 8 |
+| Alpha | 16 |
+| Dropout | 0.05 |
+| Target modules | q_proj, v_proj |
+| Bias training | None |
+| Optimizer updates | 0 |
+
+### Checkpoint Purpose
+
+The initialized adapter checkpoint supports verification of adapter serialization, restoration and computational consistency.
+
+It is not a fine-tuned Hausa-English translation model.
+
+### Storage and Licensing
+
+The adapter weights are retained privately pending review of applicable model usage and redistribution conditions.
+
+The adapter configuration may be documented separately.
+
+The full pretrained NLLB model is not redistributed through this repository.
+
+### Research Resources
+
+[LoRA Configuration Experiments](../experiments/lora_configuration/README.md)
+
+No translation accuracy improvement has been established.
