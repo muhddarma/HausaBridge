@@ -486,3 +486,36 @@ Day 10 controlled datasets, partition assignments and leakage audit results are 
 Structural integrity does not establish linguistic quality, independent evaluation validity or legal permission for model training.
 
 All controlled records remain unapproved for training. Provenance, licensing, linguistic review and independent evaluation requirements must be addressed before actual NLLB fine-tuning.
+
+## Day 11 — LoRA Configuration and Gradient Verification
+
+Date: December 9, 2026
+
+The existing five Hausa-English demonstration pairs were reused to investigate parameter-efficient adapter integration, forward propagation and gradient behavior.
+
+No new training corpus was introduced.
+
+### Dataset Usage
+
+- Demonstration records: 5
+- Protected development expressions: 20
+- Training-approved corpus records: 0
+- Optimizer updates: 0
+
+The demonstration pairs were used for computational verification rather than model optimization.
+
+The protected figurative-language development dataset remains separate.
+
+No external corpus records were used for this experiment.
+
+### Research Resources
+
+[LoRA Configuration Experiments](../experiments/lora_configuration/README.md)
+
+### Research Integrity
+
+Gradient calculation does not constitute parameter optimization.
+
+The experiment does not establish translation accuracy improvement or training-data suitability.
+
+Actual corpus-based fine-tuning remains conditional on appropriate data permissions, linguistic review and leakage auditing.
