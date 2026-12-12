@@ -82,6 +82,45 @@ The full pretrained NLLB model is not redistributed through this repository.
 
 ### Research Resources
 
+## Day 12 — Trained NLLB LoRA Adapter
+
+### Model configuration
+
+- Base model: facebook/nllb-200-distilled-600M
+- Source language: Hausa
+- Target language: English
+- Adaptation method: Low-Rank Adaptation
+- LoRA rank: 8
+- LoRA alpha: 16
+- LoRA dropout: 0.05
+- Target modules: q_proj and v_proj
+- Optimizer: AdamW
+- Learning rate: 0.0001
+- Weight decay: 0.0
+- Training epochs: 5
+- Batch size: 2
+- Optimizer steps: 120
+- Adapter parameters: 1,179,648
+- Random seed: 42
+
+### Checkpoint verification
+
+The selected adapter is chosen using minimum validation loss.
+
+Independent checkpoint restoration verifies the saved adapter weights, equivalent logits, identical translations and consistent validation and test losses.
+
+Persistent epoch-level checkpoints are maintained in private Google Drive storage.
+
+### Research restrictions
+
+The trained adapter is intended for exploratory research and educational experimentation.
+
+Third-party model licensing and corpus redistribution permissions must be reviewed before public distribution.
+
+The complete base model and private training checkpoints are not included in the public repository.
+
+See `experiments/lora_finetuning_pilot_clean/README.md` for measured experimental results.
+
 [LoRA Configuration Experiments](../experiments/lora_configuration/README.md)
 
 No translation accuracy improvement has been established.
