@@ -1,0 +1,7 @@
+record_id,hausa,english,pretrained_translation,adapted_translation,translation_changed
+PILOT_017,Iska tana kaɗawa sosai.,The wind is blowing strongly.,The wind was strong.,The wind is very strong.,True
+PILOT_018,Iska tana kaɗawa a hankali.,The wind is blowing gently.,The wind is slowly blowing.,The wind is slowly blowing.,False
+PILOT_019,Likita ya duba mara lafiya.,The doctor examined the patient.,The doctor examined the patient.,The doctor examined the patient.,False
+PILOT_020,Likita ya taimaki mara lafiya.,The doctor helped the patient.,The doctor helped the patient.,The doctor helped the patient.,False
+PILOT_055,Sun dasa bishiya a lambu.,They planted a tree in the garden.,They planted a tree in a garden.,They planted a tree in a garden.,False
+PILOT_056,Sun dasa furanni a lambu.,They planted flowers in the garden.,They planted flowers in a garden.,They planted flowers in a garden.,False

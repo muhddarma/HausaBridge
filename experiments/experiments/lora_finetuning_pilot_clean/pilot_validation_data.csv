@@ -1,0 +1,7 @@
+record_id,group_id,hausa,english,provenance,linguistic_review_completed,permission_confirmed,training_approved,normalized_source,normalized_target,split
+PILOT_031,G16,Mun kammala aikin yau.,We completed today's work.,AI-assisted controlled corpus,True,True,False,mun kammala aikin yau.,we completed today's work.,validation
+PILOT_032,G16,Mun fara aikin yau.,We started today's work.,AI-assisted controlled corpus,True,True,False,mun fara aikin yau.,we started today's work.,validation
+PILOT_035,G18,Ba na cin nama.,I do not eat meat.,AI-assisted controlled corpus,True,True,False,ba na cin nama.,i do not eat meat.,validation
+PILOT_036,G18,Ba na cin kifi.,I do not eat fish.,AI-assisted controlled corpus,True,True,False,ba na cin kifi.,i do not eat fish.,validation
+PILOT_047,G24,Mun haɗu a bakin hanya.,We met by the roadside.,AI-assisted controlled corpus,True,True,False,mun haɗu a bakin hanya.,we met by the roadside.,validation
+PILOT_048,G24,Mun haɗu a tashar mota.,We met at the motor park.,AI-assisted controlled corpus,True,True,False,mun haɗu a tashar mota.,we met at the motor park.,validation

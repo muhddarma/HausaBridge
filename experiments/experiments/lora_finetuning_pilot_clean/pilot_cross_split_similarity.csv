@@ -1,0 +1,613 @@
+partition_a,partition_b,record_a,record_b,hausa_a,hausa_b,character_similarity,review_flag
+train,validation,PILOT_001,PILOT_031,Yaron yana karanta littafi.,Mun kammala aikin yau.,0.24489795918367346,False
+train,validation,PILOT_001,PILOT_032,Yaron yana karanta littafi.,Mun fara aikin yau.,0.30434782608695654,False
+train,validation,PILOT_001,PILOT_035,Yaron yana karanta littafi.,Ba na cin nama.,0.38095238095238093,False
+train,validation,PILOT_001,PILOT_036,Yaron yana karanta littafi.,Ba na cin kifi.,0.47619047619047616,False
+train,validation,PILOT_001,PILOT_047,Yaron yana karanta littafi.,Mun haɗu a bakin hanya.,0.12,False
+train,validation,PILOT_001,PILOT_048,Yaron yana karanta littafi.,Mun haɗu a tashar mota.,0.24,False
+train,validation,PILOT_002,PILOT_031,Yaron yana duba littafi.,Mun kammala aikin yau.,0.30434782608695654,False
+train,validation,PILOT_002,PILOT_032,Yaron yana duba littafi.,Mun fara aikin yau.,0.37209302325581395,False
+train,validation,PILOT_002,PILOT_035,Yaron yana duba littafi.,Ba na cin nama.,0.41025641025641024,False
+train,validation,PILOT_002,PILOT_036,Yaron yana duba littafi.,Ba na cin kifi.,0.5128205128205128,False
+train,validation,PILOT_002,PILOT_047,Yaron yana duba littafi.,Mun haɗu a bakin hanya.,0.1276595744680851,False
+train,validation,PILOT_002,PILOT_048,Yaron yana duba littafi.,Mun haɗu a tashar mota.,0.2553191489361702,False
+train,validation,PILOT_003,PILOT_031,Amina ta sayi tumatir.,Mun kammala aikin yau.,0.3181818181818182,False
+train,validation,PILOT_003,PILOT_032,Amina ta sayi tumatir.,Mun fara aikin yau.,0.2926829268292683,False
+train,validation,PILOT_003,PILOT_035,Amina ta sayi tumatir.,Ba na cin nama.,0.43243243243243246,False
+train,validation,PILOT_003,PILOT_036,Amina ta sayi tumatir.,Ba na cin kifi.,0.43243243243243246,False
+train,validation,PILOT_003,PILOT_047,Amina ta sayi tumatir.,Mun haɗu a bakin hanya.,0.26666666666666666,False
+train,validation,PILOT_003,PILOT_048,Amina ta sayi tumatir.,Mun haɗu a tashar mota.,0.35555555555555557,False
+train,validation,PILOT_004,PILOT_031,Amina ta sayi albasa.,Mun kammala aikin yau.,0.27906976744186046,False
+train,validation,PILOT_004,PILOT_032,Amina ta sayi albasa.,Mun fara aikin yau.,0.25,False
+train,validation,PILOT_004,PILOT_035,Amina ta sayi albasa.,Ba na cin nama.,0.3888888888888889,False
+train,validation,PILOT_004,PILOT_036,Amina ta sayi albasa.,Ba na cin kifi.,0.3888888888888889,False
+train,validation,PILOT_004,PILOT_047,Amina ta sayi albasa.,Mun haɗu a bakin hanya.,0.3181818181818182,False
+train,validation,PILOT_004,PILOT_048,Amina ta sayi albasa.,Mun haɗu a tashar mota.,0.36363636363636365,False
+train,validation,PILOT_005,PILOT_031,Muna jiran motar bas.,Mun kammala aikin yau.,0.46511627906976744,False
+train,validation,PILOT_005,PILOT_032,Muna jiran motar bas.,Mun fara aikin yau.,0.5,False
+train,validation,PILOT_005,PILOT_035,Muna jiran motar bas.,Ba na cin nama.,0.5,False
+train,validation,PILOT_005,PILOT_036,Muna jiran motar bas.,Ba na cin kifi.,0.3888888888888889,False
+train,validation,PILOT_005,PILOT_047,Muna jiran motar bas.,Mun haɗu a bakin hanya.,0.45454545454545453,False
+train,validation,PILOT_005,PILOT_048,Muna jiran motar bas.,Mun haɗu a tashar mota.,0.5454545454545454,False
+train,validation,PILOT_006,PILOT_031,Muna jiran jirgin ƙasa.,Mun kammala aikin yau.,0.4888888888888889,False
+train,validation,PILOT_006,PILOT_032,Muna jiran jirgin ƙasa.,Mun fara aikin yau.,0.5238095238095238,False
+train,validation,PILOT_006,PILOT_035,Muna jiran jirgin ƙasa.,Ba na cin nama.,0.47368421052631576,False
+train,validation,PILOT_006,PILOT_036,Muna jiran jirgin ƙasa.,Ba na cin kifi.,0.3684210526315789,False
+train,validation,PILOT_006,PILOT_047,Muna jiran jirgin ƙasa.,Mun haɗu a bakin hanya.,0.5217391304347826,False
+train,validation,PILOT_006,PILOT_048,Muna jiran jirgin ƙasa.,Mun haɗu a tashar mota.,0.391304347826087,False
+train,validation,PILOT_007,PILOT_031,Malam ya rubuta tambaya.,Mun kammala aikin yau.,0.391304347826087,False
+train,validation,PILOT_007,PILOT_032,Malam ya rubuta tambaya.,Mun fara aikin yau.,0.37209302325581395,False
+train,validation,PILOT_007,PILOT_035,Malam ya rubuta tambaya.,Ba na cin nama.,0.15384615384615385,False
+train,validation,PILOT_007,PILOT_036,Malam ya rubuta tambaya.,Ba na cin kifi.,0.2564102564102564,False
+train,validation,PILOT_007,PILOT_047,Malam ya rubuta tambaya.,Mun haɗu a bakin hanya.,0.425531914893617,False
+train,validation,PILOT_007,PILOT_048,Malam ya rubuta tambaya.,Mun haɗu a tashar mota.,0.425531914893617,False
+train,validation,PILOT_008,PILOT_031,Malam ya rubuta amsa.,Mun kammala aikin yau.,0.4186046511627907,False
+train,validation,PILOT_008,PILOT_032,Malam ya rubuta amsa.,Mun fara aikin yau.,0.4,False
+train,validation,PILOT_008,PILOT_035,Malam ya rubuta amsa.,Ba na cin nama.,0.16666666666666666,False
+train,validation,PILOT_008,PILOT_036,Malam ya rubuta amsa.,Ba na cin kifi.,0.2777777777777778,False
+train,validation,PILOT_008,PILOT_047,Malam ya rubuta amsa.,Mun haɗu a bakin hanya.,0.3181818181818182,False
+train,validation,PILOT_008,PILOT_048,Malam ya rubuta amsa.,Mun haɗu a tashar mota.,0.5,False
+train,validation,PILOT_009,PILOT_031,Ƙofar gidan a rufe take.,Mun kammala aikin yau.,0.2608695652173913,False
+train,validation,PILOT_009,PILOT_032,Ƙofar gidan a rufe take.,Mun fara aikin yau.,0.46511627906976744,False
+train,validation,PILOT_009,PILOT_035,Ƙofar gidan a rufe take.,Ba na cin nama.,0.41025641025641024,False
+train,validation,PILOT_009,PILOT_036,Ƙofar gidan a rufe take.,Ba na cin kifi.,0.358974358974359,False
+train,validation,PILOT_009,PILOT_047,Ƙofar gidan a rufe take.,Mun haɗu a bakin hanya.,0.2978723404255319,False
+train,validation,PILOT_009,PILOT_048,Ƙofar gidan a rufe take.,Mun haɗu a tashar mota.,0.2553191489361702,False
+train,validation,PILOT_010,PILOT_031,Ƙofar gidan a buɗe take.,Mun kammala aikin yau.,0.2608695652173913,False
+train,validation,PILOT_010,PILOT_032,Ƙofar gidan a buɗe take.,Mun fara aikin yau.,0.46511627906976744,False
+train,validation,PILOT_010,PILOT_035,Ƙofar gidan a buɗe take.,Ba na cin nama.,0.41025641025641024,False
+train,validation,PILOT_010,PILOT_036,Ƙofar gidan a buɗe take.,Ba na cin kifi.,0.358974358974359,False
+train,validation,PILOT_010,PILOT_047,Ƙofar gidan a buɗe take.,Mun haɗu a bakin hanya.,0.3404255319148936,False
+train,validation,PILOT_010,PILOT_048,Ƙofar gidan a buɗe take.,Mun haɗu a tashar mota.,0.2553191489361702,False
+train,validation,PILOT_011,PILOT_031,Manomi yana shuka masara.,Mun kammala aikin yau.,0.3404255319148936,False
+train,validation,PILOT_011,PILOT_032,Manomi yana shuka masara.,Mun fara aikin yau.,0.36363636363636365,False
+train,validation,PILOT_011,PILOT_035,Manomi yana shuka masara.,Ba na cin nama.,0.45,False
+train,validation,PILOT_011,PILOT_036,Manomi yana shuka masara.,Ba na cin kifi.,0.35,False
+train,validation,PILOT_011,PILOT_047,Manomi yana shuka masara.,Mun haɗu a bakin hanya.,0.25,False
+train,validation,PILOT_011,PILOT_048,Manomi yana shuka masara.,Mun haɗu a tashar mota.,0.5,False
+train,validation,PILOT_012,PILOT_031,Manomi yana shuka gero.,Mun kammala aikin yau.,0.35555555555555557,False
+train,validation,PILOT_012,PILOT_032,Manomi yana shuka gero.,Mun fara aikin yau.,0.38095238095238093,False
+train,validation,PILOT_012,PILOT_035,Manomi yana shuka gero.,Ba na cin nama.,0.3684210526315789,False
+train,validation,PILOT_012,PILOT_036,Manomi yana shuka gero.,Ba na cin kifi.,0.3684210526315789,False
+train,validation,PILOT_012,PILOT_047,Manomi yana shuka gero.,Mun haɗu a bakin hanya.,0.2608695652173913,False
+train,validation,PILOT_012,PILOT_048,Manomi yana shuka gero.,Mun haɗu a tashar mota.,0.4782608695652174,False
+train,validation,PILOT_013,PILOT_031,Fatima tana wanke tufafi.,Mun kammala aikin yau.,0.425531914893617,False
+train,validation,PILOT_013,PILOT_032,Fatima tana wanke tufafi.,Mun fara aikin yau.,0.4090909090909091,False
+train,validation,PILOT_013,PILOT_035,Fatima tana wanke tufafi.,Ba na cin nama.,0.4,False
+train,validation,PILOT_013,PILOT_036,Fatima tana wanke tufafi.,Ba na cin kifi.,0.5,False
+train,validation,PILOT_013,PILOT_047,Fatima tana wanke tufafi.,Mun haɗu a bakin hanya.,0.2916666666666667,False
+train,validation,PILOT_013,PILOT_048,Fatima tana wanke tufafi.,Mun haɗu a tashar mota.,0.375,False
+train,validation,PILOT_014,PILOT_031,Fatima tana wanke kwanoni.,Mun kammala aikin yau.,0.4166666666666667,False
+train,validation,PILOT_014,PILOT_032,Fatima tana wanke kwanoni.,Mun fara aikin yau.,0.35555555555555557,False
+train,validation,PILOT_014,PILOT_035,Fatima tana wanke kwanoni.,Ba na cin nama.,0.3902439024390244,False
+train,validation,PILOT_014,PILOT_036,Fatima tana wanke kwanoni.,Ba na cin kifi.,0.4878048780487805,False
+train,validation,PILOT_014,PILOT_047,Fatima tana wanke kwanoni.,Mun haɗu a bakin hanya.,0.2857142857142857,False
+train,validation,PILOT_014,PILOT_048,Fatima tana wanke kwanoni.,Mun haɗu a tashar mota.,0.3673469387755102,False
+train,validation,PILOT_015,PILOT_031,Na ajiye takalma a ɗaki.,Mun kammala aikin yau.,0.34782608695652173,False
+train,validation,PILOT_015,PILOT_032,Na ajiye takalma a ɗaki.,Mun fara aikin yau.,0.37209302325581395,False
+train,validation,PILOT_015,PILOT_035,Na ajiye takalma a ɗaki.,Ba na cin nama.,0.358974358974359,False
+train,validation,PILOT_015,PILOT_036,Na ajiye takalma a ɗaki.,Ba na cin kifi.,0.41025641025641024,False
+train,validation,PILOT_015,PILOT_047,Na ajiye takalma a ɗaki.,Mun haɗu a bakin hanya.,0.3829787234042553,False
+train,validation,PILOT_015,PILOT_048,Na ajiye takalma a ɗaki.,Mun haɗu a tashar mota.,0.46808510638297873,False
+train,validation,PILOT_016,PILOT_031,Na ajiye jaka a ɗaki.,Mun kammala aikin yau.,0.37209302325581395,False
+train,validation,PILOT_016,PILOT_032,Na ajiye jaka a ɗaki.,Mun fara aikin yau.,0.4,False
+train,validation,PILOT_016,PILOT_035,Na ajiye jaka a ɗaki.,Ba na cin nama.,0.3333333333333333,False
+train,validation,PILOT_016,PILOT_036,Na ajiye jaka a ɗaki.,Ba na cin kifi.,0.4444444444444444,False
+train,validation,PILOT_016,PILOT_047,Na ajiye jaka a ɗaki.,Mun haɗu a bakin hanya.,0.4090909090909091,False
+train,validation,PILOT_016,PILOT_048,Na ajiye jaka a ɗaki.,Mun haɗu a tashar mota.,0.3181818181818182,False
+train,validation,PILOT_021,PILOT_031,Baba ya gyara keke.,Mun kammala aikin yau.,0.2926829268292683,False
+train,validation,PILOT_021,PILOT_032,Baba ya gyara keke.,Mun fara aikin yau.,0.3684210526315789,False
+train,validation,PILOT_021,PILOT_035,Baba ya gyara keke.,Ba na cin nama.,0.47058823529411764,False
+train,validation,PILOT_021,PILOT_036,Baba ya gyara keke.,Ba na cin kifi.,0.47058823529411764,False
+train,validation,PILOT_021,PILOT_047,Baba ya gyara keke.,Mun haɗu a bakin hanya.,0.2857142857142857,False
+train,validation,PILOT_021,PILOT_048,Baba ya gyara keke.,Mun haɗu a tashar mota.,0.38095238095238093,False
+train,validation,PILOT_022,PILOT_031,Baba ya gyara kujera.,Mun kammala aikin yau.,0.32558139534883723,False
+train,validation,PILOT_022,PILOT_032,Baba ya gyara kujera.,Mun fara aikin yau.,0.4,False
+train,validation,PILOT_022,PILOT_035,Baba ya gyara kujera.,Ba na cin nama.,0.4444444444444444,False
+train,validation,PILOT_022,PILOT_036,Baba ya gyara kujera.,Ba na cin kifi.,0.4444444444444444,False
+train,validation,PILOT_022,PILOT_047,Baba ya gyara kujera.,Mun haɗu a bakin hanya.,0.2727272727272727,False
+train,validation,PILOT_022,PILOT_048,Baba ya gyara kujera.,Mun haɗu a tashar mota.,0.4090909090909091,False
+train,validation,PILOT_023,PILOT_031,Yara sun dawo daga filin wasa.,Mun kammala aikin yau.,0.5,False
+train,validation,PILOT_023,PILOT_032,Yara sun dawo daga filin wasa.,Mun fara aikin yau.,0.4489795918367347,False
+train,validation,PILOT_023,PILOT_035,Yara sun dawo daga filin wasa.,Ba na cin nama.,0.4888888888888889,False
+train,validation,PILOT_023,PILOT_036,Yara sun dawo daga filin wasa.,Ba na cin kifi.,0.4,False
+train,validation,PILOT_023,PILOT_047,Yara sun dawo daga filin wasa.,Mun haɗu a bakin hanya.,0.49056603773584906,False
+train,validation,PILOT_023,PILOT_048,Yara sun dawo daga filin wasa.,Mun haɗu a tashar mota.,0.41509433962264153,False
+train,validation,PILOT_024,PILOT_031,Yara sun dawo daga ɗakin karatu.,Mun kammala aikin yau.,0.5555555555555556,False
+train,validation,PILOT_024,PILOT_032,Yara sun dawo daga ɗakin karatu.,Mun fara aikin yau.,0.47058823529411764,False
+train,validation,PILOT_024,PILOT_035,Yara sun dawo daga ɗakin karatu.,Ba na cin nama.,0.46808510638297873,False
+train,validation,PILOT_024,PILOT_036,Yara sun dawo daga ɗakin karatu.,Ba na cin kifi.,0.425531914893617,False
+train,validation,PILOT_024,PILOT_047,Yara sun dawo daga ɗakin karatu.,Mun haɗu a bakin hanya.,0.5454545454545454,False
+train,validation,PILOT_024,PILOT_048,Yara sun dawo daga ɗakin karatu.,Mun haɗu a tashar mota.,0.43636363636363634,False
+train,validation,PILOT_025,PILOT_031,Na ji ƙarar waya.,Mun kammala aikin yau.,0.41025641025641024,False
+train,validation,PILOT_025,PILOT_032,Na ji ƙarar waya.,Mun fara aikin yau.,0.5555555555555556,False
+train,validation,PILOT_025,PILOT_035,Na ji ƙarar waya.,Ba na cin nama.,0.5,False
+train,validation,PILOT_025,PILOT_036,Na ji ƙarar waya.,Ba na cin kifi.,0.375,False
+train,validation,PILOT_025,PILOT_047,Na ji ƙarar waya.,Mun haɗu a bakin hanya.,0.45,False
+train,validation,PILOT_025,PILOT_048,Na ji ƙarar waya.,Mun haɗu a tashar mota.,0.45,False
+train,validation,PILOT_026,PILOT_031,Na ji ƙarar mota.,Mun kammala aikin yau.,0.358974358974359,False
+train,validation,PILOT_026,PILOT_032,Na ji ƙarar mota.,Mun fara aikin yau.,0.4444444444444444,False
+train,validation,PILOT_026,PILOT_035,Na ji ƙarar mota.,Ba na cin nama.,0.5625,False
+train,validation,PILOT_026,PILOT_036,Na ji ƙarar mota.,Ba na cin kifi.,0.375,False
+train,validation,PILOT_026,PILOT_047,Na ji ƙarar mota.,Mun haɗu a bakin hanya.,0.4,False
+train,validation,PILOT_026,PILOT_048,Na ji ƙarar mota.,Mun haɗu a tashar mota.,0.6,False
+train,validation,PILOT_027,PILOT_031,Zan aika maka da saƙo.,Mun kammala aikin yau.,0.3181818181818182,False
+train,validation,PILOT_027,PILOT_032,Zan aika maka da saƙo.,Mun fara aikin yau.,0.34146341463414637,False
+train,validation,PILOT_027,PILOT_035,Zan aika maka da saƙo.,Ba na cin nama.,0.3783783783783784,False
+train,validation,PILOT_027,PILOT_036,Zan aika maka da saƙo.,Ba na cin kifi.,0.2702702702702703,False
+train,validation,PILOT_027,PILOT_047,Zan aika maka da saƙo.,Mun haɗu a bakin hanya.,0.17777777777777778,False
+train,validation,PILOT_027,PILOT_048,Zan aika maka da saƙo.,Mun haɗu a tashar mota.,0.35555555555555557,False
+train,validation,PILOT_028,PILOT_031,Zan aika maka da hoto.,Mun kammala aikin yau.,0.3181818181818182,False
+train,validation,PILOT_028,PILOT_032,Zan aika maka da hoto.,Mun fara aikin yau.,0.34146341463414637,False
+train,validation,PILOT_028,PILOT_035,Zan aika maka da hoto.,Ba na cin nama.,0.3783783783783784,False
+train,validation,PILOT_028,PILOT_036,Zan aika maka da hoto.,Ba na cin kifi.,0.2702702702702703,False
+train,validation,PILOT_028,PILOT_047,Zan aika maka da hoto.,Mun haɗu a bakin hanya.,0.17777777777777778,False
+train,validation,PILOT_028,PILOT_048,Zan aika maka da hoto.,Mun haɗu a tashar mota.,0.4,False
+train,validation,PILOT_029,PILOT_031,Ruwan rijiyar yana da sanyi.,Mun kammala aikin yau.,0.36,False
+train,validation,PILOT_029,PILOT_032,Ruwan rijiyar yana da sanyi.,Mun fara aikin yau.,0.3829787234042553,False
+train,validation,PILOT_029,PILOT_035,Ruwan rijiyar yana da sanyi.,Ba na cin nama.,0.37209302325581395,False
+train,validation,PILOT_029,PILOT_036,Ruwan rijiyar yana da sanyi.,Ba na cin kifi.,0.37209302325581395,False
+train,validation,PILOT_029,PILOT_047,Ruwan rijiyar yana da sanyi.,Mun haɗu a bakin hanya.,0.5098039215686274,False
+train,validation,PILOT_029,PILOT_048,Ruwan rijiyar yana da sanyi.,Mun haɗu a tashar mota.,0.3137254901960784,False
+train,validation,PILOT_030,PILOT_031,Ruwan rijiyar yana da tsabta.,Mun kammala aikin yau.,0.35294117647058826,False
+train,validation,PILOT_030,PILOT_032,Ruwan rijiyar yana da tsabta.,Mun fara aikin yau.,0.375,False
+train,validation,PILOT_030,PILOT_035,Ruwan rijiyar yana da tsabta.,Ba na cin nama.,0.36363636363636365,False
+train,validation,PILOT_030,PILOT_036,Ruwan rijiyar yana da tsabta.,Ba na cin kifi.,0.3181818181818182,False
+train,validation,PILOT_030,PILOT_047,Ruwan rijiyar yana da tsabta.,Mun haɗu a bakin hanya.,0.23076923076923078,False
+train,validation,PILOT_030,PILOT_048,Ruwan rijiyar yana da tsabta.,Mun haɗu a tashar mota.,0.34615384615384615,False
+train,validation,PILOT_033,PILOT_031,Kare yana ƙarƙashin bishiya.,Mun kammala aikin yau.,0.24,False
+train,validation,PILOT_033,PILOT_032,Kare yana ƙarƙashin bishiya.,Mun fara aikin yau.,0.2553191489361702,False
+train,validation,PILOT_033,PILOT_035,Kare yana ƙarƙashin bishiya.,Ba na cin nama.,0.46511627906976744,False
+train,validation,PILOT_033,PILOT_036,Kare yana ƙarƙashin bishiya.,Ba na cin kifi.,0.5116279069767442,False
+train,validation,PILOT_033,PILOT_047,Kare yana ƙarƙashin bishiya.,Mun haɗu a bakin hanya.,0.47058823529411764,False
+train,validation,PILOT_033,PILOT_048,Kare yana ƙarƙashin bishiya.,Mun haɗu a tashar mota.,0.39215686274509803,False
+train,validation,PILOT_034,PILOT_031,Kyanwa tana ƙarƙashin bishiya.,Mun kammala aikin yau.,0.4230769230769231,False
+train,validation,PILOT_034,PILOT_032,Kyanwa tana ƙarƙashin bishiya.,Mun fara aikin yau.,0.40816326530612246,False
+train,validation,PILOT_034,PILOT_035,Kyanwa tana ƙarƙashin bishiya.,Ba na cin nama.,0.4444444444444444,False
+train,validation,PILOT_034,PILOT_036,Kyanwa tana ƙarƙashin bishiya.,Ba na cin kifi.,0.4888888888888889,False
+train,validation,PILOT_034,PILOT_047,Kyanwa tana ƙarƙashin bishiya.,Mun haɗu a bakin hanya.,0.41509433962264153,False
+train,validation,PILOT_034,PILOT_048,Kyanwa tana ƙarƙashin bishiya.,Mun haɗu a tashar mota.,0.37735849056603776,False
+train,validation,PILOT_037,PILOT_031,Jirgin sama ya sauka lafiya.,Mun kammala aikin yau.,0.32,False
+train,validation,PILOT_037,PILOT_032,Jirgin sama ya sauka lafiya.,Mun fara aikin yau.,0.3404255319148936,False
+train,validation,PILOT_037,PILOT_035,Jirgin sama ya sauka lafiya.,Ba na cin nama.,0.32558139534883723,False
+train,validation,PILOT_037,PILOT_036,Jirgin sama ya sauka lafiya.,Ba na cin kifi.,0.32558139534883723,False
+train,validation,PILOT_037,PILOT_047,Jirgin sama ya sauka lafiya.,Mun haɗu a bakin hanya.,0.27450980392156865,False
+train,validation,PILOT_037,PILOT_048,Jirgin sama ya sauka lafiya.,Mun haɗu a tashar mota.,0.35294117647058826,False
+train,validation,PILOT_038,PILOT_031,Jirgin sama ya tashi da safe.,Mun kammala aikin yau.,0.27450980392156865,False
+train,validation,PILOT_038,PILOT_032,Jirgin sama ya tashi da safe.,Mun fara aikin yau.,0.2916666666666667,False
+train,validation,PILOT_038,PILOT_035,Jirgin sama ya tashi da safe.,Ba na cin nama.,0.3181818181818182,False
+train,validation,PILOT_038,PILOT_036,Jirgin sama ya tashi da safe.,Ba na cin kifi.,0.2727272727272727,False
+train,validation,PILOT_038,PILOT_047,Jirgin sama ya tashi da safe.,Mun haɗu a bakin hanya.,0.2692307692307692,False
+train,validation,PILOT_038,PILOT_048,Jirgin sama ya tashi da safe.,Mun haɗu a tashar mota.,0.5,False
+train,validation,PILOT_039,PILOT_031,Wannan rigar tana da tsada.,Mun kammala aikin yau.,0.40816326530612246,False
+train,validation,PILOT_039,PILOT_032,Wannan rigar tana da tsada.,Mun fara aikin yau.,0.43478260869565216,False
+train,validation,PILOT_039,PILOT_035,Wannan rigar tana da tsada.,Ba na cin nama.,0.38095238095238093,False
+train,validation,PILOT_039,PILOT_036,Wannan rigar tana da tsada.,Ba na cin kifi.,0.3333333333333333,False
+train,validation,PILOT_039,PILOT_047,Wannan rigar tana da tsada.,Mun haɗu a bakin hanya.,0.16,False
+train,validation,PILOT_039,PILOT_048,Wannan rigar tana da tsada.,Mun haɗu a tashar mota.,0.32,False
+train,validation,PILOT_040,PILOT_031,Wannan rigar tana da arha.,Mun kammala aikin yau.,0.375,False
+train,validation,PILOT_040,PILOT_032,Wannan rigar tana da arha.,Mun fara aikin yau.,0.4,False
+train,validation,PILOT_040,PILOT_035,Wannan rigar tana da arha.,Ba na cin nama.,0.3902439024390244,False
+train,validation,PILOT_040,PILOT_036,Wannan rigar tana da arha.,Ba na cin kifi.,0.34146341463414637,False
+train,validation,PILOT_040,PILOT_047,Wannan rigar tana da arha.,Mun haɗu a bakin hanya.,0.16326530612244897,False
+train,validation,PILOT_040,PILOT_048,Wannan rigar tana da arha.,Mun haɗu a tashar mota.,0.32653061224489793,False
+train,validation,PILOT_041,PILOT_031,Hassan ya buɗe taga.,Mun kammala aikin yau.,0.38095238095238093,False
+train,validation,PILOT_041,PILOT_032,Hassan ya buɗe taga.,Mun fara aikin yau.,0.41025641025641024,False
+train,validation,PILOT_041,PILOT_035,Hassan ya buɗe taga.,Ba na cin nama.,0.4,False
+train,validation,PILOT_041,PILOT_036,Hassan ya buɗe taga.,Ba na cin kifi.,0.2857142857142857,False
+train,validation,PILOT_041,PILOT_047,Hassan ya buɗe taga.,Mun haɗu a bakin hanya.,0.46511627906976744,False
+train,validation,PILOT_041,PILOT_048,Hassan ya buɗe taga.,Mun haɗu a tashar mota.,0.37209302325581395,False
+train,validation,PILOT_042,PILOT_031,Hassan ya rufe taga.,Mun kammala aikin yau.,0.38095238095238093,False
+train,validation,PILOT_042,PILOT_032,Hassan ya rufe taga.,Mun fara aikin yau.,0.41025641025641024,False
+train,validation,PILOT_042,PILOT_035,Hassan ya rufe taga.,Ba na cin nama.,0.4,False
+train,validation,PILOT_042,PILOT_036,Hassan ya rufe taga.,Ba na cin kifi.,0.34285714285714286,False
+train,validation,PILOT_042,PILOT_047,Hassan ya rufe taga.,Mun haɗu a bakin hanya.,0.32558139534883723,False
+train,validation,PILOT_042,PILOT_048,Hassan ya rufe taga.,Mun haɗu a tashar mota.,0.37209302325581395,False
+train,validation,PILOT_043,PILOT_031,Ina buƙatar sabon alkalami.,Mun kammala aikin yau.,0.3673469387755102,False
+train,validation,PILOT_043,PILOT_032,Ina buƙatar sabon alkalami.,Mun fara aikin yau.,0.21739130434782608,False
+train,validation,PILOT_043,PILOT_035,Ina buƙatar sabon alkalami.,Ba na cin nama.,0.38095238095238093,False
+train,validation,PILOT_043,PILOT_036,Ina buƙatar sabon alkalami.,Ba na cin kifi.,0.38095238095238093,False
+train,validation,PILOT_043,PILOT_047,Ina buƙatar sabon alkalami.,Mun haɗu a bakin hanya.,0.4,False
+train,validation,PILOT_043,PILOT_048,Ina buƙatar sabon alkalami.,Mun haɗu a tashar mota.,0.36,False
+train,validation,PILOT_044,PILOT_031,Ina buƙatar sabon littafi.,Mun kammala aikin yau.,0.20833333333333334,False
+train,validation,PILOT_044,PILOT_032,Ina buƙatar sabon littafi.,Mun fara aikin yau.,0.2222222222222222,False
+train,validation,PILOT_044,PILOT_035,Ina buƙatar sabon littafi.,Ba na cin nama.,0.34146341463414637,False
+train,validation,PILOT_044,PILOT_036,Ina buƙatar sabon littafi.,Ba na cin kifi.,0.43902439024390244,False
+train,validation,PILOT_044,PILOT_047,Ina buƙatar sabon littafi.,Mun haɗu a bakin hanya.,0.3673469387755102,False
+train,validation,PILOT_044,PILOT_048,Ina buƙatar sabon littafi.,Mun haɗu a tashar mota.,0.4489795918367347,False
+train,validation,PILOT_045,PILOT_031,Hasken rana ya shiga ɗakin.,Mun kammala aikin yau.,0.32653061224489793,False
+train,validation,PILOT_045,PILOT_032,Hasken rana ya shiga ɗakin.,Mun fara aikin yau.,0.391304347826087,False
+train,validation,PILOT_045,PILOT_035,Hasken rana ya shiga ɗakin.,Ba na cin nama.,0.38095238095238093,False
+train,validation,PILOT_045,PILOT_036,Hasken rana ya shiga ɗakin.,Ba na cin kifi.,0.42857142857142855,False
+train,validation,PILOT_045,PILOT_047,Hasken rana ya shiga ɗakin.,Mun haɗu a bakin hanya.,0.4,False
+train,validation,PILOT_045,PILOT_048,Hasken rana ya shiga ɗakin.,Mun haɗu a tashar mota.,0.48,False
+train,validation,PILOT_046,PILOT_031,Hasken wata ya shiga ɗakin.,Mun kammala aikin yau.,0.32653061224489793,False
+train,validation,PILOT_046,PILOT_032,Hasken wata ya shiga ɗakin.,Mun fara aikin yau.,0.34782608695652173,False
+train,validation,PILOT_046,PILOT_035,Hasken wata ya shiga ɗakin.,Ba na cin nama.,0.2857142857142857,False
+train,validation,PILOT_046,PILOT_036,Hasken wata ya shiga ɗakin.,Ba na cin kifi.,0.2857142857142857,False
+train,validation,PILOT_046,PILOT_047,Hasken wata ya shiga ɗakin.,Mun haɗu a bakin hanya.,0.4,False
+train,validation,PILOT_046,PILOT_048,Hasken wata ya shiga ɗakin.,Mun haɗu a tashar mota.,0.48,False
+train,validation,PILOT_049,PILOT_031,Maryam tana koyon lissafi.,Mun kammala aikin yau.,0.20833333333333334,False
+train,validation,PILOT_049,PILOT_032,Maryam tana koyon lissafi.,Mun fara aikin yau.,0.26666666666666666,False
+train,validation,PILOT_049,PILOT_035,Maryam tana koyon lissafi.,Ba na cin nama.,0.43902439024390244,False
+train,validation,PILOT_049,PILOT_036,Maryam tana koyon lissafi.,Ba na cin kifi.,0.5365853658536586,False
+train,validation,PILOT_049,PILOT_047,Maryam tana koyon lissafi.,Mun haɗu a bakin hanya.,0.20408163265306123,False
+train,validation,PILOT_049,PILOT_048,Maryam tana koyon lissafi.,Mun haɗu a tashar mota.,0.4489795918367347,False
+train,validation,PILOT_050,PILOT_031,Maryam tana koyon Turanci.,Mun kammala aikin yau.,0.25,False
+train,validation,PILOT_050,PILOT_032,Maryam tana koyon Turanci.,Mun fara aikin yau.,0.3111111111111111,False
+train,validation,PILOT_050,PILOT_035,Maryam tana koyon Turanci.,Ba na cin nama.,0.43902439024390244,False
+train,validation,PILOT_050,PILOT_036,Maryam tana koyon Turanci.,Ba na cin kifi.,0.43902439024390244,False
+train,validation,PILOT_050,PILOT_047,Maryam tana koyon Turanci.,Mun haɗu a bakin hanya.,0.20408163265306123,False
+train,validation,PILOT_050,PILOT_048,Maryam tana koyon Turanci.,Mun haɗu a tashar mota.,0.4897959183673469,False
+train,validation,PILOT_051,PILOT_031,Ka kawo min cokali.,Mun kammala aikin yau.,0.43902439024390244,False
+train,validation,PILOT_051,PILOT_032,Ka kawo min cokali.,Mun fara aikin yau.,0.42105263157894735,False
+train,validation,PILOT_051,PILOT_035,Ka kawo min cokali.,Ba na cin nama.,0.5294117647058824,False
+train,validation,PILOT_051,PILOT_036,Ka kawo min cokali.,Ba na cin kifi.,0.5882352941176471,False
+train,validation,PILOT_051,PILOT_047,Ka kawo min cokali.,Mun haɗu a bakin hanya.,0.38095238095238093,False
+train,validation,PILOT_051,PILOT_048,Ka kawo min cokali.,Mun haɗu a tashar mota.,0.38095238095238093,False
+train,validation,PILOT_052,PILOT_031,Ka kawo min faranti.,Mun kammala aikin yau.,0.42857142857142855,False
+train,validation,PILOT_052,PILOT_032,Ka kawo min faranti.,Mun fara aikin yau.,0.46153846153846156,False
+train,validation,PILOT_052,PILOT_035,Ka kawo min faranti.,Ba na cin nama.,0.5714285714285714,False
+train,validation,PILOT_052,PILOT_036,Ka kawo min faranti.,Ba na cin kifi.,0.5714285714285714,False
+train,validation,PILOT_052,PILOT_047,Ka kawo min faranti.,Mun haɗu a bakin hanya.,0.4186046511627907,False
+train,validation,PILOT_052,PILOT_048,Ka kawo min faranti.,Mun haɗu a tashar mota.,0.32558139534883723,False
+train,validation,PILOT_053,PILOT_031,Gidan yana kusa da asibiti.,Mun kammala aikin yau.,0.2857142857142857,False
+train,validation,PILOT_053,PILOT_032,Gidan yana kusa da asibiti.,Mun fara aikin yau.,0.30434782608695654,False
+train,validation,PILOT_053,PILOT_035,Gidan yana kusa da asibiti.,Ba na cin nama.,0.38095238095238093,False
+train,validation,PILOT_053,PILOT_036,Gidan yana kusa da asibiti.,Ba na cin kifi.,0.42857142857142855,False
+train,validation,PILOT_053,PILOT_047,Gidan yana kusa da asibiti.,Mun haɗu a bakin hanya.,0.24,False
+train,validation,PILOT_053,PILOT_048,Gidan yana kusa da asibiti.,Mun haɗu a tashar mota.,0.36,False
+train,validation,PILOT_054,PILOT_031,Gidan yana kusa da makaranta.,Mun kammala aikin yau.,0.27450980392156865,False
+train,validation,PILOT_054,PILOT_032,Gidan yana kusa da makaranta.,Mun fara aikin yau.,0.2916666666666667,False
+train,validation,PILOT_054,PILOT_035,Gidan yana kusa da makaranta.,Ba na cin nama.,0.4090909090909091,False
+train,validation,PILOT_054,PILOT_036,Gidan yana kusa da makaranta.,Ba na cin kifi.,0.3181818181818182,False
+train,validation,PILOT_054,PILOT_047,Gidan yana kusa da makaranta.,Mun haɗu a bakin hanya.,0.23076923076923078,False
+train,validation,PILOT_054,PILOT_048,Gidan yana kusa da makaranta.,Mun haɗu a tashar mota.,0.46153846153846156,False
+train,validation,PILOT_057,PILOT_031,Agogon bango ya tsaya.,Mun kammala aikin yau.,0.36363636363636365,False
+train,validation,PILOT_057,PILOT_032,Agogon bango ya tsaya.,Mun fara aikin yau.,0.3902439024390244,False
+train,validation,PILOT_057,PILOT_035,Agogon bango ya tsaya.,Ba na cin nama.,0.32432432432432434,False
+train,validation,PILOT_057,PILOT_036,Agogon bango ya tsaya.,Ba na cin kifi.,0.21621621621621623,False
+train,validation,PILOT_057,PILOT_047,Agogon bango ya tsaya.,Mun haɗu a bakin hanya.,0.4444444444444444,False
+train,validation,PILOT_057,PILOT_048,Agogon bango ya tsaya.,Mun haɗu a tashar mota.,0.4888888888888889,False
+train,validation,PILOT_058,PILOT_031,Agogon bango yana aiki.,Mun kammala aikin yau.,0.4888888888888889,False
+train,validation,PILOT_058,PILOT_032,Agogon bango yana aiki.,Mun fara aikin yau.,0.47619047619047616,False
+train,validation,PILOT_058,PILOT_035,Agogon bango yana aiki.,Ba na cin nama.,0.42105263157894735,False
+train,validation,PILOT_058,PILOT_036,Agogon bango yana aiki.,Ba na cin kifi.,0.5263157894736842,False
+train,validation,PILOT_058,PILOT_047,Agogon bango yana aiki.,Mun haɗu a bakin hanya.,0.391304347826087,False
+train,validation,PILOT_058,PILOT_048,Agogon bango yana aiki.,Mun haɗu a tashar mota.,0.34782608695652173,False
+train,validation,PILOT_059,PILOT_031,Mun isa ƙauyen da yamma.,Mun kammala aikin yau.,0.391304347826087,False
+train,validation,PILOT_059,PILOT_032,Mun isa ƙauyen da yamma.,Mun fara aikin yau.,0.5581395348837209,False
+train,validation,PILOT_059,PILOT_035,Mun isa ƙauyen da yamma.,Ba na cin nama.,0.3076923076923077,False
+train,validation,PILOT_059,PILOT_036,Mun isa ƙauyen da yamma.,Ba na cin kifi.,0.20512820512820512,False
+train,validation,PILOT_059,PILOT_047,Mun isa ƙauyen da yamma.,Mun haɗu a bakin hanya.,0.5531914893617021,False
+train,validation,PILOT_059,PILOT_048,Mun isa ƙauyen da yamma.,Mun haɗu a tashar mota.,0.46808510638297873,False
+train,validation,PILOT_060,PILOT_031,Mun isa ƙauyen da safe.,Mun kammala aikin yau.,0.4,False
+train,validation,PILOT_060,PILOT_032,Mun isa ƙauyen da safe.,Mun fara aikin yau.,0.42857142857142855,False
+train,validation,PILOT_060,PILOT_035,Mun isa ƙauyen da safe.,Ba na cin nama.,0.2631578947368421,False
+train,validation,PILOT_060,PILOT_036,Mun isa ƙauyen da safe.,Ba na cin kifi.,0.2631578947368421,False
+train,validation,PILOT_060,PILOT_047,Mun isa ƙauyen da safe.,Mun haɗu a bakin hanya.,0.5217391304347826,False
+train,validation,PILOT_060,PILOT_048,Mun isa ƙauyen da safe.,Mun haɗu a tashar mota.,0.43478260869565216,False
+train,test,PILOT_001,PILOT_017,Yaron yana karanta littafi.,Iska tana kaɗawa sosai.,0.56,False
+train,test,PILOT_001,PILOT_018,Yaron yana karanta littafi.,Iska tana kaɗawa a hankali.,0.5185185185185185,False
+train,test,PILOT_001,PILOT_019,Yaron yana karanta littafi.,Likita ya duba mara lafiya.,0.5555555555555556,False
+train,test,PILOT_001,PILOT_020,Yaron yana karanta littafi.,Likita ya taimaki mara lafiya.,0.5263157894736842,False
+train,test,PILOT_001,PILOT_055,Yaron yana karanta littafi.,Sun dasa bishiya a lambu.,0.3076923076923077,False
+train,test,PILOT_001,PILOT_056,Yaron yana karanta littafi.,Sun dasa furanni a lambu.,0.5,False
+train,test,PILOT_002,PILOT_017,Yaron yana duba littafi.,Iska tana kaɗawa sosai.,0.46808510638297873,False
+train,test,PILOT_002,PILOT_018,Yaron yana duba littafi.,Iska tana kaɗawa a hankali.,0.43137254901960786,False
+train,test,PILOT_002,PILOT_019,Yaron yana duba littafi.,Likita ya duba mara lafiya.,0.5882352941176471,False
+train,test,PILOT_002,PILOT_020,Yaron yana duba littafi.,Likita ya taimaki mara lafiya.,0.48148148148148145,False
+train,test,PILOT_002,PILOT_055,Yaron yana duba littafi.,Sun dasa bishiya a lambu.,0.32653061224489793,False
+train,test,PILOT_002,PILOT_056,Yaron yana duba littafi.,Sun dasa furanni a lambu.,0.40816326530612246,False
+train,test,PILOT_003,PILOT_017,Amina ta sayi tumatir.,Iska tana kaɗawa sosai.,0.4444444444444444,False
+train,test,PILOT_003,PILOT_018,Amina ta sayi tumatir.,Iska tana kaɗawa a hankali.,0.3673469387755102,False
+train,test,PILOT_003,PILOT_019,Amina ta sayi tumatir.,Likita ya duba mara lafiya.,0.4489795918367347,False
+train,test,PILOT_003,PILOT_020,Amina ta sayi tumatir.,Likita ya taimaki mara lafiya.,0.46153846153846156,False
+train,test,PILOT_003,PILOT_055,Amina ta sayi tumatir.,Sun dasa bishiya a lambu.,0.1702127659574468,False
+train,test,PILOT_003,PILOT_056,Amina ta sayi tumatir.,Sun dasa furanni a lambu.,0.1702127659574468,False
+train,test,PILOT_004,PILOT_017,Amina ta sayi albasa.,Iska tana kaɗawa sosai.,0.45454545454545453,False
+train,test,PILOT_004,PILOT_018,Amina ta sayi albasa.,Iska tana kaɗawa a hankali.,0.4583333333333333,False
+train,test,PILOT_004,PILOT_019,Amina ta sayi albasa.,Likita ya duba mara lafiya.,0.4166666666666667,False
+train,test,PILOT_004,PILOT_020,Amina ta sayi albasa.,Likita ya taimaki mara lafiya.,0.5098039215686274,False
+train,test,PILOT_004,PILOT_055,Amina ta sayi albasa.,Sun dasa bishiya a lambu.,0.2608695652173913,False
+train,test,PILOT_004,PILOT_056,Amina ta sayi albasa.,Sun dasa furanni a lambu.,0.43478260869565216,False
+train,test,PILOT_005,PILOT_017,Muna jiran motar bas.,Iska tana kaɗawa sosai.,0.22727272727272727,False
+train,test,PILOT_005,PILOT_018,Muna jiran motar bas.,Iska tana kaɗawa a hankali.,0.2916666666666667,False
+train,test,PILOT_005,PILOT_019,Muna jiran motar bas.,Likita ya duba mara lafiya.,0.3333333333333333,False
+train,test,PILOT_005,PILOT_020,Muna jiran motar bas.,Likita ya taimaki mara lafiya.,0.35294117647058826,False
+train,test,PILOT_005,PILOT_055,Muna jiran motar bas.,Sun dasa bishiya a lambu.,0.43478260869565216,False
+train,test,PILOT_005,PILOT_056,Muna jiran motar bas.,Sun dasa furanni a lambu.,0.4782608695652174,False
+train,test,PILOT_006,PILOT_017,Muna jiran jirgin ƙasa.,Iska tana kaɗawa sosai.,0.34782608695652173,False
+train,test,PILOT_006,PILOT_018,Muna jiran jirgin ƙasa.,Iska tana kaɗawa a hankali.,0.28,False
+train,test,PILOT_006,PILOT_019,Muna jiran jirgin ƙasa.,Likita ya duba mara lafiya.,0.32,False
+train,test,PILOT_006,PILOT_020,Muna jiran jirgin ƙasa.,Likita ya taimaki mara lafiya.,0.33962264150943394,False
+train,test,PILOT_006,PILOT_055,Muna jiran jirgin ƙasa.,Sun dasa bishiya a lambu.,0.2916666666666667,False
+train,test,PILOT_006,PILOT_056,Muna jiran jirgin ƙasa.,Sun dasa furanni a lambu.,0.4583333333333333,False
+train,test,PILOT_007,PILOT_017,Malam ya rubuta tambaya.,Iska tana kaɗawa sosai.,0.2978723404255319,False
+train,test,PILOT_007,PILOT_018,Malam ya rubuta tambaya.,Iska tana kaɗawa a hankali.,0.27450980392156865,False
+train,test,PILOT_007,PILOT_019,Malam ya rubuta tambaya.,Likita ya duba mara lafiya.,0.5490196078431373,False
+train,test,PILOT_007,PILOT_020,Malam ya rubuta tambaya.,Likita ya taimaki mara lafiya.,0.48148148148148145,False
+train,test,PILOT_007,PILOT_055,Malam ya rubuta tambaya.,Sun dasa bishiya a lambu.,0.2857142857142857,False
+train,test,PILOT_007,PILOT_056,Malam ya rubuta tambaya.,Sun dasa furanni a lambu.,0.2857142857142857,False
+train,test,PILOT_008,PILOT_017,Malam ya rubuta amsa.,Iska tana kaɗawa sosai.,0.4090909090909091,False
+train,test,PILOT_008,PILOT_018,Malam ya rubuta amsa.,Iska tana kaɗawa a hankali.,0.3333333333333333,False
+train,test,PILOT_008,PILOT_019,Malam ya rubuta amsa.,Likita ya duba mara lafiya.,0.5,False
+train,test,PILOT_008,PILOT_020,Malam ya rubuta amsa.,Likita ya taimaki mara lafiya.,0.43137254901960786,False
+train,test,PILOT_008,PILOT_055,Malam ya rubuta amsa.,Sun dasa bishiya a lambu.,0.30434782608695654,False
+train,test,PILOT_008,PILOT_056,Malam ya rubuta amsa.,Sun dasa furanni a lambu.,0.30434782608695654,False
+train,test,PILOT_009,PILOT_017,Ƙofar gidan a rufe take.,Iska tana kaɗawa sosai.,0.2553191489361702,False
+train,test,PILOT_009,PILOT_018,Ƙofar gidan a rufe take.,Iska tana kaɗawa a hankali.,0.39215686274509803,False
+train,test,PILOT_009,PILOT_019,Ƙofar gidan a rufe take.,Likita ya duba mara lafiya.,0.27450980392156865,False
+train,test,PILOT_009,PILOT_020,Ƙofar gidan a rufe take.,Likita ya taimaki mara lafiya.,0.2962962962962963,False
+train,test,PILOT_009,PILOT_055,Ƙofar gidan a rufe take.,Sun dasa bishiya a lambu.,0.32653061224489793,False
+train,test,PILOT_009,PILOT_056,Ƙofar gidan a rufe take.,Sun dasa furanni a lambu.,0.3673469387755102,False
+train,test,PILOT_010,PILOT_017,Ƙofar gidan a buɗe take.,Iska tana kaɗawa sosai.,0.2553191489361702,False
+train,test,PILOT_010,PILOT_018,Ƙofar gidan a buɗe take.,Iska tana kaɗawa a hankali.,0.39215686274509803,False
+train,test,PILOT_010,PILOT_019,Ƙofar gidan a buɗe take.,Likita ya duba mara lafiya.,0.23529411764705882,False
+train,test,PILOT_010,PILOT_020,Ƙofar gidan a buɗe take.,Likita ya taimaki mara lafiya.,0.2962962962962963,False
+train,test,PILOT_010,PILOT_055,Ƙofar gidan a buɗe take.,Sun dasa bishiya a lambu.,0.3673469387755102,False
+train,test,PILOT_010,PILOT_056,Ƙofar gidan a buɗe take.,Sun dasa furanni a lambu.,0.40816326530612246,False
+train,test,PILOT_011,PILOT_017,Manomi yana shuka masara.,Iska tana kaɗawa sosai.,0.5,False
+train,test,PILOT_011,PILOT_018,Manomi yana shuka masara.,Iska tana kaɗawa a hankali.,0.5,False
+train,test,PILOT_011,PILOT_019,Manomi yana shuka masara.,Likita ya duba mara lafiya.,0.5,False
+train,test,PILOT_011,PILOT_020,Manomi yana shuka masara.,Likita ya taimaki mara lafiya.,0.43636363636363634,False
+train,test,PILOT_011,PILOT_055,Manomi yana shuka masara.,Sun dasa bishiya a lambu.,0.28,False
+train,test,PILOT_011,PILOT_056,Manomi yana shuka masara.,Sun dasa furanni a lambu.,0.32,False
+train,test,PILOT_012,PILOT_017,Manomi yana shuka gero.,Iska tana kaɗawa sosai.,0.4782608695652174,False
+train,test,PILOT_012,PILOT_018,Manomi yana shuka gero.,Iska tana kaɗawa a hankali.,0.4,False
+train,test,PILOT_012,PILOT_019,Manomi yana shuka gero.,Likita ya duba mara lafiya.,0.36,False
+train,test,PILOT_012,PILOT_020,Manomi yana shuka gero.,Likita ya taimaki mara lafiya.,0.3018867924528302,False
+train,test,PILOT_012,PILOT_055,Manomi yana shuka gero.,Sun dasa bishiya a lambu.,0.3333333333333333,False
+train,test,PILOT_012,PILOT_056,Manomi yana shuka gero.,Sun dasa furanni a lambu.,0.3333333333333333,False
+train,test,PILOT_013,PILOT_017,Fatima tana wanke tufafi.,Iska tana kaɗawa sosai.,0.5833333333333334,False
+train,test,PILOT_013,PILOT_018,Fatima tana wanke tufafi.,Iska tana kaɗawa a hankali.,0.5769230769230769,False
+train,test,PILOT_013,PILOT_019,Fatima tana wanke tufafi.,Likita ya duba mara lafiya.,0.34615384615384615,False
+train,test,PILOT_013,PILOT_020,Fatima tana wanke tufafi.,Likita ya taimaki mara lafiya.,0.4,False
+train,test,PILOT_013,PILOT_055,Fatima tana wanke tufafi.,Sun dasa bishiya a lambu.,0.36,False
+train,test,PILOT_013,PILOT_056,Fatima tana wanke tufafi.,Sun dasa furanni a lambu.,0.4,False
+train,test,PILOT_014,PILOT_017,Fatima tana wanke kwanoni.,Iska tana kaɗawa sosai.,0.5714285714285714,False
+train,test,PILOT_014,PILOT_018,Fatima tana wanke kwanoni.,Iska tana kaɗawa a hankali.,0.5660377358490566,False
+train,test,PILOT_014,PILOT_019,Fatima tana wanke kwanoni.,Likita ya duba mara lafiya.,0.3018867924528302,False
+train,test,PILOT_014,PILOT_020,Fatima tana wanke kwanoni.,Likita ya taimaki mara lafiya.,0.35714285714285715,False
+train,test,PILOT_014,PILOT_055,Fatima tana wanke kwanoni.,Sun dasa bishiya a lambu.,0.35294117647058826,False
+train,test,PILOT_014,PILOT_056,Fatima tana wanke kwanoni.,Sun dasa furanni a lambu.,0.35294117647058826,False
+train,test,PILOT_015,PILOT_017,Na ajiye takalma a ɗaki.,Iska tana kaɗawa sosai.,0.425531914893617,False
+train,test,PILOT_015,PILOT_018,Na ajiye takalma a ɗaki.,Iska tana kaɗawa a hankali.,0.5098039215686274,False
+train,test,PILOT_015,PILOT_019,Na ajiye takalma a ɗaki.,Likita ya duba mara lafiya.,0.27450980392156865,False
+train,test,PILOT_015,PILOT_020,Na ajiye takalma a ɗaki.,Likita ya taimaki mara lafiya.,0.4074074074074074,False
+train,test,PILOT_015,PILOT_055,Na ajiye takalma a ɗaki.,Sun dasa bishiya a lambu.,0.4489795918367347,False
+train,test,PILOT_015,PILOT_056,Na ajiye takalma a ɗaki.,Sun dasa furanni a lambu.,0.40816326530612246,False
+train,test,PILOT_016,PILOT_017,Na ajiye jaka a ɗaki.,Iska tana kaɗawa sosai.,0.45454545454545453,False
+train,test,PILOT_016,PILOT_018,Na ajiye jaka a ɗaki.,Iska tana kaɗawa a hankali.,0.5416666666666666,False
+train,test,PILOT_016,PILOT_019,Na ajiye jaka a ɗaki.,Likita ya duba mara lafiya.,0.2916666666666667,False
+train,test,PILOT_016,PILOT_020,Na ajiye jaka a ɗaki.,Likita ya taimaki mara lafiya.,0.39215686274509803,False
+train,test,PILOT_016,PILOT_055,Na ajiye jaka a ɗaki.,Sun dasa bishiya a lambu.,0.4782608695652174,False
+train,test,PILOT_016,PILOT_056,Na ajiye jaka a ɗaki.,Sun dasa furanni a lambu.,0.43478260869565216,False
+train,test,PILOT_021,PILOT_017,Baba ya gyara keke.,Iska tana kaɗawa sosai.,0.3333333333333333,False
+train,test,PILOT_021,PILOT_018,Baba ya gyara keke.,Iska tana kaɗawa a hankali.,0.34782608695652173,False
+train,test,PILOT_021,PILOT_019,Baba ya gyara keke.,Likita ya duba mara lafiya.,0.43478260869565216,False
+train,test,PILOT_021,PILOT_020,Baba ya gyara keke.,Likita ya taimaki mara lafiya.,0.40816326530612246,False
+train,test,PILOT_021,PILOT_055,Baba ya gyara keke.,Sun dasa bishiya a lambu.,0.4090909090909091,False
+train,test,PILOT_021,PILOT_056,Baba ya gyara keke.,Sun dasa furanni a lambu.,0.3181818181818182,False
+train,test,PILOT_022,PILOT_017,Baba ya gyara kujera.,Iska tana kaɗawa sosai.,0.36363636363636365,False
+train,test,PILOT_022,PILOT_018,Baba ya gyara kujera.,Iska tana kaɗawa a hankali.,0.3333333333333333,False
+train,test,PILOT_022,PILOT_019,Baba ya gyara kujera.,Likita ya duba mara lafiya.,0.4583333333333333,False
+train,test,PILOT_022,PILOT_020,Baba ya gyara kujera.,Likita ya taimaki mara lafiya.,0.43137254901960786,False
+train,test,PILOT_022,PILOT_055,Baba ya gyara kujera.,Sun dasa bishiya a lambu.,0.43478260869565216,False
+train,test,PILOT_022,PILOT_056,Baba ya gyara kujera.,Sun dasa furanni a lambu.,0.34782608695652173,False
+train,test,PILOT_023,PILOT_017,Yara sun dawo daga filin wasa.,Iska tana kaɗawa sosai.,0.3018867924528302,False
+train,test,PILOT_023,PILOT_018,Yara sun dawo daga filin wasa.,Iska tana kaɗawa a hankali.,0.38596491228070173,False
+train,test,PILOT_023,PILOT_019,Yara sun dawo daga filin wasa.,Likita ya duba mara lafiya.,0.3508771929824561,False
+train,test,PILOT_023,PILOT_020,Yara sun dawo daga filin wasa.,Likita ya taimaki mara lafiya.,0.3333333333333333,False
+train,test,PILOT_023,PILOT_055,Yara sun dawo daga filin wasa.,Sun dasa bishiya a lambu.,0.43636363636363634,False
+train,test,PILOT_023,PILOT_056,Yara sun dawo daga filin wasa.,Sun dasa furanni a lambu.,0.4727272727272727,False
+train,test,PILOT_024,PILOT_017,Yara sun dawo daga ɗakin karatu.,Iska tana kaɗawa sosai.,0.2545454545454545,False
+train,test,PILOT_024,PILOT_018,Yara sun dawo daga ɗakin karatu.,Iska tana kaɗawa a hankali.,0.3050847457627119,False
+train,test,PILOT_024,PILOT_019,Yara sun dawo daga ɗakin karatu.,Likita ya duba mara lafiya.,0.2711864406779661,False
+train,test,PILOT_024,PILOT_020,Yara sun dawo daga ɗakin karatu.,Likita ya taimaki mara lafiya.,0.25806451612903225,False
+train,test,PILOT_024,PILOT_055,Yara sun dawo daga ɗakin karatu.,Sun dasa bishiya a lambu.,0.49122807017543857,False
+train,test,PILOT_024,PILOT_056,Yara sun dawo daga ɗakin karatu.,Sun dasa furanni a lambu.,0.42105263157894735,False
+train,test,PILOT_025,PILOT_017,Na ji ƙarar waya.,Iska tana kaɗawa sosai.,0.45,False
+train,test,PILOT_025,PILOT_018,Na ji ƙarar waya.,Iska tana kaɗawa a hankali.,0.4090909090909091,False
+train,test,PILOT_025,PILOT_019,Na ji ƙarar waya.,Likita ya duba mara lafiya.,0.5,False
+train,test,PILOT_025,PILOT_020,Na ji ƙarar waya.,Likita ya taimaki mara lafiya.,0.5106382978723404,False
+train,test,PILOT_025,PILOT_055,Na ji ƙarar waya.,Sun dasa bishiya a lambu.,0.3333333333333333,False
+train,test,PILOT_025,PILOT_056,Na ji ƙarar waya.,Sun dasa furanni a lambu.,0.38095238095238093,False
+train,test,PILOT_026,PILOT_017,Na ji ƙarar mota.,Iska tana kaɗawa sosai.,0.25,False
+train,test,PILOT_026,PILOT_018,Na ji ƙarar mota.,Iska tana kaɗawa a hankali.,0.22727272727272727,False
+train,test,PILOT_026,PILOT_019,Na ji ƙarar mota.,Likita ya duba mara lafiya.,0.4090909090909091,False
+train,test,PILOT_026,PILOT_020,Na ji ƙarar mota.,Likita ya taimaki mara lafiya.,0.425531914893617,False
+train,test,PILOT_026,PILOT_055,Na ji ƙarar mota.,Sun dasa bishiya a lambu.,0.42857142857142855,False
+train,test,PILOT_026,PILOT_056,Na ji ƙarar mota.,Sun dasa furanni a lambu.,0.42857142857142855,False
+train,test,PILOT_027,PILOT_017,Zan aika maka da saƙo.,Iska tana kaɗawa sosai.,0.5333333333333333,False
+train,test,PILOT_027,PILOT_018,Zan aika maka da saƙo.,Iska tana kaɗawa a hankali.,0.4489795918367347,False
+train,test,PILOT_027,PILOT_019,Zan aika maka da saƙo.,Likita ya duba mara lafiya.,0.4489795918367347,False
+train,test,PILOT_027,PILOT_020,Zan aika maka da saƙo.,Likita ya taimaki mara lafiya.,0.5,False
+train,test,PILOT_027,PILOT_055,Zan aika maka da saƙo.,Sun dasa bishiya a lambu.,0.2978723404255319,False
+train,test,PILOT_027,PILOT_056,Zan aika maka da saƙo.,Sun dasa furanni a lambu.,0.2978723404255319,False
+train,test,PILOT_028,PILOT_017,Zan aika maka da hoto.,Iska tana kaɗawa sosai.,0.4888888888888889,False
+train,test,PILOT_028,PILOT_018,Zan aika maka da hoto.,Iska tana kaɗawa a hankali.,0.4897959183673469,False
+train,test,PILOT_028,PILOT_019,Zan aika maka da hoto.,Likita ya duba mara lafiya.,0.40816326530612246,False
+train,test,PILOT_028,PILOT_020,Zan aika maka da hoto.,Likita ya taimaki mara lafiya.,0.46153846153846156,False
+train,test,PILOT_028,PILOT_055,Zan aika maka da hoto.,Sun dasa bishiya a lambu.,0.2978723404255319,False
+train,test,PILOT_028,PILOT_056,Zan aika maka da hoto.,Sun dasa furanni a lambu.,0.2553191489361702,False
+train,test,PILOT_029,PILOT_017,Ruwan rijiyar yana da sanyi.,Iska tana kaɗawa sosai.,0.47058823529411764,False
+train,test,PILOT_029,PILOT_018,Ruwan rijiyar yana da sanyi.,Iska tana kaɗawa a hankali.,0.43636363636363634,False
+train,test,PILOT_029,PILOT_019,Ruwan rijiyar yana da sanyi.,Likita ya duba mara lafiya.,0.2545454545454545,False
+train,test,PILOT_029,PILOT_020,Ruwan rijiyar yana da sanyi.,Likita ya taimaki mara lafiya.,0.2413793103448276,False
+train,test,PILOT_029,PILOT_055,Ruwan rijiyar yana da sanyi.,Sun dasa bishiya a lambu.,0.4528301886792453,False
+train,test,PILOT_029,PILOT_056,Ruwan rijiyar yana da sanyi.,Sun dasa furanni a lambu.,0.37735849056603776,False
+train,test,PILOT_030,PILOT_017,Ruwan rijiyar yana da tsabta.,Iska tana kaɗawa sosai.,0.4230769230769231,False
+train,test,PILOT_030,PILOT_018,Ruwan rijiyar yana da tsabta.,Iska tana kaɗawa a hankali.,0.39285714285714285,False
+train,test,PILOT_030,PILOT_019,Ruwan rijiyar yana da tsabta.,Likita ya duba mara lafiya.,0.25,False
+train,test,PILOT_030,PILOT_020,Ruwan rijiyar yana da tsabta.,Likita ya taimaki mara lafiya.,0.23728813559322035,False
+train,test,PILOT_030,PILOT_055,Ruwan rijiyar yana da tsabta.,Sun dasa bishiya a lambu.,0.48148148148148145,False
+train,test,PILOT_030,PILOT_056,Ruwan rijiyar yana da tsabta.,Sun dasa furanni a lambu.,0.3333333333333333,False
+train,test,PILOT_033,PILOT_017,Kare yana ƙarƙashin bishiya.,Iska tana kaɗawa sosai.,0.47058823529411764,False
+train,test,PILOT_033,PILOT_018,Kare yana ƙarƙashin bishiya.,Iska tana kaɗawa a hankali.,0.43636363636363634,False
+train,test,PILOT_033,PILOT_019,Kare yana ƙarƙashin bishiya.,Likita ya duba mara lafiya.,0.5454545454545454,False
+train,test,PILOT_033,PILOT_020,Kare yana ƙarƙashin bishiya.,Likita ya taimaki mara lafiya.,0.41379310344827586,False
+train,test,PILOT_033,PILOT_055,Kare yana ƙarƙashin bishiya.,Sun dasa bishiya a lambu.,0.4528301886792453,False
+train,test,PILOT_033,PILOT_056,Kare yana ƙarƙashin bishiya.,Sun dasa furanni a lambu.,0.33962264150943394,False
+train,test,PILOT_034,PILOT_017,Kyanwa tana ƙarƙashin bishiya.,Iska tana kaɗawa sosai.,0.49056603773584906,False
+train,test,PILOT_034,PILOT_018,Kyanwa tana ƙarƙashin bishiya.,Iska tana kaɗawa a hankali.,0.45614035087719296,False
+train,test,PILOT_034,PILOT_019,Kyanwa tana ƙarƙashin bishiya.,Likita ya duba mara lafiya.,0.45614035087719296,False
+train,test,PILOT_034,PILOT_020,Kyanwa tana ƙarƙashin bishiya.,Likita ya taimaki mara lafiya.,0.43333333333333335,False
+train,test,PILOT_034,PILOT_055,Kyanwa tana ƙarƙashin bishiya.,Sun dasa bishiya a lambu.,0.4727272727272727,False
+train,test,PILOT_034,PILOT_056,Kyanwa tana ƙarƙashin bishiya.,Sun dasa furanni a lambu.,0.2545454545454545,False
+train,test,PILOT_037,PILOT_017,Jirgin sama ya sauka lafiya.,Iska tana kaɗawa sosai.,0.39215686274509803,False
+train,test,PILOT_037,PILOT_018,Jirgin sama ya sauka lafiya.,Iska tana kaɗawa a hankali.,0.2909090909090909,False
+train,test,PILOT_037,PILOT_019,Jirgin sama ya sauka lafiya.,Likita ya duba mara lafiya.,0.6181818181818182,False
+train,test,PILOT_037,PILOT_020,Jirgin sama ya sauka lafiya.,Likita ya taimaki mara lafiya.,0.6206896551724138,False
+train,test,PILOT_037,PILOT_055,Jirgin sama ya sauka lafiya.,Sun dasa bishiya a lambu.,0.49056603773584906,False
+train,test,PILOT_037,PILOT_056,Jirgin sama ya sauka lafiya.,Sun dasa furanni a lambu.,0.41509433962264153,False
+train,test,PILOT_038,PILOT_017,Jirgin sama ya tashi da safe.,Iska tana kaɗawa sosai.,0.46153846153846156,False
+train,test,PILOT_038,PILOT_018,Jirgin sama ya tashi da safe.,Iska tana kaɗawa a hankali.,0.35714285714285715,False
+train,test,PILOT_038,PILOT_019,Jirgin sama ya tashi da safe.,Likita ya duba mara lafiya.,0.4642857142857143,False
+train,test,PILOT_038,PILOT_020,Jirgin sama ya tashi da safe.,Likita ya taimaki mara lafiya.,0.5423728813559322,False
+train,test,PILOT_038,PILOT_055,Jirgin sama ya tashi da safe.,Sun dasa bishiya a lambu.,0.4444444444444444,False
+train,test,PILOT_038,PILOT_056,Jirgin sama ya tashi da safe.,Sun dasa furanni a lambu.,0.2962962962962963,False
+train,test,PILOT_039,PILOT_017,Wannan rigar tana da tsada.,Iska tana kaɗawa sosai.,0.48,False
+train,test,PILOT_039,PILOT_018,Wannan rigar tana da tsada.,Iska tana kaɗawa a hankali.,0.4444444444444444,False
+train,test,PILOT_039,PILOT_019,Wannan rigar tana da tsada.,Likita ya duba mara lafiya.,0.4074074074074074,False
+train,test,PILOT_039,PILOT_020,Wannan rigar tana da tsada.,Likita ya taimaki mara lafiya.,0.3508771929824561,False
+train,test,PILOT_039,PILOT_055,Wannan rigar tana da tsada.,Sun dasa bishiya a lambu.,0.3076923076923077,False
+train,test,PILOT_039,PILOT_056,Wannan rigar tana da tsada.,Sun dasa furanni a lambu.,0.3076923076923077,False
+train,test,PILOT_040,PILOT_017,Wannan rigar tana da arha.,Iska tana kaɗawa sosai.,0.4489795918367347,False
+train,test,PILOT_040,PILOT_018,Wannan rigar tana da arha.,Iska tana kaɗawa a hankali.,0.49056603773584906,False
+train,test,PILOT_040,PILOT_019,Wannan rigar tana da arha.,Likita ya duba mara lafiya.,0.4528301886792453,False
+train,test,PILOT_040,PILOT_020,Wannan rigar tana da arha.,Likita ya taimaki mara lafiya.,0.35714285714285715,False
+train,test,PILOT_040,PILOT_055,Wannan rigar tana da arha.,Sun dasa bishiya a lambu.,0.3137254901960784,False
+train,test,PILOT_040,PILOT_056,Wannan rigar tana da arha.,Sun dasa furanni a lambu.,0.3137254901960784,False
+train,test,PILOT_041,PILOT_017,Hassan ya buɗe taga.,Iska tana kaɗawa sosai.,0.27906976744186046,False
+train,test,PILOT_041,PILOT_018,Hassan ya buɗe taga.,Iska tana kaɗawa a hankali.,0.2553191489361702,False
+train,test,PILOT_041,PILOT_019,Hassan ya buɗe taga.,Likita ya duba mara lafiya.,0.425531914893617,False
+train,test,PILOT_041,PILOT_020,Hassan ya buɗe taga.,Likita ya taimaki mara lafiya.,0.36,False
+train,test,PILOT_041,PILOT_055,Hassan ya buɗe taga.,Sun dasa bishiya a lambu.,0.4,False
+train,test,PILOT_041,PILOT_056,Hassan ya buɗe taga.,Sun dasa furanni a lambu.,0.4444444444444444,False
+train,test,PILOT_042,PILOT_017,Hassan ya rufe taga.,Iska tana kaɗawa sosai.,0.27906976744186046,False
+train,test,PILOT_042,PILOT_018,Hassan ya rufe taga.,Iska tana kaɗawa a hankali.,0.2553191489361702,False
+train,test,PILOT_042,PILOT_019,Hassan ya rufe taga.,Likita ya duba mara lafiya.,0.3829787234042553,False
+train,test,PILOT_042,PILOT_020,Hassan ya rufe taga.,Likita ya taimaki mara lafiya.,0.36,False
+train,test,PILOT_042,PILOT_055,Hassan ya rufe taga.,Sun dasa bishiya a lambu.,0.35555555555555557,False
+train,test,PILOT_042,PILOT_056,Hassan ya rufe taga.,Sun dasa furanni a lambu.,0.4,False
+train,test,PILOT_043,PILOT_017,Ina buƙatar sabon alkalami.,Iska tana kaɗawa sosai.,0.44,False
+train,test,PILOT_043,PILOT_018,Ina buƙatar sabon alkalami.,Iska tana kaɗawa a hankali.,0.5185185185185185,False
+train,test,PILOT_043,PILOT_019,Ina buƙatar sabon alkalami.,Likita ya duba mara lafiya.,0.4444444444444444,False
+train,test,PILOT_043,PILOT_020,Ina buƙatar sabon alkalami.,Likita ya taimaki mara lafiya.,0.42105263157894735,False
+train,test,PILOT_043,PILOT_055,Ina buƙatar sabon alkalami.,Sun dasa bishiya a lambu.,0.4230769230769231,False
+train,test,PILOT_043,PILOT_056,Ina buƙatar sabon alkalami.,Sun dasa furanni a lambu.,0.46153846153846156,False
+train,test,PILOT_044,PILOT_017,Ina buƙatar sabon littafi.,Iska tana kaɗawa sosai.,0.4489795918367347,False
+train,test,PILOT_044,PILOT_018,Ina buƙatar sabon littafi.,Iska tana kaɗawa a hankali.,0.4528301886792453,False
+train,test,PILOT_044,PILOT_019,Ina buƙatar sabon littafi.,Likita ya duba mara lafiya.,0.5283018867924528,False
+train,test,PILOT_044,PILOT_020,Ina buƙatar sabon littafi.,Likita ya taimaki mara lafiya.,0.5,False
+train,test,PILOT_044,PILOT_055,Ina buƙatar sabon littafi.,Sun dasa bishiya a lambu.,0.39215686274509803,False
+train,test,PILOT_044,PILOT_056,Ina buƙatar sabon littafi.,Sun dasa furanni a lambu.,0.23529411764705882,False
+train,test,PILOT_045,PILOT_017,Hasken rana ya shiga ɗakin.,Iska tana kaɗawa sosai.,0.48,False
+train,test,PILOT_045,PILOT_018,Hasken rana ya shiga ɗakin.,Iska tana kaɗawa a hankali.,0.5555555555555556,False
+train,test,PILOT_045,PILOT_019,Hasken rana ya shiga ɗakin.,Likita ya duba mara lafiya.,0.4074074074074074,False
+train,test,PILOT_045,PILOT_020,Hasken rana ya shiga ɗakin.,Likita ya taimaki mara lafiya.,0.38596491228070173,False
+train,test,PILOT_045,PILOT_055,Hasken rana ya shiga ɗakin.,Sun dasa bishiya a lambu.,0.4230769230769231,False
+train,test,PILOT_045,PILOT_056,Hasken rana ya shiga ɗakin.,Sun dasa furanni a lambu.,0.38461538461538464,False
+train,test,PILOT_046,PILOT_017,Hasken wata ya shiga ɗakin.,Iska tana kaɗawa sosai.,0.44,False
+train,test,PILOT_046,PILOT_018,Hasken wata ya shiga ɗakin.,Iska tana kaɗawa a hankali.,0.2222222222222222,False
+train,test,PILOT_046,PILOT_019,Hasken wata ya shiga ɗakin.,Likita ya duba mara lafiya.,0.4444444444444444,False
+train,test,PILOT_046,PILOT_020,Hasken wata ya shiga ɗakin.,Likita ya taimaki mara lafiya.,0.42105263157894735,False
+train,test,PILOT_046,PILOT_055,Hasken wata ya shiga ɗakin.,Sun dasa bishiya a lambu.,0.4230769230769231,False
+train,test,PILOT_046,PILOT_056,Hasken wata ya shiga ɗakin.,Sun dasa furanni a lambu.,0.3076923076923077,False
+train,test,PILOT_049,PILOT_017,Maryam tana koyon lissafi.,Iska tana kaɗawa sosai.,0.5306122448979592,False
+train,test,PILOT_049,PILOT_018,Maryam tana koyon lissafi.,Iska tana kaɗawa a hankali.,0.4528301886792453,False
+train,test,PILOT_049,PILOT_019,Maryam tana koyon lissafi.,Likita ya duba mara lafiya.,0.37735849056603776,False
+train,test,PILOT_049,PILOT_020,Maryam tana koyon lissafi.,Likita ya taimaki mara lafiya.,0.35714285714285715,False
+train,test,PILOT_049,PILOT_055,Maryam tana koyon lissafi.,Sun dasa bishiya a lambu.,0.35294117647058826,False
+train,test,PILOT_049,PILOT_056,Maryam tana koyon lissafi.,Sun dasa furanni a lambu.,0.19607843137254902,False
+train,test,PILOT_050,PILOT_017,Maryam tana koyon Turanci.,Iska tana kaɗawa sosai.,0.4897959183673469,False
+train,test,PILOT_050,PILOT_018,Maryam tana koyon Turanci.,Iska tana kaɗawa a hankali.,0.49056603773584906,False
+train,test,PILOT_050,PILOT_019,Maryam tana koyon Turanci.,Likita ya duba mara lafiya.,0.22641509433962265,False
+train,test,PILOT_050,PILOT_020,Maryam tana koyon Turanci.,Likita ya taimaki mara lafiya.,0.21428571428571427,False
+train,test,PILOT_050,PILOT_055,Maryam tana koyon Turanci.,Sun dasa bishiya a lambu.,0.3137254901960784,False
+train,test,PILOT_050,PILOT_056,Maryam tana koyon Turanci.,Sun dasa furanni a lambu.,0.35294117647058826,False
+train,test,PILOT_051,PILOT_017,Ka kawo min cokali.,Iska tana kaɗawa sosai.,0.47619047619047616,False
+train,test,PILOT_051,PILOT_018,Ka kawo min cokali.,Iska tana kaɗawa a hankali.,0.5652173913043478,False
+train,test,PILOT_051,PILOT_019,Ka kawo min cokali.,Likita ya duba mara lafiya.,0.391304347826087,False
+train,test,PILOT_051,PILOT_020,Ka kawo min cokali.,Likita ya taimaki mara lafiya.,0.3673469387755102,False
+train,test,PILOT_051,PILOT_055,Ka kawo min cokali.,Sun dasa bishiya a lambu.,0.2727272727272727,False
+train,test,PILOT_051,PILOT_056,Ka kawo min cokali.,Sun dasa furanni a lambu.,0.2727272727272727,False
+train,test,PILOT_052,PILOT_017,Ka kawo min faranti.,Iska tana kaɗawa sosai.,0.46511627906976744,False
+train,test,PILOT_052,PILOT_018,Ka kawo min faranti.,Iska tana kaɗawa a hankali.,0.5106382978723404,False
+train,test,PILOT_052,PILOT_019,Ka kawo min faranti.,Likita ya duba mara lafiya.,0.46808510638297873,False
+train,test,PILOT_052,PILOT_020,Ka kawo min faranti.,Likita ya taimaki mara lafiya.,0.44,False
+train,test,PILOT_052,PILOT_055,Ka kawo min faranti.,Sun dasa bishiya a lambu.,0.26666666666666666,False
+train,test,PILOT_052,PILOT_056,Ka kawo min faranti.,Sun dasa furanni a lambu.,0.35555555555555557,False
+train,test,PILOT_053,PILOT_017,Gidan yana kusa da asibiti.,Iska tana kaɗawa sosai.,0.48,False
+train,test,PILOT_053,PILOT_018,Gidan yana kusa da asibiti.,Iska tana kaɗawa a hankali.,0.5185185185185185,False
+train,test,PILOT_053,PILOT_019,Gidan yana kusa da asibiti.,Likita ya duba mara lafiya.,0.4444444444444444,False
+train,test,PILOT_053,PILOT_020,Gidan yana kusa da asibiti.,Likita ya taimaki mara lafiya.,0.3508771929824561,False
+train,test,PILOT_053,PILOT_055,Gidan yana kusa da asibiti.,Sun dasa bishiya a lambu.,0.38461538461538464,False
+train,test,PILOT_053,PILOT_056,Gidan yana kusa da asibiti.,Sun dasa furanni a lambu.,0.38461538461538464,False
+train,test,PILOT_054,PILOT_017,Gidan yana kusa da makaranta.,Iska tana kaɗawa sosai.,0.4230769230769231,False
+train,test,PILOT_054,PILOT_018,Gidan yana kusa da makaranta.,Iska tana kaɗawa a hankali.,0.5714285714285714,False
+train,test,PILOT_054,PILOT_019,Gidan yana kusa da makaranta.,Likita ya duba mara lafiya.,0.5357142857142857,False
+train,test,PILOT_054,PILOT_020,Gidan yana kusa da makaranta.,Likita ya taimaki mara lafiya.,0.4745762711864407,False
+train,test,PILOT_054,PILOT_055,Gidan yana kusa da makaranta.,Sun dasa bishiya a lambu.,0.3333333333333333,False
+train,test,PILOT_054,PILOT_056,Gidan yana kusa da makaranta.,Sun dasa furanni a lambu.,0.37037037037037035,False
+train,test,PILOT_057,PILOT_017,Agogon bango ya tsaya.,Iska tana kaɗawa sosai.,0.26666666666666666,False
+train,test,PILOT_057,PILOT_018,Agogon bango ya tsaya.,Iska tana kaɗawa a hankali.,0.24489795918367346,False
+train,test,PILOT_057,PILOT_019,Agogon bango ya tsaya.,Likita ya duba mara lafiya.,0.3673469387755102,False
+train,test,PILOT_057,PILOT_020,Agogon bango ya tsaya.,Likita ya taimaki mara lafiya.,0.38461538461538464,False
+train,test,PILOT_057,PILOT_055,Agogon bango ya tsaya.,Sun dasa bishiya a lambu.,0.3829787234042553,False
+train,test,PILOT_057,PILOT_056,Agogon bango ya tsaya.,Sun dasa furanni a lambu.,0.3829787234042553,False
+train,test,PILOT_058,PILOT_017,Agogon bango yana aiki.,Iska tana kaɗawa sosai.,0.391304347826087,False
+train,test,PILOT_058,PILOT_018,Agogon bango yana aiki.,Iska tana kaɗawa a hankali.,0.4,False
+train,test,PILOT_058,PILOT_019,Agogon bango yana aiki.,Likita ya duba mara lafiya.,0.36,False
+train,test,PILOT_058,PILOT_020,Agogon bango yana aiki.,Likita ya taimaki mara lafiya.,0.33962264150943394,False
+train,test,PILOT_058,PILOT_055,Agogon bango yana aiki.,Sun dasa bishiya a lambu.,0.3333333333333333,False
+train,test,PILOT_058,PILOT_056,Agogon bango yana aiki.,Sun dasa furanni a lambu.,0.375,False
+train,test,PILOT_059,PILOT_017,Mun isa ƙauyen da yamma.,Iska tana kaɗawa sosai.,0.46808510638297873,False
+train,test,PILOT_059,PILOT_018,Mun isa ƙauyen da yamma.,Iska tana kaɗawa a hankali.,0.43137254901960786,False
+train,test,PILOT_059,PILOT_019,Mun isa ƙauyen da yamma.,Likita ya duba mara lafiya.,0.3137254901960784,False
+train,test,PILOT_059,PILOT_020,Mun isa ƙauyen da yamma.,Likita ya taimaki mara lafiya.,0.2962962962962963,False
+train,test,PILOT_059,PILOT_055,Mun isa ƙauyen da yamma.,Sun dasa bishiya a lambu.,0.40816326530612246,False
+train,test,PILOT_059,PILOT_056,Mun isa ƙauyen da yamma.,Sun dasa furanni a lambu.,0.3673469387755102,False
+train,test,PILOT_060,PILOT_017,Mun isa ƙauyen da safe.,Iska tana kaɗawa sosai.,0.5217391304347826,False
+train,test,PILOT_060,PILOT_018,Mun isa ƙauyen da safe.,Iska tana kaɗawa a hankali.,0.4,False
+train,test,PILOT_060,PILOT_019,Mun isa ƙauyen da safe.,Likita ya duba mara lafiya.,0.44,False
+train,test,PILOT_060,PILOT_020,Mun isa ƙauyen da safe.,Likita ya taimaki mara lafiya.,0.33962264150943394,False
+train,test,PILOT_060,PILOT_055,Mun isa ƙauyen da safe.,Sun dasa bishiya a lambu.,0.3333333333333333,False
+train,test,PILOT_060,PILOT_056,Mun isa ƙauyen da safe.,Sun dasa furanni a lambu.,0.375,False
+validation,test,PILOT_031,PILOT_017,Mun kammala aikin yau.,Iska tana kaɗawa sosai.,0.4444444444444444,False
+validation,test,PILOT_031,PILOT_018,Mun kammala aikin yau.,Iska tana kaɗawa a hankali.,0.40816326530612246,False
+validation,test,PILOT_031,PILOT_019,Mun kammala aikin yau.,Likita ya duba mara lafiya.,0.3673469387755102,False
+validation,test,PILOT_031,PILOT_020,Mun kammala aikin yau.,Likita ya taimaki mara lafiya.,0.3076923076923077,False
+validation,test,PILOT_031,PILOT_055,Mun kammala aikin yau.,Sun dasa bishiya a lambu.,0.5106382978723404,False
+validation,test,PILOT_031,PILOT_056,Mun kammala aikin yau.,Sun dasa furanni a lambu.,0.2978723404255319,False
+validation,test,PILOT_032,PILOT_017,Mun fara aikin yau.,Iska tana kaɗawa sosai.,0.23809523809523808,False
+validation,test,PILOT_032,PILOT_018,Mun fara aikin yau.,Iska tana kaɗawa a hankali.,0.34782608695652173,False
+validation,test,PILOT_032,PILOT_019,Mun fara aikin yau.,Likita ya duba mara lafiya.,0.43478260869565216,False
+validation,test,PILOT_032,PILOT_020,Mun fara aikin yau.,Likita ya taimaki mara lafiya.,0.4489795918367347,False
+validation,test,PILOT_032,PILOT_055,Mun fara aikin yau.,Sun dasa bishiya a lambu.,0.5,False
+validation,test,PILOT_032,PILOT_056,Mun fara aikin yau.,Sun dasa furanni a lambu.,0.5454545454545454,False
+validation,test,PILOT_035,PILOT_017,Ba na cin nama.,Iska tana kaɗawa sosai.,0.3684210526315789,False
+validation,test,PILOT_035,PILOT_018,Ba na cin nama.,Iska tana kaɗawa a hankali.,0.3333333333333333,False
+validation,test,PILOT_035,PILOT_019,Ba na cin nama.,Likita ya duba mara lafiya.,0.38095238095238093,False
+validation,test,PILOT_035,PILOT_020,Ba na cin nama.,Likita ya taimaki mara lafiya.,0.35555555555555557,False
+validation,test,PILOT_035,PILOT_055,Ba na cin nama.,Sun dasa bishiya a lambu.,0.4,False
+validation,test,PILOT_035,PILOT_056,Ba na cin nama.,Sun dasa furanni a lambu.,0.4,False
+validation,test,PILOT_036,PILOT_017,Ba na cin kifi.,Iska tana kaɗawa sosai.,0.42105263157894735,False
+validation,test,PILOT_036,PILOT_018,Ba na cin kifi.,Iska tana kaɗawa a hankali.,0.42857142857142855,False
+validation,test,PILOT_036,PILOT_019,Ba na cin kifi.,Likita ya duba mara lafiya.,0.38095238095238093,False
+validation,test,PILOT_036,PILOT_020,Ba na cin kifi.,Likita ya taimaki mara lafiya.,0.4444444444444444,False
+validation,test,PILOT_036,PILOT_055,Ba na cin kifi.,Sun dasa bishiya a lambu.,0.3,False
+validation,test,PILOT_036,PILOT_056,Ba na cin kifi.,Sun dasa furanni a lambu.,0.3,False
+validation,test,PILOT_047,PILOT_017,Mun haɗu a bakin hanya.,Iska tana kaɗawa sosai.,0.391304347826087,False
+validation,test,PILOT_047,PILOT_018,Mun haɗu a bakin hanya.,Iska tana kaɗawa a hankali.,0.48,False
+validation,test,PILOT_047,PILOT_019,Mun haɗu a bakin hanya.,Likita ya duba mara lafiya.,0.32,False
+validation,test,PILOT_047,PILOT_020,Mun haɗu a bakin hanya.,Likita ya taimaki mara lafiya.,0.37735849056603776,False
+validation,test,PILOT_047,PILOT_055,Mun haɗu a bakin hanya.,Sun dasa bishiya a lambu.,0.4166666666666667,False
+validation,test,PILOT_047,PILOT_056,Mun haɗu a bakin hanya.,Sun dasa furanni a lambu.,0.4166666666666667,False
+validation,test,PILOT_048,PILOT_017,Mun haɗu a tashar mota.,Iska tana kaɗawa sosai.,0.30434782608695654,False
+validation,test,PILOT_048,PILOT_018,Mun haɗu a tashar mota.,Iska tana kaɗawa a hankali.,0.32,False
+validation,test,PILOT_048,PILOT_019,Mun haɗu a tashar mota.,Likita ya duba mara lafiya.,0.32,False
+validation,test,PILOT_048,PILOT_020,Mun haɗu a tashar mota.,Likita ya taimaki mara lafiya.,0.37735849056603776,False
+validation,test,PILOT_048,PILOT_055,Mun haɗu a tashar mota.,Sun dasa bishiya a lambu.,0.4583333333333333,False
+validation,test,PILOT_048,PILOT_056,Mun haɗu a tashar mota.,Sun dasa furanni a lambu.,0.4583333333333333,False

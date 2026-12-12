@@ -1,0 +1,7 @@
+record_id,group_id,hausa,english,provenance,linguistic_review_completed,permission_confirmed,training_approved,normalized_source,normalized_target,split
+PILOT_017,G09,Iska tana kaɗawa sosai.,The wind is blowing strongly.,AI-assisted controlled corpus,True,True,False,iska tana kaɗawa sosai.,the wind is blowing strongly.,test
+PILOT_018,G09,Iska tana kaɗawa a hankali.,The wind is blowing gently.,AI-assisted controlled corpus,True,True,False,iska tana kaɗawa a hankali.,the wind is blowing gently.,test
+PILOT_019,G10,Likita ya duba mara lafiya.,The doctor examined the patient.,AI-assisted controlled corpus,True,True,False,likita ya duba mara lafiya.,the doctor examined the patient.,test
+PILOT_020,G10,Likita ya taimaki mara lafiya.,The doctor helped the patient.,AI-assisted controlled corpus,True,True,False,likita ya taimaki mara lafiya.,the doctor helped the patient.,test
+PILOT_055,G28,Sun dasa bishiya a lambu.,They planted a tree in the garden.,AI-assisted controlled corpus,True,True,False,sun dasa bishiya a lambu.,they planted a tree in the garden.,test
+PILOT_056,G28,Sun dasa furanni a lambu.,They planted flowers in the garden.,AI-assisted controlled corpus,True,True,False,sun dasa furanni a lambu.,they planted flowers in the garden.,test

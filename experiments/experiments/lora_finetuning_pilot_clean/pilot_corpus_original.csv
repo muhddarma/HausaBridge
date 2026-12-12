@@ -1,0 +1,61 @@
+record_id,group_id,hausa,english,provenance,linguistic_review_completed,permission_confirmed,training_approved
+PILOT_001,G01,Yaron yana karanta littafi.,The boy is reading a book.,AI-assisted controlled corpus,False,False,False
+PILOT_002,G01,Yaron yana duba littafi.,The boy is looking at a book.,AI-assisted controlled corpus,False,False,False
+PILOT_003,G02,Amina ta sayi tumatir.,Amina bought tomatoes.,AI-assisted controlled corpus,False,False,False
+PILOT_004,G02,Amina ta sayi albasa.,Amina bought onions.,AI-assisted controlled corpus,False,False,False
+PILOT_005,G03,Muna jiran motar bas.,We are waiting for the bus.,AI-assisted controlled corpus,False,False,False
+PILOT_006,G03,Muna jiran jirgin ƙasa.,We are waiting for the train.,AI-assisted controlled corpus,False,False,False
+PILOT_007,G04,Malam ya rubuta tambaya.,The teacher wrote a question.,AI-assisted controlled corpus,False,False,False
+PILOT_008,G04,Malam ya rubuta amsa.,The teacher wrote an answer.,AI-assisted controlled corpus,False,False,False
+PILOT_009,G05,Ƙofar gidan a rufe take.,The door of the house is closed.,AI-assisted controlled corpus,False,False,False
+PILOT_010,G05,Ƙofar gidan a buɗe take.,The door of the house is open.,AI-assisted controlled corpus,False,False,False
+PILOT_011,G06,Manomi yana shuka masara.,The farmer is planting maize.,AI-assisted controlled corpus,False,False,False
+PILOT_012,G06,Manomi yana shuka gero.,The farmer is planting millet.,AI-assisted controlled corpus,False,False,False
+PILOT_013,G07,Fatima tana wanke tufafi.,Fatima is washing clothes.,AI-assisted controlled corpus,False,False,False
+PILOT_014,G07,Fatima tana wanke kwanoni.,Fatima is washing dishes.,AI-assisted controlled corpus,False,False,False
+PILOT_015,G08,Na ajiye takalma a ɗaki.,I put the shoes in the room.,AI-assisted controlled corpus,False,False,False
+PILOT_016,G08,Na ajiye jaka a ɗaki.,I put the bag in the room.,AI-assisted controlled corpus,False,False,False
+PILOT_017,G09,Iska tana kaɗawa sosai.,The wind is blowing strongly.,AI-assisted controlled corpus,False,False,False
+PILOT_018,G09,Iska tana kaɗawa a hankali.,The wind is blowing gently.,AI-assisted controlled corpus,False,False,False
+PILOT_019,G10,Likita ya duba mara lafiya.,The doctor examined the patient.,AI-assisted controlled corpus,False,False,False
+PILOT_020,G10,Likita ya taimaki mara lafiya.,The doctor helped the patient.,AI-assisted controlled corpus,False,False,False
+PILOT_021,G11,Baba ya gyara keke.,Father repaired the bicycle.,AI-assisted controlled corpus,False,False,False
+PILOT_022,G11,Baba ya gyara kujera.,Father repaired the chair.,AI-assisted controlled corpus,False,False,False
+PILOT_023,G12,Yara sun dawo daga filin wasa.,The children returned from the playground.,AI-assisted controlled corpus,False,False,False
+PILOT_024,G12,Yara sun dawo daga ɗakin karatu.,The children returned from the library.,AI-assisted controlled corpus,False,False,False
+PILOT_025,G13,Na ji ƙarar waya.,I heard the sound of a phone.,AI-assisted controlled corpus,False,False,False
+PILOT_026,G13,Na ji ƙarar mota.,I heard the sound of a car.,AI-assisted controlled corpus,False,False,False
+PILOT_027,G14,Zan aika maka da saƙo.,I will send you a message.,AI-assisted controlled corpus,False,False,False
+PILOT_028,G14,Zan aika maka da hoto.,I will send you a picture.,AI-assisted controlled corpus,False,False,False
+PILOT_029,G15,Ruwan rijiyar yana da sanyi.,The well water is cold.,AI-assisted controlled corpus,False,False,False
+PILOT_030,G15,Ruwan rijiyar yana da tsabta.,The well water is clean.,AI-assisted controlled corpus,False,False,False
+PILOT_031,G16,Mun kammala aikin yau.,We completed today's work.,AI-assisted controlled corpus,False,False,False
+PILOT_032,G16,Mun fara aikin yau.,We started today's work.,AI-assisted controlled corpus,False,False,False
+PILOT_033,G17,Kare yana ƙarƙashin bishiya.,The dog is under the tree.,AI-assisted controlled corpus,False,False,False
+PILOT_034,G17,Kyanwa tana ƙarƙashin bishiya.,The cat is under the tree.,AI-assisted controlled corpus,False,False,False
+PILOT_035,G18,Ba na cin nama.,I do not eat meat.,AI-assisted controlled corpus,False,False,False
+PILOT_036,G18,Ba na cin kifi.,I do not eat fish.,AI-assisted controlled corpus,False,False,False
+PILOT_037,G19,Jirgin sama ya sauka lafiya.,The airplane landed safely.,AI-assisted controlled corpus,False,False,False
+PILOT_038,G19,Jirgin sama ya tashi da safe.,The airplane took off in the morning.,AI-assisted controlled corpus,False,False,False
+PILOT_039,G20,Wannan rigar tana da tsada.,This shirt is expensive.,AI-assisted controlled corpus,False,False,False
+PILOT_040,G20,Wannan rigar tana da arha.,This shirt is cheap.,AI-assisted controlled corpus,False,False,False
+PILOT_041,G21,Hassan ya buɗe taga.,Hassan opened the window.,AI-assisted controlled corpus,False,False,False
+PILOT_042,G21,Hassan ya rufe taga.,Hassan closed the window.,AI-assisted controlled corpus,False,False,False
+PILOT_043,G22,Ina buƙatar sabon alkalami.,I need a new pen.,AI-assisted controlled corpus,False,False,False
+PILOT_044,G22,Ina buƙatar sabon littafi.,I need a new book.,AI-assisted controlled corpus,False,False,False
+PILOT_045,G23,Hasken rana ya shiga ɗakin.,Sunlight entered the room.,AI-assisted controlled corpus,False,False,False
+PILOT_046,G23,Hasken wata ya shiga ɗakin.,Moonlight entered the room.,AI-assisted controlled corpus,False,False,False
+PILOT_047,G24,Mun haɗu a bakin hanya.,We met by the roadside.,AI-assisted controlled corpus,False,False,False
+PILOT_048,G24,Mun haɗu a tashar mota.,We met at the motor park.,AI-assisted controlled corpus,False,False,False
+PILOT_049,G25,Maryam tana koyon lissafi.,Maryam is learning mathematics.,AI-assisted controlled corpus,False,False,False
+PILOT_050,G25,Maryam tana koyon Turanci.,Maryam is learning English.,AI-assisted controlled corpus,False,False,False
+PILOT_051,G26,Ka kawo min cokali.,Bring me a spoon.,AI-assisted controlled corpus,False,False,False
+PILOT_052,G26,Ka kawo min faranti.,Bring me a plate.,AI-assisted controlled corpus,False,False,False
+PILOT_053,G27,Gidan yana kusa da asibiti.,The house is near the hospital.,AI-assisted controlled corpus,False,False,False
+PILOT_054,G27,Gidan yana kusa da makaranta.,The house is near the school.,AI-assisted controlled corpus,False,False,False
+PILOT_055,G28,Sun dasa bishiya a lambu.,They planted a tree in the garden.,AI-assisted controlled corpus,False,False,False
+PILOT_056,G28,Sun dasa furanni a lambu.,They planted flowers in the garden.,AI-assisted controlled corpus,False,False,False
+PILOT_057,G29,Agogon bango ya tsaya.,The wall clock stopped.,AI-assisted controlled corpus,False,False,False
+PILOT_058,G29,Agogon bango yana aiki.,The wall clock is working.,AI-assisted controlled corpus,False,False,False
+PILOT_059,G30,Mun isa ƙauyen da yamma.,We arrived at the village in the evening.,AI-assisted controlled corpus,False,False,False
+PILOT_060,G30,Mun isa ƙauyen da safe.,We arrived at the village in the morning.,AI-assisted controlled corpus,False,False,False

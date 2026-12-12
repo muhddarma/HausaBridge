@@ -1,0 +1,61 @@
+record_id,hausa,closest_protected_record,protected_exact_overlap,maximum_protected_similarity,similarity_review_flag
+PILOT_001,Yaron yana karanta littafi.,14,False,0.5,False
+PILOT_002,Yaron yana duba littafi.,14,False,0.4262295081967213,False
+PILOT_003,Amina ta sayi tumatir.,3,False,0.5365853658536586,False
+PILOT_004,Amina ta sayi albasa.,14,False,0.5172413793103449,False
+PILOT_005,Muna jiran motar bas.,13,False,0.4406779661016949,False
+PILOT_006,Muna jiran jirgin ƙasa.,4,False,0.509090909090909,False
+PILOT_007,Malam ya rubuta tambaya.,10,False,0.49056603773584906,False
+PILOT_008,Malam ya rubuta amsa.,8,False,0.5185185185185185,False
+PILOT_009,Ƙofar gidan a rufe take.,7,False,0.4827586206896552,False
+PILOT_010,Ƙofar gidan a buɗe take.,7,False,0.4827586206896552,False
+PILOT_011,Manomi yana shuka masara.,12,False,0.5151515151515151,False
+PILOT_012,Manomi yana shuka gero.,12,False,0.46875,False
+PILOT_013,Fatima tana wanke tufafi.,3,False,0.5,False
+PILOT_014,Fatima tana wanke kwanoni.,14,False,0.4444444444444444,False
+PILOT_015,Na ajiye takalma a ɗaki.,13,False,0.5161290322580645,False
+PILOT_016,Na ajiye jaka a ɗaki.,8,False,0.5185185185185185,False
+PILOT_017,Iska tana kaɗawa sosai.,14,False,0.43333333333333335,False
+PILOT_018,Iska tana kaɗawa a hankali.,10,False,0.5,False
+PILOT_019,Likita ya duba mara lafiya.,3,False,0.6086956521739131,False
+PILOT_020,Likita ya taimaki mara lafiya.,3,False,0.5306122448979592,False
+PILOT_021,Baba ya gyara keke.,10,False,0.4583333333333333,False
+PILOT_022,Baba ya gyara kujera.,10,False,0.48,False
+PILOT_023,Yara sun dawo daga filin wasa.,10,False,0.4406779661016949,False
+PILOT_024,Yara sun dawo daga ɗakin karatu.,5,False,0.4857142857142857,False
+PILOT_025,Na ji ƙarar waya.,4,False,0.5306122448979592,False
+PILOT_026,Na ji ƙarar mota.,4,False,0.4897959183673469,False
+PILOT_027,Zan aika maka da saƙo.,10,False,0.5490196078431373,False
+PILOT_028,Zan aika maka da hoto.,10,False,0.5098039215686274,False
+PILOT_029,Ruwan rijiyar yana da sanyi.,7,False,0.4838709677419355,False
+PILOT_030,Ruwan rijiyar yana da tsabta.,9,False,0.5490196078431373,False
+PILOT_031,Mun kammala aikin yau.,10,False,0.47058823529411764,False
+PILOT_032,Mun fara aikin yau.,2,False,0.46153846153846156,False
+PILOT_033,Kare yana ƙarƙashin bishiya.,4,False,0.4666666666666667,False
+PILOT_034,Kyanwa tana ƙarƙashin bishiya.,13,False,0.5,False
+PILOT_035,Ba na cin nama.,1,False,0.48484848484848486,False
+PILOT_036,Ba na cin kifi.,1,False,0.42424242424242425,False
+PILOT_037,Jirgin sama ya sauka lafiya.,14,False,0.46153846153846156,False
+PILOT_038,Jirgin sama ya tashi da safe.,9,False,0.5098039215686274,False
+PILOT_039,Wannan rigar tana da tsada.,4,False,0.5084745762711864,False
+PILOT_040,Wannan rigar tana da arha.,7,False,0.5333333333333333,False
+PILOT_041,Hassan ya buɗe taga.,10,False,0.4489795918367347,False
+PILOT_042,Hassan ya rufe taga.,10,False,0.4489795918367347,False
+PILOT_043,Ina buƙatar sabon alkalami.,14,False,0.5,False
+PILOT_044,Ina buƙatar sabon littafi.,3,False,0.4888888888888889,False
+PILOT_045,Hasken rana ya shiga ɗakin.,8,False,0.5333333333333333,False
+PILOT_046,Hasken wata ya shiga ɗakin.,8,False,0.5333333333333333,False
+PILOT_047,Mun haɗu a bakin hanya.,9,False,0.4888888888888889,False
+PILOT_048,Mun haɗu a tashar mota.,9,False,0.4444444444444444,False
+PILOT_049,Maryam tana koyon lissafi.,2,False,0.4745762711864407,False
+PILOT_050,Maryam tana koyon Turanci.,2,False,0.5084745762711864,False
+PILOT_051,Ka kawo min cokali.,9,False,0.43902439024390244,False
+PILOT_052,Ka kawo min faranti.,9,False,0.47619047619047616,False
+PILOT_053,Gidan yana kusa da asibiti.,10,False,0.5,False
+PILOT_054,Gidan yana kusa da makaranta.,10,False,0.5172413793103449,False
+PILOT_055,Sun dasa bishiya a lambu.,9,False,0.46808510638297873,False
+PILOT_056,Sun dasa furanni a lambu.,15,False,0.44776119402985076,False
+PILOT_057,Agogon bango ya tsaya.,9,False,0.5454545454545454,False
+PILOT_058,Agogon bango yana aiki.,10,False,0.46153846153846156,False
+PILOT_059,Mun isa ƙauyen da yamma.,4,False,0.4642857142857143,False
+PILOT_060,Mun isa ƙauyen da safe.,4,False,0.4727272727272727,False

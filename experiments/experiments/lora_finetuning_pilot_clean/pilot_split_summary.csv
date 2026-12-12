@@ -1,0 +1,4 @@
+split,records,groups
+train,48,24
+validation,6,3
+test,6,3

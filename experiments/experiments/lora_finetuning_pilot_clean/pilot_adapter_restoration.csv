@@ -1,0 +1,7 @@
+verification,passed
+pretrained_model_recovery,True
+exact_adapter_weights,True
+equivalent_logits,True
+identical_translations,True
+validation_loss_consistency,True
+test_loss_consistency,True
