@@ -519,3 +519,33 @@ Gradient calculation does not constitute parameter optimization.
 The experiment does not establish translation accuracy improvement or training-data suitability.
 
 Actual corpus-based fine-tuning remains conditional on appropriate data permissions, linguistic review and leakage auditing.
+
+## Day 12 — Responsible Pilot Training Corpus
+
+Day 12 introduces a controlled AI-assisted Hausa–English parallel corpus for parameter-efficient model adaptation.
+
+### Dataset characteristics
+
+| Attribute | Value |
+|---|---|
+| Total sentence pairs | 60 |
+| Sentence groups | 30 |
+| Training records | 48 |
+| Validation records | 6 |
+| Test records | 6 |
+| Splitting strategy | Group-aware |
+| Random seed | 42 |
+| Protected development records used for training | 0 |
+| External corpus records used for training | 0 |
+
+The corpus preparation pipeline incorporates Unicode normalization, duplicate detection, linguistic review, permission confirmation, group-aware partitioning and character-similarity screening.
+
+Only the training partition is authorized for optimizer updates.
+
+The existing 20-record figurative-language development dataset remains separate from the pilot training corpus.
+
+Authorized research artifacts are maintained in `experiments/lora_finetuning_pilot_clean/`.
+
+### Limitations
+
+The controlled corpus is small and AI-assisted. It is not representative of the full linguistic diversity of Hausa. Research permission and redistribution permission are treated separately.
