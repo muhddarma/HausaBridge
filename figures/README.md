@@ -269,3 +269,39 @@ These figures investigate adapter configuration, parameter efficiency and comput
 They do not establish translation accuracy improvement or comparative training memory savings.
 
 No optimizer updates or corpus-based NLLB fine-tuning were performed.
+
+## Day 12 — LoRA Fine-Tuning Pilot
+
+### Training Loss
+
+`pilot_lora_training_loss.png`
+
+Displays batch-level training loss across 120 optimizer steps and a ten-step moving average.
+
+### Validation Loss
+
+`pilot_lora_validation_loss.png`
+
+Displays validation loss across five epochs, the pretrained baseline and the checkpoint selected using minimum validation loss.
+
+### Translation Metric Comparison
+
+`pilot_translation_metric_comparison.png`
+
+Compares pretrained and LoRA-adapted NLLB using BLEU, chrF and normalized exact-match percentage.
+
+### Dataset Distribution
+
+`pilot_dataset_distribution.png`
+
+Illustrates the group-aware distribution of 48 training, six validation and six test records.
+
+### Model Loss Comparison
+
+`pilot_model_loss_comparison.png`
+
+Compares pretrained and adapted cross-entropy losses across the training, validation and test partitions.
+
+All figures are generated programmatically from experimental results and exported at 300 DPI.
+
+The findings describe a small controlled pilot rather than a representative Hausa translation benchmark.
