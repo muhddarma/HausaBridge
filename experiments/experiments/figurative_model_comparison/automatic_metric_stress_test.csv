@@ -1,0 +1,5 @@
+category,reference,candidate,bleu,chrf,semantic_similarity
+exact,I love reading.,I love reading.,100.00000000000004,100.0,1.0000001192092896
+paraphrase,I love reading.,I enjoy studying.,18.99589214128981,18.50956004039258,0.5545011162757874
+contradiction,I love reading.,I do not love reading.,32.46679154750989,83.44930291969574,0.732981264591217
+unrelated,I love reading.,The car is parked outside.,8.116697886877475,9.00900900900901,-0.0027167461812496185

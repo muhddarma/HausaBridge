@@ -1,0 +1,4 @@
+metric,records,nonzero_pairs,wilcoxon_statistic,raw_p_value,holm_adjusted_p_value,significant_at_0_05
+bleu,20,13,33.0,0.38235208985751545,0.7623265023712582,False
+chrf,20,17,33.0,0.03947435091450279,0.11842305274350837,False
+semantic,20,17,58.0,0.3811632511856291,0.7623265023712582,False

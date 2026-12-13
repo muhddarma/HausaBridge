@@ -1,0 +1,41 @@
+review_id,evaluation_id,category,hausa,english_reference,candidate_translation,human_rating,error_category,review_notes,review_completed
+DEV_001_A,DEV_001,proverb,"Mahaƙurci, wadaci.",A patient person eventually prospers.,"Patient, righteous.",,,,False
+DEV_001_B,DEV_001,proverb,"Mahaƙurci, wadaci.",A patient person eventually prospers.,"He is patient, he is a man of integrity.",,,,False
+DEV_002_A,DEV_002,proverb,Dare ɗaya Allah ya kan yi bature.,God can transform a person's circumstances overnight.,"One night, God was in a state of rest.",,,,False
+DEV_002_B,DEV_002,proverb,Dare ɗaya Allah ya kan yi bature.,God can transform a person's circumstances overnight.,One night God was in the bath.,,,,False
+DEV_003_A,DEV_003,proverb,Likita bokan Turai.,A medical doctor is the Western equivalent of a traditional healer.,A certified European physician.,,,,False
+DEV_003_B,DEV_003,proverb,Likita bokan Turai.,A medical doctor is the Western equivalent of a traditional healer.,A certified European physician.,,,,False
+DEV_004_A,DEV_004,proverb,"Komai nisan jifa, ƙasa zai faɗo.","Everyone eventually returns to their roots, and every action eventually reaches its natural end.","No matter how far away a stone is, it will fall.",,,,False
+DEV_004_B,DEV_004,proverb,"Komai nisan jifa, ƙasa zai faɗo.","Everyone eventually returns to their roots, and every action eventually reaches its natural end.","No matter how far away a stone is, the earth will fall.",,,,False
+DEV_005_A,DEV_005,proverb,Ba a san maci tuwo ba sai miya ta ƙare,A person's true character or intentions are often revealed when resources become scarce or challenges arise.,The snake is not known until the sauce is finished,,,,False
+DEV_005_B,DEV_005,proverb,Ba a san maci tuwo ba sai miya ta ƙare,A person's true character or intentions are often revealed when resources become scarce or challenges arise.,The snake is not known until the sauce is finished,,,,False
+DEV_006_A,DEV_006,proverb,"In ka ga gemun ɗan'uwanka na ci da wuta, shafa ma naka ruwa.",Learn from the misfortunes of others before the same thing happens to you.,"If you see your brother's beard devoured by fire, anoint yourself with water.",,,,False
+DEV_006_B,DEV_006,proverb,"In ka ga gemun ɗan'uwanka na ci da wuta, shafa ma naka ruwa.",Learn from the misfortunes of others before the same thing happens to you.,"If you see your brother's beard being burned with fire, anoint yourself with water.",,,,False
+DEV_007_A,DEV_007,proverb,"Kowa ya bar gida, gida ya bar shi.",Never forget your roots or your people.,"Each one left his home, the house left him.",,,,False
+DEV_007_B,DEV_007,proverb,"Kowa ya bar gida, gida ya bar shi.",Never forget your roots or your people.,"Everyone left home, home left him.",,,,False
+DEV_008_A,DEV_008,proverb,Zama lafiya ya fi zama ɗan sarki.,Peace of mind is more valuable than status or wealth.,To be secure is better than to be a king's son.,,,,False
+DEV_008_B,DEV_008,proverb,Zama lafiya ya fi zama ɗan sarki.,Peace of mind is more valuable than status or wealth.,Being in good health is better than being a king's son.,,,,False
+DEV_009_A,DEV_009,proverb,Ruwa baya tsami banza.,Every problem has a cause.,Water is not wasted.,,,,False
+DEV_009_B,DEV_009,proverb,Ruwa baya tsami banza.,Every problem has a cause.,Water does not run out of water.,,,,False
+DEV_010_A,DEV_010,proverb,Zomo ba ya kamuwa daga zaune.,Success requires effort and action.,The elephant is not infected by sitting.,,,,False
+DEV_010_B,DEV_010,proverb,Zomo ba ya kamuwa daga zaune.,Success requires effort and action.,The elephant does not get infected from sitting.,,,,False
+DEV_011_A,DEV_011,proverb,Ba a ɗaure wa bakon gida kare.,People should not make excessive sacrifices or inconvenience themselves merely to impress others.,The guest is not tied to a dog.,,,,False
+DEV_011_B,DEV_011,proverb,Ba a ɗaure wa bakon gida kare.,People should not make excessive sacrifices or inconvenience themselves merely to impress others.,The guest was not tied to a dog.,,,,False
+DEV_012_A,DEV_012,proverb,"Wanda ya shuka ƙaya, ba ya girbin auduga.",Your actions determine your outcomes.,He who sows thorns does not reap cotton.,,,,False
+DEV_012_B,DEV_012,proverb,"Wanda ya shuka ƙaya, ba ya girbin auduga.",Your actions determine your outcomes.,He who plants thorns does not reap cotton.,,,,False
+DEV_013_A,DEV_013,proverb,Kare mai tallan nama ba ya rasa ƙashi.,People often benefit from what they work with or control.,The dog of a meat trapper is not without bones.,,,,False
+DEV_013_B,DEV_013,proverb,Kare mai tallan nama ba ya rasa ƙashi.,People often benefit from what they work with or control.,The meat-selling dog does not lose bone.,,,,False
+DEV_014_A,DEV_014,proverb,Ana barin wuta ta mutu kafin a kwana.,Problems should be dealt with before they grow worse.,The fire was left to die before the night.,,,,False
+DEV_014_B,DEV_014,proverb,Ana barin wuta ta mutu kafin a kwana.,Problems should be dealt with before they grow worse.,The fire is left to die before the night.,,,,False
+DEV_015_A,DEV_015,contemporary_figurative_expression,Cajar waya ba ta da amfani idan babu wuta.,Resources and tools are meaningless without the conditions needed to use them.,The phone charger is useless if there is no power.,,,,False
+DEV_015_B,DEV_015,contemporary_figurative_expression,Cajar waya ba ta da amfani idan babu wuta.,Resources and tools are meaningless without the conditions needed to use them.,A phone charger is useless without power.,,,,False
+DEV_016_A,DEV_016,contemporary_figurative_expression,Mai saurin turawa saƙo kan manta karanta shi sau biyu.,Acting too quickly often leads to mistakes.,A quick-sending person often forgets to read it twice.,,,,False
+DEV_016_B,DEV_016,contemporary_figurative_expression,Mai saurin turawa saƙo kan manta karanta shi sau biyu.,Acting too quickly often leads to mistakes.,A quick-forwarder often forgets to read it twice.,,,,False
+DEV_017_A,DEV_017,contemporary_figurative_expression,Wi-Fi mai ƙarfi ba ya warware matsalar rashin ilimi.,Access to information is not the same as understanding or wisdom.,A powerful Wi-Fi does not solve the problem of lack of education.,,,,False
+DEV_017_B,DEV_017,contemporary_figurative_expression,Wi-Fi mai ƙarfi ba ya warware matsalar rashin ilimi.,Access to information is not the same as understanding or wisdom.,Powerful Wi-Fi does not solve the problem of lack of education.,,,,False
+DEV_018_A,DEV_018,contemporary_figurative_expression,Wanda ya dogara da batirin aro zai yi tafiya da tsoro.,Depending entirely on others can make you insecure and vulnerable.,He who trusts in a borrowed battery will walk in fear.,,,,False
+DEV_018_B,DEV_018,contemporary_figurative_expression,Wanda ya dogara da batirin aro zai yi tafiya da tsoro.,Depending entirely on others can make you insecure and vulnerable.,A person who relies on a loan will walk in fear.,,,,False
+DEV_019_A,DEV_019,contemporary_figurative_expression,Hoton nasara a intanet ba ya nuna wahalar da ke bayansa.,"People often see only the results, not the effort and struggles required to achieve them.",The image of success on the internet does not reflect the hardship behind it.,,,,False
+DEV_019_B,DEV_019,contemporary_figurative_expression,Hoton nasara a intanet ba ya nuna wahalar da ke bayansa.,"People often see only the results, not the effort and struggles required to achieve them.",The image of success on the Internet does not reflect the hardships that come with it.,,,,False
+DEV_020_A,DEV_020,contemporary_figurative_expression,Mai buɗe shafuka goma lokaci guda yana rasa abin da yake nema.,Trying to do too many things at once reduces focus and productivity.,A person who opens ten pages at once loses what he is looking for.,,,,False
+DEV_020_B,DEV_020,contemporary_figurative_expression,Mai buɗe shafuka goma lokaci guda yana rasa abin da yake nema.,Trying to do too many things at once reduces focus and productivity.,A person who opens ten pages at once loses what he is looking for.,,,,False

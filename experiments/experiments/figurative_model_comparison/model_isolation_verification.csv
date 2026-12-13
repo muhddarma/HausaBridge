@@ -1,0 +1,4 @@
+verification,passed
+baseline_reproduced_with_adapter_disabled,True
+adapted_predictions_reproduced,True
+no_trainable_parameters,True

@@ -1,0 +1,21 @@
+evaluation_id,hausa,exact_training_overlap,closest_training_record,maximum_character_similarity,similarity_review_flag
+DEV_001,"Mahaƙurci, wadaci.",False,PILOT_025,0.45714285714285713,False
+DEV_002,Dare ɗaya Allah ya kan yi bature.,False,PILOT_050,0.5084745762711864,False
+DEV_003,Likita bokan Turai.,False,PILOT_052,0.5641025641025641,False
+DEV_004,"Komai nisan jifa, ƙasa zai faɗo.",False,PILOT_040,0.5172413793103449,False
+DEV_005,Ba a san maci tuwo ba sai miya ta ƙare,False,PILOT_024,0.4857142857142857,False
+DEV_006,"In ka ga gemun ɗan'uwanka na ci da wuta, shafa ma naka ruwa.",False,PILOT_054,0.4044943820224719,False
+DEV_007,"Kowa ya bar gida, gida ya bar shi.",False,PILOT_040,0.5,False
+DEV_008,Zama lafiya ya fi zama ɗan sarki.,False,PILOT_029,0.5245901639344263,False
+DEV_009,Ruwa baya tsami banza.,False,PILOT_030,0.5882352941176471,False
+DEV_010,Zomo ba ya kamuwa daga zaune.,False,PILOT_054,0.5172413793103449,False
+DEV_011,Ba a ɗaure wa bakon gida kare.,False,PILOT_060,0.49056603773584906,False
+DEV_012,"Wanda ya shuka ƙaya, ba ya girbin auduga.",False,PILOT_011,0.5151515151515151,False
+DEV_013,Kare mai tallan nama ba ya rasa ƙashi.,False,PILOT_033,0.5151515151515151,False
+DEV_014,Ana barin wuta ta mutu kafin a kwana.,False,PILOT_004,0.5172413793103449,False
+DEV_015,Cajar waya ba ta da amfani idan babu wuta.,False,PILOT_007,0.48484848484848486,False
+DEV_016,Mai saurin turawa saƙo kan manta karanta shi sau biyu.,False,PILOT_001,0.49382716049382713,False
+DEV_017,Wi-Fi mai ƙarfi ba ya warware matsalar rashin ilimi.,False,PILOT_053,0.4050632911392405,False
+DEV_018,Wanda ya dogara da batirin aro zai yi tafiya da tsoro.,False,PILOT_039,0.4691358024691358,False
+DEV_019,Hoton nasara a intanet ba ya nuna wahalar da ke bayansa.,False,PILOT_054,0.47058823529411764,False
+DEV_020,Mai buɗe shafuka goma lokaci guda yana rasa abin da yake nema.,False,PILOT_038,0.43956043956043955,False

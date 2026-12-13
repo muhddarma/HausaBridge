@@ -1,0 +1,5 @@
+category,model,records,corpus_bleu,corpus_chrf,mean_semantic_similarity,exact_match_percent
+contemporary_figurative_expression,pretrained,6,1.8389007663205483,19.287034127497567,0.36225823,0.0
+contemporary_figurative_expression,adapted,6,1.8099652248508047,17.51218613447676,0.34750366,0.0
+proverb,pretrained,14,0.6393715213390381,13.680112922226481,0.21960045,0.0
+proverb,adapted,14,0.6330130307673857,12.66322881583492,0.21621516,0.0
