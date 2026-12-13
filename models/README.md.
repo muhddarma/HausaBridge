@@ -124,3 +124,37 @@ See `experiments/lora_finetuning_pilot_clean/README.md` for measured experimenta
 [LoRA Configuration Experiments](../experiments/lora_configuration/README.md)
 
 No translation accuracy improvement has been established.
+
+## Day 13 — Pretrained versus LoRA-Adapted Model Evaluation
+
+### Evaluated models
+
+- Pretrained NLLB-200 Distilled 600M.
+- NLLB-200 Distilled 600M with the verified Day 12 LoRA adapter.
+
+### Generation configuration
+
+- Source language: Hausa.
+- Target language: English.
+- Precision: FP32.
+- Decoding: Greedy.
+- Beam count: 1.
+- Maximum source length: 128 tokens.
+- Maximum generated tokens: 128.
+- Random seed: 42.
+
+Both models are evaluated under identical generation conditions.
+
+The trained adapter is loaded in inference mode. No additional optimizer updates are performed.
+
+Model isolation is verified by disabling the adapter and reproducing pretrained translation outputs.
+
+### Semantic evaluation model
+
+`sentence-transformers/all-MiniLM-L6-v2`
+
+Embedding dimensions: 384.
+
+Reference-based cosine similarity is used as an exploratory automatic evaluation metric rather than a definitive measure of semantic correctness.
+
+Measured results and statistical analyses are maintained in `experiments/figurative_model_comparison/`.
