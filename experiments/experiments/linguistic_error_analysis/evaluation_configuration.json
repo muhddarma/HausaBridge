@@ -1,0 +1,51 @@
+{
+  "research_day": 14,
+  "run_id": "20261213_221005_471595",
+  "researcher": "Darma",
+  "evaluation_records": 20,
+  "candidate_translations": 40,
+  "rating_scale": [
+    0,
+    1,
+    2
+  ],
+  "bootstrap_iterations": 10000,
+  "confidence_level": 0.95,
+  "random_seed": 42,
+  "additional_optimizer_steps": 0,
+  "additional_training": false,
+  "annotation_method": "Researcher human evaluation",
+  "independent_annotators": 0,
+  "model_identity_separation": true,
+  "multiple_comparison_correction": "Holm",
+  "day13_run_id": "20261213_153747_544043",
+  "day13_archive_sha256": "d641fc3a534a423177c572ef57ff73f9e602349b4148daeea9b7b6a101400546",
+  "annotation_sha256": "99b33f62ff532866b95412f39a50a2e691d6ca58a0533b8b8d0eb90fbb90c9d0",
+  "identity_key_sha256": "3f89000f027647933bba43f773221bcf6a267fd8df8112144a8f99df64b4afa2",
+  "completed_human_annotations": 40,
+  "annotation_identity_verified": true,
+  "bootstrap_method": "paired percentile",
+  "statistical_tests": [
+    "Wilcoxon signed-rank",
+    "Exact paired sign test"
+  ],
+  "correlation_methods": [
+    "Pearson",
+    "Spearman"
+  ],
+  "primary_error_categories": [
+    "NONE",
+    "LITERAL",
+    "SEMANTIC",
+    "CULTURAL",
+    "OMISSION",
+    "ADDITION",
+    "CONTRADICTION",
+    "FLUENCY",
+    "OTHER"
+  ],
+  "automatic_metric_change_tolerance": 1e-06,
+  "development_dataset_previously_examined": true,
+  "independently_blinded_evaluation": false,
+  "external_replication": false
+}

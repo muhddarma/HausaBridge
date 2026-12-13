@@ -1,0 +1,13 @@
+model,metric,method,records,correlation,unadjusted_p_value,interpretation
+pretrained,bleu,pearson,20,-0.08739615639865883,0.7140790526594903,exploratory
+pretrained,bleu,spearman,20,-0.1328985311922862,0.5764629984741365,exploratory
+pretrained,chrf,pearson,20,0.5299843580649524,0.016235643341563633,exploratory
+pretrained,chrf,spearman,20,0.5309942440535915,0.015995965405716923,exploratory
+pretrained,semantic,pearson,20,0.15489650639191302,0.5143571463137164,exploratory
+pretrained,semantic,spearman,20,0.15929827321607745,0.5023248267641794,exploratory
+adapted,bleu,pearson,20,0.2117360398762302,0.37016575768932375,exploratory
+adapted,bleu,spearman,20,0.08859902079485746,0.7103054585312778,exploratory
+adapted,chrf,pearson,20,0.3850645509450663,0.0936309874660504,exploratory
+adapted,chrf,spearman,20,0.42479539524287324,0.06190541203693206,exploratory
+adapted,semantic,pearson,20,0.3349012975289688,0.14891988095423067,exploratory
+adapted,semantic,spearman,20,0.33629635456727464,0.14712931074783023,exploratory

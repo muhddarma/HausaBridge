@@ -1,0 +1,5 @@
+category,model,records,correct,partially_correct,incorrect,weighted_semantic_score_percent,fully_correct_percent
+contemporary_figurative_expression,adapted,6,5,1,0,91.66666666666666,83.33333333333334
+contemporary_figurative_expression,pretrained,6,5,1,0,91.66666666666666,83.33333333333334
+proverb,adapted,14,7,7,0,75.0,50.0
+proverb,pretrained,14,7,7,0,75.0,50.0

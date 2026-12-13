@@ -1,0 +1,2 @@
+measurement,records,bootstrap_iterations,observed_change_percentage_points,ci_95_lower,ci_95_upper,interval_excludes_zero
+weighted_semantic_score_change,20,10000,0.0,-10.0,10.0,False

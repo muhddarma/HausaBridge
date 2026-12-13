@@ -1,0 +1,4 @@
+metric,records,direction_agreement_records,direction_agreement_percent,spearman_change_correlation,unadjusted_p_value
+bleu,20,8,40.0,0.37640370458140543,0.10189213548530451
+chrf,20,5,25.0,-0.07767356373806174,0.7448086179428728
+semantic,20,5,25.0,-0.03883678186903087,0.8708643927747718

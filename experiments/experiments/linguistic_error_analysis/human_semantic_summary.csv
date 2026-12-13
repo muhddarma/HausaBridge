@@ -1,0 +1,3 @@
+model,records,correct,partially_correct,incorrect,mean_rating,fully_correct_percent,weighted_semantic_score_percent
+pretrained,20,12,8,0,1.6,60.0,80.0
+adapted,20,12,8,0,1.6,60.0,80.0
