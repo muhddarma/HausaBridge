@@ -549,3 +549,5 @@ Authorized research artifacts are maintained in `experiments/lora_finetuning_pil
 ### Limitations
 
 The controlled corpus is small and AI-assisted. It is not representative of the full linguistic diversity of Hausa. Research permission and redistribution permission are treated separately.
+
+Add Day 13 pretrained versus LoRA-adapted figurative translation evaluation and statistical analysis
