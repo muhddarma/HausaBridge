@@ -1638,3 +1638,13 @@ The project also acknowledges the use of AI-assisted educational, programming an
 ---
 
 *Building artificial intelligence that understands not only words, but also meaning, language and culture.*
+
+## Day 14 — Human Evaluation of Pretrained and Adapted Models
+
+Day 14 evaluates existing pretrained NLLB and LoRA-adapted translation outputs using structured human semantic annotation.
+
+No additional model parameters are updated, and no additional optimizer steps are performed.
+
+The experiment investigates linguistic error patterns, semantic preservation and the relationship between automatic evaluation metrics and human judgments.
+
+Existing model configurations and adapter artifacts remain unchanged.
