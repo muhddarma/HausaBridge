@@ -551,3 +551,17 @@ Authorized research artifacts are maintained in `experiments/lora_finetuning_pil
 The controlled corpus is small and AI-assisted. It is not representative of the full linguistic diversity of Hausa. Research permission and redistribution permission are treated separately.
 
 Add Day 13 pretrained versus LoRA-adapted figurative translation evaluation and statistical analysis
+
+## Day 14 — Human Semantic Annotation
+
+Day 14 introduces structured human evaluation of 40 candidate translations generated from the protected 20-record Hausa figurative-language development dataset.
+
+The annotation procedure applies a three-point semantic rating rubric and a structured linguistic error taxonomy.
+
+Annotations are supplied by the researcher and are distinguished from automatic metric scores and simulated annotation exercises.
+
+Model identities are associated with completed annotations after the annotation-lock procedure.
+
+The evaluation does not constitute independently blinded human assessment or an independently unseen benchmark.
+
+Private annotation materials and identity keys are preserved separately when necessary.
