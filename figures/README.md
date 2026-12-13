@@ -305,3 +305,47 @@ Compares pretrained and adapted cross-entropy losses across the training, valida
 All figures are generated programmatically from experimental results and exported at 300 DPI.
 
 The findings describe a small controlled pilot rather than a representative Hausa translation benchmark.
+
+## Day 13 — Comparative Figurative Translation Evaluation
+
+### Lexical Metric Comparison
+
+`figurative_lexical_metric_comparison.png`
+
+Compares pretrained and LoRA-adapted NLLB using corpus BLEU, corpus chrF and normalized exact-match percentage.
+
+### Semantic Similarity Comparison
+
+`figurative_semantic_comparison.png`
+
+Compares mean reference-based cosine similarity for both models.
+
+### Paired Semantic Changes
+
+`figurative_paired_semantic_changes.png`
+
+Displays the difference in semantic similarity for each of the 20 development examples.
+
+### Category-Level Comparison
+
+`figurative_category_comparison.png`
+
+Compares mean semantic similarity across figurative-language categories.
+
+### Metric Change Distribution
+
+`figurative_metric_change_distribution.png`
+
+Displays the number of improved, unchanged and declined automatic metric scores.
+
+### Bootstrap Uncertainty
+
+`figurative_bootstrap_uncertainty.png`
+
+Displays 95% paired bootstrap percentile intervals for mean sentence-level metric changes using 10,000 resampling iterations.
+
+Cosine similarity changes are multiplied by 100 for visualization and are not interpreted as accuracy percentages.
+
+All figures are generated programmatically and exported at 300 DPI.
+
+Automatic metric improvements do not establish human-verified semantic correctness.
