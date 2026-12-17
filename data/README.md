@@ -591,3 +591,50 @@ The protected 20-record figurative-language development dataset remains excluded
 An independently unseen evaluation resource is required for stronger generalization assessment.
 
 Research planning artifacts are maintained in `experiments/research_consolidation/`.
+
+## Day 16 — Figurative-Language Candidate Corpus Development
+
+Day 16 introduces a controlled AI-assisted Hausa–English candidate corpus intended to support future research into figurative-language translation.
+
+### Corpus Composition
+
+| Category | Candidate records |
+|---|---:|
+| Ordinary Hausa–English sentences | 80 |
+| Figurative-language candidates | 60 |
+| Semantic contrast and negation | 40 |
+| Culturally contextualized expressions | 20 |
+| Total | 200 |
+
+The corpus contains 50 original construction groups.
+
+The figurative component consists of 20 idiomatic seeds with three variants per seed. These records are not presented as independently authenticated traditional Hausa proverbs.
+
+### Quality Assurance
+
+The corpus development pipeline incorporates:
+
+- Unicode-preserving normalization.
+- Duplicate detection.
+- Translation conflict screening.
+- Protected development dataset overlap screening.
+- Previous pilot corpus overlap screening.
+- Internal character-similarity analysis.
+- Conservative leakage clustering.
+- Provisional group-aware partitioning.
+- Structured linguistic review preparation.
+
+A total of 19,900 internal pairwise comparisons are performed.
+
+### Corpus Authorization
+
+- Human-reviewed records: 0.
+- Authenticated traditional expressions: 0.
+- Training-approved records: 0.
+- Additional optimizer steps: 0.
+
+The candidate corpus requires genuine linguistic review and permission verification before model training.
+
+The protected 20-record figurative-language development dataset remains excluded from future training.
+
+Research artifacts are maintained in `experiments/figurative_corpus_development/`.
