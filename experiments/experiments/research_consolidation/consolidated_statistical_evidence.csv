@@ -1,0 +1,3 @@
+test,records,nonzero_pairs,statistic,raw_p_value,holm_adjusted_p_value,significant_at_0_05,interpretation,population_generalization_established
+Wilcoxon signed-rank,20,4,5.0,1.0,1.0,False,Insufficient evidence of a statistical difference,False
+Exact paired sign test,20,4,2.0,1.0,1.0,False,Insufficient evidence of a statistical difference,False

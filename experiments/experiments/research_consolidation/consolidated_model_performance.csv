@@ -1,0 +1,7 @@
+research_day,dataset,metric,pretrained,adapted,absolute_change,direction
+12,Ordinary pilot test,BLEU,60.07084756790994,61.67295091224011,1.6021033443301747,improved
+12,Ordinary pilot test,chrF,77.41732808974162,78.39184272947114,0.9745146397295201,improved
+13,Figurative development,BLEU,0.803627569655329,0.7900964945355683,-0.013531075119760705,declined
+13,Figurative development,chrF,15.55988342096095,14.293570680409005,-1.266312740551946,declined
+13,Figurative development,Semantic cosine similarity,0.2623977959156036,0.255601704120636,-0.006796091794967596,declined
+14,Figurative development,Human semantic score (%),80.0,80.0,0.0,unchanged

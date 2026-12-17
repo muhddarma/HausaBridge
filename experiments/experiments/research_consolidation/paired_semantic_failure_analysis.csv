@@ -1,0 +1,21 @@
+evaluation_id,category,pretrained_rating,adapted_rating,rating_change,failure_outcome
+DEV_001,proverb,1,2,1,Failure resolved
+DEV_002,proverb,1,1,0,Persistent semantic failure
+DEV_003,proverb,2,2,0,Correctness preserved
+DEV_004,proverb,2,1,-1,New semantic failure
+DEV_005,proverb,1,1,0,Persistent semantic failure
+DEV_006,proverb,2,2,0,Correctness preserved
+DEV_007,proverb,1,2,1,Failure resolved
+DEV_008,proverb,2,2,0,Correctness preserved
+DEV_009,proverb,1,1,0,Persistent semantic failure
+DEV_010,proverb,1,1,0,Persistent semantic failure
+DEV_011,proverb,1,1,0,Persistent semantic failure
+DEV_012,proverb,2,2,0,Correctness preserved
+DEV_013,proverb,2,2,0,Correctness preserved
+DEV_014,proverb,2,1,-1,New semantic failure
+DEV_015,contemporary_figurative_expression,2,2,0,Correctness preserved
+DEV_016,contemporary_figurative_expression,2,2,0,Correctness preserved
+DEV_017,contemporary_figurative_expression,2,2,0,Correctness preserved
+DEV_018,contemporary_figurative_expression,1,1,0,Persistent semantic failure
+DEV_019,contemporary_figurative_expression,2,2,0,Correctness preserved
+DEV_020,contemporary_figurative_expression,2,2,0,Correctness preserved

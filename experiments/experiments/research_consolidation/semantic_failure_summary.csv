@@ -1,0 +1,5 @@
+outcome,records,percentage
+Correctness preserved,10,50.0
+Failure resolved,2,10.0
+New semantic failure,2,10.0
+Persistent semantic failure,6,30.0

@@ -1,0 +1,15 @@
+requirement,status,verified_for_new_corpus
+Document source provenance,Required for future corpus,False
+Verify training permission,Required for future corpus,False
+Verify redistribution permission separately,Required for future corpus,False
+Preserve Hausa Unicode characters,Required for future corpus,False
+Conduct genuine linguistic review,Required for future corpus,False
+Identify duplicate sentence pairs,Required for future corpus,False
+Identify conflicting translations,Required for future corpus,False
+Exclude protected development records,Required for future corpus,False
+Screen semantic and approximate overlap,Required for future corpus,False
+Keep related examples in the same partition,Required for future corpus,False
+Reserve an independently unseen evaluation set,Required for future corpus,False
+Freeze evaluation data before model selection,Required for future corpus,False
+Record corpus version and SHA-256 fingerprint,Required for future corpus,False
+Require explicit training authorization,Required for future corpus,False

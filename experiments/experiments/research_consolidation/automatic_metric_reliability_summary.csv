@@ -1,0 +1,4 @@
+metric,records,direction_agreement_records,direction_agreement_percent,spearman_change_correlation,unadjusted_p_value,descriptive_agreement_rank,general_reliability_established
+bleu,20,8,40.0,0.3764037045814054,0.1018921354853045,1,False
+chrf,20,5,25.0,-0.0776735637380617,0.7448086179428728,2,False
+semantic,20,5,25.0,-0.0388367818690308,0.8708643927747718,2,False

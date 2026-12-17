@@ -1,0 +1,9 @@
+error_category,adapted_error_records,incorrect_records,partially_correct_records,exploratory_priority_score,priority_rank,priority_status,proposed_intervention,effectiveness_verified,protected_examples_allowed_for_training,new_examples_require_linguistic_review,new_examples_require_permission
+LITERAL,7,0,7,7,1,Observed development weakness,Develop new figurative expressions with meaning-preserving English paraphrases.,False,False,True,True
+SEMANTIC,1,0,1,1,2,Observed development weakness,Develop new contrastive examples that distinguish related but different meanings.,False,False,True,True
+ADDITION,0,0,0,0,3,No observed primary error,Develop examples emphasizing faithful translation without unsupported additions.,False,False,True,True
+CONTRADICTION,0,0,0,0,3,No observed primary error,Develop negation and semantic contrast examples with verified translations.,False,False,True,True
+CULTURAL,0,0,0,0,3,No observed primary error,Collect independently authenticated cultural expressions with contextual explanations.,False,False,True,True
+FLUENCY,0,0,0,0,3,No observed primary error,Develop grammatically reviewed natural English target translations.,False,False,True,True
+OMISSION,0,0,0,0,3,No observed primary error,Develop complete sentence pairs preserving all essential semantic information.,False,False,True,True
+OTHER,0,0,0,0,3,No observed primary error,Conduct further linguistic investigation before selecting a training intervention.,False,False,True,True

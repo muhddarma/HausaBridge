@@ -1,0 +1,4 @@
+experiment_id,model,training_condition,purpose,common_unseen_evaluation_required,matched_training_budget_required,multiple_random_seeds_required,independent_human_review_recommended,experiment_executed
+FUTURE_A,Pretrained NLLB,No additional adaptation,Original baseline,True,True,True,True,False
+FUTURE_B,NLLB with ordinary-language LoRA,Ordinary sentence adaptation,Ordinary adaptation control,True,True,True,True,False
+FUTURE_C,NLLB with mixed-corpus LoRA,Ordinary and figurative adaptation,Investigate figurative transfer,True,True,True,True,False

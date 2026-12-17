@@ -1,0 +1,3 @@
+metric,ordinary_test_change,figurative_development_change,observed_pattern,generalization_established
+BLEU,1.6021033443301747,-0.013531075119760705,Ordinary improvement with figurative decline,False
+chrF,0.9745146397295201,-1.266312740551946,Ordinary improvement with figurative decline,False
