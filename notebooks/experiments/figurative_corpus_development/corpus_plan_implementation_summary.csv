@@ -1,0 +1,5 @@
+category,planned_records,candidate_records,authenticated_records,human_reviewed_records,training_approved_records,candidate_target_met
+ordinary,80,80,0,0,0,True
+figurative,60,60,0,0,0,True
+semantic_contrast,40,40,0,0,0,True
+cultural_context,20,20,0,0,0,True

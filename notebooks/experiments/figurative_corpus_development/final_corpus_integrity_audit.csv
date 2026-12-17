@@ -1,0 +1,11 @@
+integrity_check,passed
+Historical artifact hashes verified,True
+Original corpus preserved,True
+Protected dataset preserved,True
+All 200 candidate records retained,True
+Unique record IDs,True
+Hausa characters preserved,True
+Original groups isolated,True
+Leakage clusters isolated,True
+No automatic training approval,True
+No fabricated human review,True
