@@ -391,3 +391,45 @@ Illustrates the proposed distribution of 200 future corpus records across ordina
 All figures are generated programmatically and exported at 300 DPI.
 
 Proposed research interventions are not presented as experimentally verified improvements.
+
+## Day 16 — Figurative-Language Corpus Development
+
+### Candidate Corpus Composition
+
+`day16_candidate_corpus_composition.png`
+
+Displays the distribution of 200 AI-assisted candidate sentence pairs across four research categories.
+
+### Automated Quality Screening
+
+`day16_quality_screening.png`
+
+Displays the number of records flagged by duplicate detection, translation conflict screening, overlap detection and other automated quality checks.
+
+### Protected Dataset Similarity
+
+`day16_protected_similarity_distribution.png`
+
+Displays maximum character-similarity scores between candidate Hausa sources and the protected development dataset.
+
+### Internal Similarity Distribution
+
+`day16_internal_similarity_distribution.png`
+
+Compares character-similarity distributions within and between original construction groups.
+
+### Provisional Partition Distribution
+
+`day16_provisional_partition_distribution.png`
+
+Displays provisional training, validation, test, quarantine and pending partition assignments where applicable.
+
+### Corpus Authorization Status
+
+`day16_corpus_authorization_status.png`
+
+Distinguishes candidate corpus construction from genuine linguistic review, permission verification and training approval.
+
+All figures are generated programmatically and exported at 300 DPI.
+
+Automated screening does not establish linguistic correctness, semantic independence or training authorization.
