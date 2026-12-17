@@ -1,0 +1,5 @@
+category,records,unique_groups,training_approved,percentage
+cultural_context,20,10,0,10.0
+figurative,60,20,0,30.0
+ordinary,80,10,0,40.0
+semantic_contrast,40,10,0,20.0
