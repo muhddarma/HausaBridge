@@ -1,0 +1,5 @@
+corpus_component,proposed_records,purpose,percentage,records_collected,records_approved,protected_development_examples_allowed
+Ordinary Hausa-English sentence pairs,80,Preserve ordinary translation capability,40.0,0,0,False
+New authenticated figurative expressions,60,Investigate figurative meaning preservation,30.0,0,0,False
+New semantic contrast and negation examples,40,Investigate contradiction sensitivity,20.0,0,0,False
+New culturally contextualized expressions,20,Investigate cultural meaning preservation,10.0,0,0,False

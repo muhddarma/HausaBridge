@@ -1,0 +1,9 @@
+error_category,adapted_error_records,incorrect_records,partially_correct_records,exploratory_priority_score,priority_rank,priority_status
+LITERAL,7,0,7,7,1,Observed development weakness
+SEMANTIC,1,0,1,1,2,Observed development weakness
+ADDITION,0,0,0,0,3,No observed primary error
+CONTRADICTION,0,0,0,0,3,No observed primary error
+CULTURAL,0,0,0,0,3,No observed primary error
+FLUENCY,0,0,0,0,3,No observed primary error
+OMISSION,0,0,0,0,3,No observed primary error
+OTHER,0,0,0,0,3,No observed primary error
