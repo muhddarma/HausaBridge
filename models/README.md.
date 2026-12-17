@@ -1648,3 +1648,30 @@ No additional model parameters are updated, and no additional optimizer steps ar
 The experiment investigates linguistic error patterns, semantic preservation and the relationship between automatic evaluation metrics and human judgments.
 
 Existing model configurations and adapter artifacts remain unchanged.
+
+## Day 15 — Model Improvement Strategy
+
+Day 15 consolidates experimental findings from pretrained NLLB and the Day 12 LoRA-adapted model.
+
+No additional model training, optimizer updates or adapter modifications are performed.
+
+The analysis investigates:
+
+- Ordinary-to-figurative adaptation transfer.
+- Persistent semantic failures.
+- Newly introduced linguistic errors.
+- Human and automatic evaluation agreement.
+- Annotation consistency.
+- Evidence-informed future adaptation priorities.
+
+The proposed future experimental design compares:
+
+1. Pretrained NLLB.
+2. Ordinary-language LoRA adaptation.
+3. Mixed ordinary and figurative-language LoRA adaptation.
+
+Future comparisons should use controlled training budgets, documented configurations, multiple random seeds and a common independently unseen evaluation set.
+
+The effectiveness of these proposed interventions remains unverified.
+
+Research artifacts are maintained in `experiments/research_consolidation/`.
