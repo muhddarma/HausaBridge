@@ -1675,3 +1675,19 @@ Future comparisons should use controlled training budgets, documented configurat
 The effectiveness of these proposed interventions remains unverified.
 
 Research artifacts are maintained in `experiments/research_consolidation/`.
+
+## Day 16 — Future Adaptation Corpus Development
+
+Day 16 prepares a controlled AI-assisted Hausa–English candidate corpus for future parameter-efficient model adaptation research.
+
+No additional NLLB fine-tuning, optimizer updates or adapter modifications are performed.
+
+The proposed future adaptation experiment will investigate whether combining ordinary-language and figurative-language training resources improves semantic preservation compared with ordinary-language adaptation alone.
+
+The candidate corpus contains 200 records organized into 50 original construction groups.
+
+All candidate records remain unapproved for training until genuine linguistic review, provenance assessment, permission verification and final leakage auditing are completed.
+
+Existing pretrained and Day 12 LoRA-adapted model artifacts remain unchanged.
+
+The effectiveness of future mixed-corpus adaptation has not yet been experimentally established.
