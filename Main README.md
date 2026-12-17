@@ -3,22 +3,31 @@
 ## Advancing Hausa–English Neural Machine Translation Through Linguistic and Semantic Research
 
 **Researcher:** Darma  
-**Research focus:** Artificial Intelligence, Natural Language Processing, Neural Machine Translation and Low-Resource Languages  
-**Current milestone:** Day 14 — Linguistic Error Analysis and Human Semantic Evaluation  
-**Last updated:** December 14, 2026  
-**License:** MIT — original project code only
+**Research focus:** Artificial Intelligence, Natural Language Processing, Low-Resource Neural Machine Translation and Computational Linguistics  
+**Current milestone:** Day 16 — Figurative-Language Corpus Development and Quality Assurance  
+**Last updated:** December 17, 2026  
+**Project status:** Active Research and Development  
+**License:** MIT — Original Project Code Only
 
 ---
 
 # 1. Project Overview
 
-HausaBridge is an independent artificial intelligence research and learning project investigating the challenges of Hausa–English neural machine translation, with particular emphasis on figurative language, cultural expressions, proverbs and semantic meaning preservation.
+HausaBridge is an independent artificial intelligence research and educational project investigating the challenges of Hausa–English neural machine translation, with particular emphasis on traditional proverbs, figurative expressions, cultural context and semantic meaning preservation.
 
-The project combines theoretical AI education, computational experimentation, dataset engineering, parameter-efficient fine-tuning, statistical analysis and human linguistic evaluation.
+The project combines theoretical artificial intelligence education, practical computational experimentation, responsible dataset engineering, transformer architecture analysis, parameter-efficient fine-tuning, statistical evaluation and human linguistic assessment.
 
-Rather than focusing exclusively on improving automatic translation scores, HausaBridge investigates whether multilingual neural machine translation systems can preserve the intended meaning of culturally significant Hausa expressions.
+Rather than focusing exclusively on improving automatic translation scores, HausaBridge investigates whether multilingual neural machine translation systems can accurately preserve the intended meaning of culturally significant Hausa expressions.
 
-The project follows a structured, progressive research methodology supported by reproducible notebooks, documented experiments, datasets, statistical analyses and research visualizations.
+The project follows a progressive research methodology emphasizing:
+
+- Scientific integrity.
+- Experimental reproducibility.
+- Responsible dataset development.
+- Linguistic and cultural sensitivity.
+- Transparent research documentation.
+- Evidence-informed model improvement.
+- Honest reporting of positive, negative and inconclusive findings.
 
 ---
 
@@ -26,103 +35,122 @@ The project follows a structured, progressive research methodology supported by 
 
 Hausa is a widely spoken African language that remains comparatively underrepresented in modern natural language processing research.
 
-Although multilingual translation models demonstrate considerable capabilities, translating Hausa figurative expressions presents additional challenges:
+Despite considerable advances in multilingual artificial intelligence, machine translation systems continue to encounter challenges involving:
 
-- Limited availability of high-quality parallel corpora.
-- Insufficient representation of African languages in training datasets.
-- Cultural and contextual ambiguity.
-- Literal translation of figurative expressions.
-- Loss of intended semantic meaning.
-- Orthographic and linguistic inconsistencies.
-- Limitations of automatic translation evaluation metrics.
-- Insufficient human linguistic validation.
+- Traditional Hausa proverbs.
+- Figurative and idiomatic expressions.
+- Culturally dependent meanings.
+- Semantic ambiguity.
+- Context-dependent interpretation.
+- Hausa orthographic characters.
+- Limited high-quality parallel corpora.
+- Linguistic and dialectal variation.
+- Insufficient human semantic evaluation.
+- Limitations of automatic translation metrics.
 
 HausaBridge investigates these challenges through controlled computational and linguistic experiments.
 
-The long-term objective is to contribute toward more linguistically accurate, culturally sensitive and accessible AI translation systems for Hausa and other underrepresented languages.
+As a native Hausa speaker, the researcher brings linguistic familiarity and cultural understanding to the project.
+
+The long-term ambition is to contribute toward more inclusive, culturally sensitive and linguistically accurate artificial intelligence systems for African languages.
 
 ---
 
 # 3. Research Objectives
 
-The primary objectives of HausaBridge are to:
+The primary research objectives are to:
 
-1. Investigate the capabilities and limitations of pretrained multilingual translation models.
-2. Understand transformer architectures, attention mechanisms and multilingual tokenization.
-3. Construct and evaluate Hausa–English linguistic development datasets.
-4. Investigate figurative-language translation failures.
-5. Compare lexical, semantic and human evaluation methodologies.
-6. Develop responsible corpus cleaning and annotation procedures.
-7. Prevent dataset contamination and cross-partition leakage.
-8. Investigate parameter-efficient fine-tuning using Low-Rank Adaptation.
-9. Conduct controlled neural machine translation fine-tuning experiments.
-10. Compare pretrained and adapted model performance.
-11. Investigate whether ordinary sentence adaptation transfers to figurative-language translation.
-12. Conduct structured human semantic evaluation.
-13. Identify and categorize linguistic translation errors.
-14. Quantify experimental uncertainty through statistical analysis.
-15. Maintain transparent and reproducible research documentation.
+1. Investigate pretrained Hausa–English neural machine translation performance.
+2. Understand transformer architectures and multilingual tokenization.
+3. Examine word embeddings and attention mechanisms.
+4. Identify weaknesses in figurative-language translation.
+5. Develop structured Hausa linguistic research datasets.
+6. Investigate lexical and semantic evaluation metrics.
+7. Examine context-assisted translation approaches.
+8. Understand neural network optimization and backpropagation.
+9. Develop responsible corpus preparation methodologies.
+10. Investigate duplicate detection and data leakage prevention.
+11. Implement parameter-efficient fine-tuning using LoRA.
+12. Conduct controlled NLLB adaptation experiments.
+13. Compare pretrained and adapted translation performance.
+14. Conduct structured human semantic evaluation.
+15. Investigate persistent linguistic translation failures.
+16. Develop evidence-informed model improvement strategies.
+17. Construct new figurative-language candidate corpora.
+18. Establish responsible training authorization procedures.
+19. Maintain reproducible research artifacts.
+20. Investigate pathways toward improved low-resource translation systems.
 
 ---
 
 # 4. Research Questions
 
-HausaBridge investigates the following research questions:
+HausaBridge investigates the following questions:
 
-- How effectively do pretrained multilingual translation models preserve Hausa figurative meaning?
-- How does multilingual tokenization represent Hausa linguistic structures?
-- Can contextual information improve proverb translation?
-- Do automatic evaluation metrics accurately reflect human semantic judgments?
-- How can responsible corpus engineering improve translation research reliability?
-- Can parameter-efficient adaptation improve Hausa–English translation?
-- Does adaptation using ordinary sentences transfer to culturally dependent figurative expressions?
+- How effectively does pretrained NLLB translate ordinary Hausa sentences?
+- Why do multilingual translation systems struggle with Hausa figurative expressions?
+- Can lexical evaluation metrics accurately measure semantic correctness?
+- Can sentence embeddings distinguish valid paraphrases from contradictions?
+- Does additional contextual information improve figurative translation?
+- How does multilingual tokenization represent Hausa linguistic features?
+- How can corpus quality and dataset integrity be improved?
+- Can group-aware partitioning reduce information leakage?
+- Can parameter-efficient fine-tuning improve Hausa–English translation?
+- Does ordinary-language adaptation transfer to figurative-language translation?
 - Which linguistic errors remain after model adaptation?
-- How closely do automatic metric improvements correspond to human-rated improvements?
-- What limitations must be addressed before developing a more reliable Hausa translation system?
+- How closely do automatic metrics correspond to human semantic judgments?
+- Can mixed ordinary and figurative-language adaptation improve meaning preservation?
+- What corpus development and evaluation procedures are required for trustworthy conclusions?
 
 ---
 
 # 5. Technology Stack
 
-| Technology | Application |
+| Technology | Research application |
 |---|---|
 | Python | Research programming |
 | PyTorch | Neural network computation |
-| Hugging Face Transformers | Pretrained translation models |
-| NLLB-200 | Multilingual neural machine translation |
+| Hugging Face Transformers | Pretrained transformer models |
+| NLLB-200 | Multilingual machine translation |
 | PEFT | Parameter-efficient fine-tuning |
 | LoRA | Low-Rank Adaptation |
-| Sentence Transformers | Semantic similarity evaluation |
-| SacreBLEU | BLEU and chrF evaluation |
+| Sentence Transformers | Semantic representation |
+| MiniLM | Sentence embeddings |
+| SacreBLEU | Translation evaluation |
+| BLEU | Lexical translation evaluation |
+| chrF | Character-level translation evaluation |
 | NumPy | Numerical computation |
-| Pandas | Dataset engineering and analysis |
+| Pandas | Dataset engineering |
 | SciPy | Statistical analysis |
-| Scikit-learn | Dataset splitting and evaluation |
-| Matplotlib | Research visualizations |
+| Scikit-learn | Group-aware dataset partitioning |
+| Matplotlib | Research visualization |
 | ipywidgets | Interactive human annotation |
-| Google Colab | Experimental computing environment |
+| Safetensors | Model weight serialization |
+| Google Colab | Experimental computing |
 | Google Drive | Persistent research backups |
 | GitHub | Research documentation and version control |
-| SHA-256 | Artifact integrity verification |
+| SHA-256 | Research artifact integrity verification |
 
 ## Primary Translation Model
 
-- Model: `facebook/nllb-200-distilled-600M`
-- Architecture: Encoder–decoder transformer
-- Base parameters: 615,073,792
-- Source language: Hausa (`hau_Latn`)
-- Target language: English (`eng_Latn`)
-- Encoder layers: 12
-- Decoder layers: 12
-- Attention heads: 16 per attention module
-- Hidden dimension: 1,024
-- Feed-forward dimension: 4,096
+| Component | Configuration |
+|---|---|
+| Model | facebook/nllb-200-distilled-600M |
+| Architecture | Encoder–decoder transformer |
+| Base parameters | 615,073,792 |
+| Encoder layers | 12 |
+| Decoder layers | 12 |
+| Attention heads | 16 per attention module |
+| Hidden dimension | 1,024 |
+| Feed-forward dimension | 4,096 |
+| Source language | Hausa — hau_Latn |
+| Target language | English — eng_Latn |
 
 ## Semantic Evaluation Model
 
 - Model: `sentence-transformers/all-MiniLM-L6-v2`
 - Embedding dimension: 384
-- Application: Sentence-level semantic similarity analysis
+- Evaluation method: Reference-based cosine similarity
 
 ---
 
@@ -130,25 +158,27 @@ HausaBridge investigates the following research questions:
 
 | Day | Research milestone | Status |
 |---|---|---|
-| 1 | Baseline Hausa–English translation | Completed |
-| 2 | Tokenization, embeddings and dataset development | Completed |
-| 3 | Transformer architecture and translation evaluation | Completed |
-| 4 | Semantic evaluation and dataset expansion | Completed |
-| 5 | Context-assisted translation and optimization | Completed |
-| 6 | Neural networks and backpropagation | Completed |
-| 7 | Translation training and fine-tuning preparation | Completed |
-| 8 | Corpus discovery and quality assessment | Completed |
-| 9 | Corpus cleaning and linguistic annotation | Completed |
-| 10 | Dataset splitting and data leakage prevention | Completed |
-| 11 | Parameter-efficient fine-tuning and LoRA | Completed |
-| 12 | Controlled NLLB LoRA fine-tuning pilot | Completed |
-| 13 | Pretrained versus adapted figurative translation evaluation | Completed |
-| 14 | Linguistic error analysis and human semantic evaluation | Completion reported |
-| 15 | Next research stage | Planned |
+| 01 | Baseline Hausa–English Translation | Completed |
+| 02 | Tokenization, Embeddings and Dataset Development | Completed |
+| 03 | Transformer Architecture and Translation Evaluation | Completed |
+| 04 | Semantic Evaluation and Dataset Expansion | Completed |
+| 05 | Context-Assisted Translation and Optimization | Completed |
+| 06 | Neural Networks and Backpropagation | Completed |
+| 07 | Translation Training and Fine-Tuning Preparation | Completed |
+| 08 | Corpus Discovery and Quality Assessment | Completed |
+| 09 | Corpus Cleaning and Linguistic Annotation | Completed |
+| 10 | Dataset Splitting and Data Leakage Prevention | Completed |
+| 11 | Parameter-Efficient Fine-Tuning and LoRA | Completed |
+| 12 | Controlled NLLB LoRA Fine-Tuning Pilot | Completed |
+| 13 | Pretrained versus Adapted Figurative Translation Evaluation | Completed |
+| 14 | Linguistic Error Analysis and Human Semantic Evaluation | Completed |
+| 15 | Research Consolidation and Model Improvement Strategy | Completed |
+| 16 | Figurative-Language Corpus Development and Quality Assurance | Implementation prepared |
+| 17 | Corpus Validation and Training Authorization | Planned |
 
-Day 13 verification and GitHub publication were reported as successfully completed by the researcher.
+Completion of Day 15, including verification checks and GitHub publication, was reported by the researcher.
 
-Day 14 workflow completion is indicated by the research completion checklist. Exact numerical results are maintained in the generated experiment artifacts and are not reproduced here without verification.
+Day 16 experimental completion remains subject to successful notebook execution and artifact verification.
 
 ---
 
@@ -167,20 +197,20 @@ Day 14 workflow completion is indicated by the research completion checklist. Ex
 
 | Evaluation | Weighted semantic score |
 |---|---:|
-| Initial combined evaluation | 70.00% |
-| Initial ordinary sentences | 85.71% |
+| Initial ordinary sentence evaluation | 85.71% |
 | Initial proverb evaluation | 33.33% |
-| Expanded combined evaluation | 53.85% |
-| Expanded ordinary sentences | 85.71% |
+| Initial combined evaluation | 70.00% |
+| Expanded ordinary sentence evaluation | 85.71% |
 | Expanded proverb evaluation | 16.67% |
+| Expanded combined evaluation | 53.85% |
 
-These preliminary evaluations included AI-assisted judgments and should not be interpreted as independently validated benchmark results.
+These preliminary evaluations included AI-assisted judgments and do not represent independently validated benchmark results.
 
 ### Key Finding
 
-Preliminary testing indicated that ordinary Hausa sentences were generally easier to translate than figurative expressions.
+Preliminary testing indicated that ordinary Hausa sentences were generally easier to translate than culturally dependent figurative expressions.
 
-### Notebook
+### Research Artifact
 
 `notebooks/01_baseline_translation.ipynb`
 
@@ -190,16 +220,16 @@ Preliminary testing indicated that ordinary Hausa sentences were generally easie
 
 ### Objectives
 
-- Understand multilingual tokenization.
-- Investigate word representations.
-- Calculate embedding similarity.
-- Develop a structured Hausa proverb dataset.
+- Investigate multilingual tokenization.
+- Examine word embedding representations.
+- Calculate cosine similarity.
+- Expand the Hausa proverb development dataset.
 
 ### Tokenization Results
 
 | Measurement | Result |
 |---|---:|
-| Sentence pairs examined | 5 |
+| Sentence pairs | 5 |
 | Hausa tokens | 31 |
 | English tokens | 34 |
 | Hausa-to-English token ratio | 0.9118 |
@@ -207,11 +237,11 @@ Preliminary testing indicated that ordinary Hausa sentences were generally easie
 
 ### Embedding Similarity
 
-| Hausa word pair | Cosine similarity |
+| Hausa word comparison | Cosine similarity |
 |---|---:|
-| karatu — ilimi | 0.3123 |
-| karatu — abinci | 0.1957 |
-| karatu — makaranta | 0.3356 |
+| Karatu — Ilimi | 0.3123 |
+| Karatu — Abinci | 0.1957 |
+| Karatu — Makaranta | 0.3356 |
 
 ### Proverb Evaluation
 
@@ -225,7 +255,7 @@ Preliminary testing indicated that ordinary Hausa sentences were generally easie
 
 ### Key Finding
 
-The preliminary proverb evaluation demonstrated substantial difficulty in preserving figurative meaning.
+Multilingual tokenization and embedding representations provide useful linguistic insights but do not independently establish accurate semantic understanding.
 
 ### Research Artifacts
 
@@ -241,13 +271,13 @@ The preliminary proverb evaluation demonstrated substantial difficulty in preser
 - Investigate transformer architecture.
 - Understand attention mechanisms.
 - Analyze model parameters.
-- Compare lexical evaluation metrics with semantic judgments.
+- Examine automatic translation evaluation limitations.
 
 ### Architecture Analysis
 
 | Component | Result |
 |---|---:|
-| Base model parameters | 615,073,792 |
+| Base parameters | 615,073,792 |
 | Encoder layers | 12 |
 | Decoder layers | 12 |
 | Attention heads per module | 16 |
@@ -257,19 +287,23 @@ The preliminary proverb evaluation demonstrated substantial difficulty in preser
 | Attention modules | 36 |
 | Attention heads across modules | 576 |
 
-### Attention Analysis
+### Attention Investigation
 
-The examined attention experiment recorded an increase in end-of-sequence attention from approximately 38.34% to 55.88%.
-
-This represented a change of approximately 17.55 percentage points.
+| Measurement | Result |
+|---|---:|
+| Initial EOS attention | 38.34% |
+| Subsequent EOS attention | 55.88% |
+| Approximate increase | 17.55 percentage points |
 
 ### Automatic Metric Stress Test
 
-| Candidate type | BLEU | chrF |
+Reference: I love reading.
+
+| Candidate | BLEU | chrF |
 |---|---:|---:|
-| Exact translation | 100.00 | 100.00 |
-| Semantic paraphrase | 19.00 | 18.51 |
-| Contradictory translation | 32.47 | 83.45 |
+| I love reading. | 100.00 | 100.00 |
+| I enjoy studying. | 19.00 | 18.51 |
+| I do not love reading. | 32.47 | 83.45 |
 
 ### Proverb Evaluation
 
@@ -290,7 +324,9 @@ This represented a change of approximately 17.55 percentage points.
 
 ### Key Finding
 
-Lexical similarity can remain relatively high even when a translation contradicts the intended meaning.
+Lexical similarity can reward contradictory translations while assigning lower scores to semantically related paraphrases.
+
+Automatic lexical metrics must therefore be interpreted alongside linguistic evaluation.
 
 ### Research Artifacts
 
@@ -303,34 +339,34 @@ Lexical similarity can remain relatively high even when a translation contradict
 
 ### Objectives
 
-- Introduce sentence-level semantic embeddings.
-- Investigate semantic similarity limitations.
-- Expand the Hausa figurative-language development dataset.
-- Compare automatic metrics with semantic ratings.
+- Investigate sentence-level semantic embeddings.
+- Examine semantic similarity limitations.
+- Expand the figurative-language development dataset.
+- Compare automatic metrics with human semantic ratings.
 
 ### Semantic Model
 
 `sentence-transformers/all-MiniLM-L6-v2`
 
-Embedding dimension: 384.
+Embedding dimensions: 384.
 
-### Semantic Similarity Stress Test
+### Semantic Stress Test
 
 | Candidate type | Cosine similarity |
 |---|---:|
-| Semantic paraphrase | 0.5545 |
-| Contradictory sentence | 0.7330 |
+| Paraphrase | 0.5545 |
+| Contradiction | 0.7330 |
 | Unrelated sentence | -0.0027 |
 
 ### Expanded Dataset
 
-| Dataset category | Records | Weighted semantic score |
+| Category | Records | Weighted semantic score |
 |---|---:|---:|
-| Traditional proverbs | 14 | 28.57% |
+| Traditional Hausa proverbs | 14 | 28.57% |
 | AI-assisted contemporary expressions | 6 | 91.67% |
 | Combined development dataset | 20 | 47.50% |
 
-### Rating Distribution
+### Human Rating Distribution
 
 | Rating | Records |
 |---|---:|
@@ -345,8 +381,9 @@ Embedding dimension: 384.
 | Mean sentence BLEU | 4.2053 |
 | Mean sentence chrF | 15.7428 |
 | Mean semantic similarity | 0.2624 |
+| Fully correct translations | 30.00% |
 
-### Metric Correlations
+### Correlations with Human Ratings
 
 | Metric | Pearson | Spearman |
 |---|---:|---:|
@@ -356,9 +393,9 @@ Embedding dimension: 384.
 
 ### Key Finding
 
-Embedding-based semantic similarity is useful but does not independently guarantee logical or linguistic correctness.
+Semantic embeddings can identify related language but may fail to distinguish semantic contradictions from legitimate paraphrases.
 
-The 20-record dataset was subsequently designated as a protected development resource.
+The 20-record dataset was designated as a protected development resource.
 
 ### Research Artifacts
 
@@ -372,28 +409,27 @@ The 20-record dataset was subsequently designated as a protected development res
 ### Objectives
 
 - Investigate whether contextual information improves figurative translation.
-- Compare isolated, short-context and situational-context conditions.
+- Compare different context conditions.
 - Introduce gradient-based optimization.
 
 ### Context Experiment
 
 Five challenging figurative expressions were evaluated under three conditions.
 
-| Condition | Extraction completeness | Omission rate | Weighted semantic score |
+| Condition | Extraction success | Omission rate | Weighted semantic score |
 |---|---:|---:|---:|
 | A — Expression alone | 100% | 0% | 10% |
 | B — Short context | 60% | 20% | 0% |
-| C — Situational context | 0% | 80% | 0% |
+| C — Expanded context | 0% | 80% | 0% |
 
 ### Paired Comparison
 
-Both contextual conditions produced the following changes relative to Condition A:
+| Comparison | Improved | Unchanged | Deteriorated |
+|---|---:|---:|---:|
+| Condition B versus A | 0 | 4 | 1 |
+| Condition C versus A | 0 | 4 | 1 |
 
-- Improved: 0
-- Unchanged: 4
-- Deteriorated: 1
-
-### Optimization Experiment
+### Optimization Demonstration
 
 | Measurement | Result |
 |---|---:|
@@ -407,9 +443,9 @@ Both contextual conditions produced the following changes relative to Condition 
 
 ### Key Finding
 
-Adding context did not improve the examined translations under the tested extraction and evaluation procedure.
+Additional context did not improve the examined translations under the tested conditions.
 
-The findings highlight the importance of context formulation and reliable output extraction.
+Longer contextual inputs introduced additional extraction and omission difficulties.
 
 ### Research Artifacts
 
@@ -428,7 +464,7 @@ The findings highlight the importance of context formulation and reliable output
 - Understand forward propagation.
 - Investigate loss functions and gradients.
 - Implement neural network optimization.
-- Compare interpolation and extrapolation.
+- Examine interpolation and extrapolation.
 
 ### Single-Neuron Experiment
 
@@ -436,12 +472,12 @@ The findings highlight the importance of context formulation and reliable output
 |---|---:|
 | Initial prediction | 3.50 |
 | Target | 5.00 |
-| Initial loss | 2.2500 |
+| Initial loss | 2.25 |
 | Updated prediction | 3.92 |
 | Updated loss | 1.1664 |
 | Loss reduction | 48.16% |
 
-### Quadratic Neural Network
+### Nonlinear Neural Network
 
 | Configuration | Value |
 |---|---|
@@ -461,7 +497,7 @@ The findings highlight the importance of context formulation and reliable output
 | Final loss | 0.001415 |
 | Loss reduction | 99.9918% |
 
-### Generalization Analysis
+### Generalization Experiment
 
 | Evaluation | MSE | MAE |
 |---|---:|---:|
@@ -470,7 +506,7 @@ The findings highlight the importance of context formulation and reliable output
 
 ### Key Finding
 
-Successful optimization within a training distribution does not guarantee reliable extrapolation beyond that distribution.
+Low training loss does not guarantee reliable performance outside the training distribution.
 
 ### Research Artifacts
 
@@ -486,11 +522,11 @@ Successful optimization within a training distribution does not guarantee reliab
 - Investigate sequence-to-sequence training.
 - Understand target labels and padding.
 - Examine numerical precision.
-- Introduce Low-Rank Adaptation.
+- Introduce parameter-efficient adaptation.
 
-### Model and Tokenizer Analysis
+### Model Configuration
 
-| Measurement | Result |
+| Component | Result |
 |---|---:|
 | Base parameters | 615,073,792 |
 | Model vocabulary size | 256,206 |
@@ -498,10 +534,10 @@ Successful optimization within a training distribution does not guarantee reliab
 | Hausa language token ID | 256,066 |
 | English language token ID | 256,047 |
 
-### Training Demonstration
+### Training Batch Preparation
 
 | Measurement | Result |
-|---|---:|
+|---|---|
 | Demonstration sentence pairs | 5 |
 | Source tensor shape | 5 × 12 |
 | Target tensor shape | 5 × 11 |
@@ -515,7 +551,7 @@ Successful optimization within a training distribution does not guarantee reliab
 | Original matrix parameters | 1,048,576 |
 | LoRA rank | 8 |
 | Adapter parameters | 16,384 |
-| Trainable parameter proportion | 1.5625% |
+| Trainable proportion | 1.5625% |
 | Parameter reduction | 98.4375% |
 
 ### Numerical Precision Comparison
@@ -525,7 +561,11 @@ Successful optimization within a training distribution does not guarantee reliab
 | FP16 | 1.160156 |
 | FP32 | 1.160467 |
 
-No NLLB optimizer updates were performed during this stage.
+### Key Finding
+
+Parameter-efficient adaptation provides a computationally practical alternative to updating every parameter of a large pretrained model.
+
+No NLLB optimizer updates were performed during this preparation stage.
 
 ### Research Artifacts
 
@@ -540,11 +580,11 @@ No NLLB optimizer updates were performed during this stage.
 ### Objectives
 
 - Discover external Hausa–English parallel corpora.
-- Investigate dataset provenance.
-- Examine corpus quality and potential domain bias.
-- Evaluate automated quality-screening limitations.
+- Investigate corpus provenance.
+- Examine linguistic quality and domain bias.
+- Evaluate automated quality-screening methods.
 
-### External Dataset
+### Investigated Dataset
 
 `michsethowusu/english-hausa_sentence-pairs_mt560`
 
@@ -552,22 +592,22 @@ Dataset revision:
 
 `2b194e424d50a2fa2dd22efcbc2608e6307a8df5`
 
-The dataset declared a CC BY 4.0 license. Upstream provenance and redistribution permissions were not independently established.
+The dataset declared a CC BY 4.0 license. Upstream provenance and redistribution permissions require further verification.
 
 ### Corpus Audit
 
 | Measurement | Result |
 |---|---:|
-| Convenience sample | 100 |
+| Sampled records | 100 |
 | Missing records | 0 |
-| Duplicate records | 0 |
-| Mean Hausa length | 26.93 |
-| Mean English length | 19.21 |
+| Exact duplicates | 0 |
+| Mean Hausa sentence length | 26.93 |
+| Mean English sentence length | 19.21 |
 | Mean length ratio | 1.4650 |
 | Automatically flagged records | 11 |
 | Unflagged records | 89 |
 
-### Reviewed Sample
+### Linguistic Review
 
 | Rating | Records |
 |---|---:|
@@ -578,7 +618,7 @@ The dataset declared a CC BY 4.0 license. Upstream provenance and redistribution
 
 ### Quality-Screening Performance
 
-| Measurement | Raw estimate | Adjusted estimate |
+| Metric | Raw estimate | Adjusted estimate |
 |---|---:|---:|
 | Precision | 18.18% | 18.18% |
 | Recall | 40.00% | 6.32% |
@@ -587,15 +627,15 @@ The dataset declared a CC BY 4.0 license. Upstream provenance and redistribution
 | F1 score | 25.00% | 9.38% |
 | Weighted semantic quality | 85.00% | 83.67% |
 | Fully correct | 75.00% | 68.33% |
-| Problematic | 25.00% | 31.67% |
+| Problematic translations | 25.00% | 31.67% |
 
 ### Key Finding
 
-Simple automated screening rules demonstrated limited reliability for identifying semantic translation errors.
+Simple automated length-based screening demonstrated limited reliability for identifying linguistic and semantic translation problems.
 
-The sampled corpus also exhibited religious-domain concentration.
+The examined corpus also exhibited domain concentration.
 
-No external corpus records were used for model training or redistributed during this stage.
+No external corpus records were used for model training during this stage.
 
 ### Research Artifacts
 
@@ -610,30 +650,30 @@ No external corpus records were used for model training or redistributed during 
 
 - Investigate Unicode normalization.
 - Identify duplicate and conflicting translations.
-- Develop structured annotation procedures.
+- Develop linguistic annotation procedures.
 - Introduce annotation agreement statistics.
 
-### Unicode Normalization
+### Unicode Preservation
 
-| Method | Preserved examined characters |
+| Normalization method | Preserved examined characters |
 |---|---:|
 | ASCII conversion | 0/9 |
-| Unicode NFC | 9/9 |
+| Unicode NFC normalization | 9/9 |
 
-Six of ten examined records were affected by the tested character-handling differences.
+Six of ten examined examples were affected by the tested character-handling differences.
 
 ### Duplicate and Conflict Analysis
 
 | Measurement | Result |
 |---|---:|
-| Demonstration records | 12 |
-| Exact duplicates | 2 |
-| Normalized duplicates | 4 |
+| Input records | 12 |
+| Exact duplicate records | 2 |
+| Normalized duplicate records | 4 |
 | Unique normalized records | 8 |
-| Conflicting translation groups | 3 |
-| Records involved in conflicts | 9 |
+| Conflicting groups | 3 |
+| Records in conflicting groups | 9 |
 
-### Linguistic Evaluation
+### Linguistic Annotation Exercise
 
 | Rating | Records |
 |---|---:|
@@ -652,24 +692,24 @@ Six of ten examined records were affected by the tested character-handling diffe
 | Linear weighted kappa | 0.7727 |
 | Quadratic weighted kappa | 0.8507 |
 
-These agreement measurements were produced through a simulated annotation exercise, not independent human annotators.
+These agreement results were generated through a simulated annotation exercise and do not represent independent human annotators.
 
-### Cleaning Pipeline
+### Corpus-Cleaning Pipeline
 
 | Measurement | Result |
 |---|---:|
 | Input records | 20 |
 | Invalid records | 4 |
 | Valid records | 16 |
-| Records requiring review | 15 |
-| Records passing screening | 5 |
-| Records retained for audit | 20 |
+| Review flags | 15 |
+| Automatic screening pass | 5 |
+| Records retained | 20 |
 | Records deleted | 0 |
-| Records approved for training | 0 |
+| Training-approved records | 0 |
 
 ### Key Finding
 
-Responsible dataset engineering requires preservation of linguistic characters, provenance and unresolved annotation decisions.
+Responsible corpus preparation must preserve Hausa orthography, identify conflicting translations and distinguish automatic screening from genuine linguistic approval.
 
 ### Research Artifacts
 
@@ -682,12 +722,13 @@ Responsible dataset engineering requires preservation of linguistic characters, 
 
 ### Objectives
 
-- Investigate random versus group-aware dataset splitting.
-- Identify cross-partition contamination.
-- Evaluate near-duplicate detection.
-- Develop reproducible leakage-prevention procedures.
+- Compare conventional random splitting with group-aware splitting.
+- Identify cross-partition leakage.
+- Investigate exact and normalized overlap.
+- Evaluate character-similarity screening.
+- Develop reproducible partition auditing procedures.
 
-### Dataset Configuration
+### Controlled Dataset
 
 | Measurement | Result |
 |---|---:|
@@ -698,41 +739,77 @@ Responsible dataset engineering requires preservation of linguistic characters, 
 | Validation records | 3 |
 | Test records | 3 |
 
-### Leakage Comparison
+### Splitting Strategy Comparison
 
-| Measurement | Random split | Group-aware split |
+| Leakage measurement | Random split | Group-aware split |
 |---|---:|---:|
 | Cross-partition groups | 5 | 0 |
-| Records affected | 15 | 0 |
+| Affected records | 15 | 0 |
 | Evaluation records sharing training groups | 6 | 0 |
-| Source overlap | 4 | 0 |
-| Target overlap | 6 | 0 |
-| Exact pair overlap | 4 | 0 |
+| Exact source overlap | 2 | 0 |
+| Exact target overlap | 6 | 0 |
+| Exact parallel-pair overlap | 2 | 0 |
+| Normalized source overlap | 4 | 0 |
+| Normalized target overlap | 6 | 0 |
+| Normalized parallel-pair overlap | 4 | 0 |
+| Similarity flags at 75% | 6 | 0 |
+| Similarity flags at 80% | 5 | 0 |
 | Maximum character similarity | 100% | 64% |
-| Audit checks passed | 5/6 | 6/6 |
+| Record retention | 100% | 100% |
+| Structural checks passed | 5/6 | 6/6 |
 
-### Near-Duplicate Detection
+### Unicode Normalization Audit
 
 | Measurement | Result |
 |---|---:|
-| Similarity threshold | 75% |
-| Pairwise comparisons | 144 |
+| Original unique Hausa sources | 25 |
+| Normalized unique Hausa sources | 18 |
+| Original unique parallel pairs | 25 |
+| Normalized unique parallel pairs | 18 |
+| Examined Hausa special characters | 15 |
+| Preserved special characters | 15 |
+| Character preservation rate | 100% |
+
+### Similarity Threshold Analysis
+
+| Measurement | Result |
+|---|---:|
+| Cross-split comparisons | 144 |
+| Selected exploratory threshold | 75% |
 | Precision | 100% |
 | Recall | 90% |
 | F1 score | 94.74% |
+| Evaluation record coverage | 100% |
 
-### Semantic Stress Test
+### Controlled Semantic Stress Test
 
 | Measurement | Result |
 |---|---:|
-| Stress-test pairs | 6 |
+| Comparisons | 6 |
+| Correct classifications | 4 |
+| False positives | 2 |
+| False negatives | 0 |
 | Precision | 60% |
 | Recall | 100% |
 | F1 score | 75% |
+| Accuracy | 66.67% |
 
 ### Key Finding
 
-Group-aware splitting eliminated the examined cross-partition group leakage, while character-based similarity remained insufficient for detecting every form of semantic contamination.
+Group-aware splitting eliminated all nine examined record-level overlap metrics in the controlled corpus while preserving every original record.
+
+Character-based similarity remained insufficient for reliably identifying semantic equivalence, particularly when negation was involved.
+
+Zero detected leakage does not establish absolute semantic independence.
+
+### Research Outputs
+
+- 23 corrected research CSV artifacts.
+- Five research visualizations.
+- Corrected source-similarity comparison files.
+- Dataset partition assignments.
+- Structural integrity reports.
+- Research artifact integrity manifest.
 
 ### Research Artifacts
 
@@ -745,17 +822,17 @@ Group-aware splitting eliminated the examined cross-partition group leakage, whi
 
 ### Objectives
 
-- Understand parameter-efficient model adaptation.
-- Configure LoRA for NLLB.
-- Investigate trainable parameter efficiency.
+- Investigate parameter-efficient model adaptation.
+- Configure LoRA for pretrained NLLB.
+- Examine trainable parameter efficiency.
 - Verify frozen parameters and gradient behavior.
-- Examine adapter serialization and restoration.
+- Investigate adapter serialization and restoration.
 
 ### LoRA Configuration
 
-| Configuration | Value |
+| Component | Configuration |
 |---|---|
-| Base model | NLLB-200 distilled 600M |
+| Base model | NLLB-200 Distilled 600M |
 | Rank | 8 |
 | Alpha | 16 |
 | Dropout | 0.05 |
@@ -768,7 +845,7 @@ Group-aware splitting eliminated the examined cross-partition group leakage, whi
 
 ### Rank Comparison
 
-| LoRA rank | Adapter parameters |
+| Rank | Adapter parameters |
 |---:|---:|
 | 1 | 147,456 |
 | 2 | 294,912 |
@@ -778,7 +855,7 @@ Group-aware splitting eliminated the examined cross-partition group leakage, whi
 | 32 | 4,718,592 |
 | 64 | 9,437,184 |
 
-### Verification Procedures
+### Verification Activities
 
 - Frozen base parameter verification.
 - Trainable adapter parameter verification.
@@ -786,12 +863,13 @@ Group-aware splitting eliminated the examined cross-partition group leakage, whi
 - Finite gradient analysis.
 - Adapter serialization.
 - Adapter restoration.
+- Parameter-efficiency analysis.
 
 No optimizer updates were performed during Day 11.
 
 ### Key Finding
 
-LoRA enables model adaptation while requiring updates to only a small proportion of the combined model parameters.
+LoRA enables model adaptation while requiring updates to only a small fraction of the combined model parameters.
 
 ### Research Artifacts
 
@@ -804,40 +882,17 @@ LoRA enables model adaptation while requiring updates to only a small proportion
 
 ### Objectives
 
-- Conduct actual parameter-efficient model training.
-- Develop a controlled Hausa–English pilot corpus.
+- Conduct actual parameter-efficient fine-tuning.
+- Develop a controlled parallel corpus.
 - Prevent protected dataset contamination.
-- Compare pretrained and adapted model performance.
+- Compare pretrained and adapted translation performance.
 - Verify checkpoint selection and restoration.
-- Preserve reproducible training artifacts.
-
-### Model Configuration
-
-| Configuration | Value |
-|---|---|
-| Model | facebook/nllb-200-distilled-600M |
-| Model revision | f8d333a098d19b4fd9a8b18f94170487ad3f821d |
-| Source language | hau_Latn |
-| Target language | eng_Latn |
-| LoRA rank | 8 |
-| LoRA alpha | 16 |
-| LoRA dropout | 0.05 |
-| Target modules | q_proj, v_proj |
-| Adapter parameters | 1,179,648 |
-| Optimizer | AdamW |
-| Learning rate | 0.0001 |
-| Batch size | 2 |
-| Training epochs | 5 |
-| Optimizer steps | 120 |
-| Precision | FP32 |
-| Random seed | 42 |
-| Checkpoint selection | Minimum validation loss |
 
 ### Controlled Corpus
 
-| Dataset component | Records |
+| Measurement | Records |
 |---|---:|
-| AI-assisted pilot sentence pairs | 60 |
+| AI-assisted sentence pairs | 60 |
 | Semantic groups | 30 |
 | Training records | 48 |
 | Validation records | 6 |
@@ -846,29 +901,49 @@ LoRA enables model adaptation while requiring updates to only a small proportion
 | External corpus training records | 0 |
 | Protected development training records | 0 |
 
-The pilot corpus was designed for controlled technical experimentation. Its limited size and AI-assisted provenance restrict broader linguistic conclusions.
+### Fine-Tuning Configuration
+
+| Component | Configuration |
+|---|---|
+| Model | facebook/nllb-200-distilled-600M |
+| Model revision | f8d333a098d19b4fd9a8b18f94170487ad3f821d |
+| LoRA rank | 8 |
+| LoRA alpha | 16 |
+| LoRA dropout | 0.05 |
+| Target modules | q_proj, v_proj |
+| Adapter parameters | 1,179,648 |
+| Optimizer | AdamW |
+| Learning rate | 0.0001 |
+| Batch size | 2 |
+| Precision | FP32 |
+| Training epochs | 5 |
+| Optimizer steps | 120 |
+| Random seed | 42 |
+| Checkpoint selection | Minimum validation loss |
 
 ### Experimental Integrity
 
-The clean-run protocol included:
+The clean-run protocol incorporated:
 
 - Corpus provenance documentation.
 - Linguistic review and permission safeguards.
 - Protected dataset overlap screening.
-- Group-aware dataset splitting.
-- Cross-partition similarity analysis.
-- Frozen base model verification.
-- Adapter weight change analysis.
+- Group-aware partitioning.
+- Frozen base parameter verification.
+- Adapter weight-change analysis.
 - Exact optimizer-step accounting.
 - Validation-based checkpoint selection.
-- Independent adapter restoration checks.
-- SHA-256 artifact integrity verification.
+- Persistent epoch checkpoints.
+- Adapter restoration verification.
+- Research artifact integrity verification.
 
-An earlier interrupted and inconsistent training attempt was excluded from the final clean-run experimental record.
+An earlier interrupted training attempt demonstrated inconsistent training counters and checkpoint measurements.
 
-### Results
+That attempt was excluded from the clean experimental record.
 
-The numerical training and evaluation results are preserved in:
+### Experimental Results
+
+Measured translation metrics, training losses and checkpoint restoration results are maintained in the verified clean-run artifacts:
 
 - `day12_experiment_summary.csv`
 - `pilot_metric_comparison.csv`
@@ -879,20 +954,20 @@ The numerical training and evaluation results are preserved in:
 
 ### Research Outputs
 
-| Artifact | Count |
+| Artifact | Quantity |
 |---|---:|
-| CSV files | 21 |
+| Research CSV files | 21 |
 | Research figures | 5 |
-| Verified artifacts | 32 |
+| Verified artifact hashes | 32 |
 | Complete archive files | 33 |
 
 ### Limitations
 
-- Small controlled pilot corpus.
-- Only six held-out pilot test records.
-- AI-assisted sentence-pair construction.
-- No independently replicated evaluation.
-- Ordinary sentence performance does not establish figurative-language improvement.
+The pilot corpus is small and AI-assisted.
+
+The six-record test partition cannot establish broad translation generalization.
+
+Ordinary sentence adaptation does not automatically establish improved figurative-language translation.
 
 ### Research Artifacts
 
@@ -903,38 +978,34 @@ The numerical training and evaluation results are preserved in:
 
 ## Day 13 — Pretrained versus Adapted Figurative Translation Evaluation
 
-### Status
-
-Completed. Verification checks and GitHub publication were reported as successful by the researcher.
-
 ### Objectives
 
-- Evaluate whether ordinary sentence adaptation transfers to figurative language.
-- Compare pretrained NLLB with the Day 12 LoRA-adapted model.
-- Evaluate lexical and embedding-based semantic metrics.
+- Investigate whether ordinary-language adaptation transfers to figurative translation.
+- Compare pretrained NLLB with the Day 12 adapted model.
+- Evaluate lexical and semantic translation metrics.
 - Investigate paired translation changes.
-- Quantify experimental uncertainty.
-- Prepare structured human annotation materials.
+- Quantify statistical uncertainty.
+- Prepare human linguistic annotation materials.
 
 ### Experimental Configuration
 
-| Configuration | Value |
+| Component | Configuration |
 |---|---|
 | Protected development expressions | 20 |
-| Pretrained candidate translations | 20 |
-| Adapted candidate translations | 20 |
+| Traditional proverbs | 14 |
+| Contemporary figurative examples | 6 |
+| Pretrained translations | 20 |
+| Adapted translations | 20 |
 | Total candidate translations | 40 |
 | Additional optimizer steps | 0 |
-| Semantic embedding dimension | 384 |
+| Precision | FP32 |
 | Decoding | Greedy |
 | Beam count | 1 |
 | Maximum source length | 128 |
 | Maximum generated tokens | 128 |
-| Precision | FP32 |
+| Semantic embedding dimension | 384 |
 | Bootstrap iterations | 10,000 |
 | Random seed | 42 |
-| Confidence level | 95% |
-| Multiple-comparison correction | Holm |
 
 ### Evaluation Metrics
 
@@ -942,12 +1013,12 @@ Completed. Verification checks and GitHub publication were reported as successfu
 - Corpus chrF.
 - Sentence-level BLEU.
 - Sentence-level chrF.
-- Semantic embedding similarity.
+- Reference-based semantic cosine similarity.
 - Normalized exact match.
 - Paired metric direction changes.
 - Category-level performance.
 
-### Statistical Analysis
+### Statistical Methodology
 
 - Paired percentile bootstrap confidence intervals.
 - Wilcoxon signed-rank tests.
@@ -957,22 +1028,21 @@ Completed. Verification checks and GitHub publication were reported as successfu
 
 ### Research Integrity
 
-The evaluation procedure included:
+The evaluation protocol incorporated:
 
 - Day 12 artifact verification.
 - Protected dataset fingerprint verification.
 - Training overlap screening.
-- Adapter parameter verification.
+- Adapter weight verification.
 - Model isolation verification.
-- Reproducible generation settings.
-- Separate annotation templates and model identity keys.
-- SHA-256 artifact verification.
+- Identical generation conditions.
+- Separate annotation templates and identity keys.
 
-No additional training was performed.
+No additional model training was performed.
 
-### Results
+### Experimental Results
 
-The numerical comparative results are preserved in:
+Numerical findings are preserved in:
 
 - `day13_experiment_summary.csv`
 - `overall_model_comparison.csv`
@@ -985,26 +1055,24 @@ The numerical comparative results are preserved in:
 
 ### Human Annotation Preparation
 
-Day 13 prepared 40 candidate translations for subsequent human semantic evaluation.
+Forty candidate translations were prepared for subsequent human semantic evaluation.
 
-The annotation template and model identity key were stored separately.
-
-Historical semantic ratings were not automatically transferred to the new candidates.
+Historical ratings were not automatically assigned to newly generated translations.
 
 ### Research Outputs
 
-| Artifact | Count |
+| Artifact | Quantity |
 |---|---:|
-| CSV files | 17 |
+| Research CSV files | 17 |
 | Research figures | 6 |
-| Verified artifacts | 26 |
+| Verified artifact hashes | 26 |
 | Complete archive files | 27 |
 
 ### Limitations
 
-The protected development dataset had been examined during earlier research stages and was not an independently unseen benchmark.
+The protected development dataset is small and previously examined.
 
-Automatic metric changes alone cannot establish improvements in figurative meaning preservation.
+Automatic metric improvements do not independently establish improved human semantic correctness.
 
 ### Research Artifacts
 
@@ -1015,23 +1083,17 @@ Automatic metric changes alone cannot establish improvements in figurative meani
 
 ## Day 14 — Linguistic Error Analysis and Human Semantic Evaluation
 
-### Status
-
-Research workflow completion indicated by the Day 14 completion checklist.
-
 ### Objectives
 
 - Conduct structured human semantic evaluation.
 - Compare pretrained and adapted translation quality.
-- Identify linguistic translation error patterns.
-- Measure paired human-rated translation changes.
-- Investigate agreement between automatic metrics and human judgments.
-- Conduct statistical uncertainty analysis.
-- Preserve transparent and reproducible human evaluation artifacts.
+- Identify linguistic translation errors.
+- Investigate automatic metric and human judgment agreement.
+- Conduct paired statistical analysis.
 
 ### Experimental Design
 
-| Configuration | Value |
+| Component | Configuration |
 |---|---|
 | Protected development expressions | 20 |
 | Pretrained candidate translations | 20 |
@@ -1045,10 +1107,8 @@ Research workflow completion indicated by the Day 14 completion checklist.
 | Confidence level | 95% |
 | Random seed | 42 |
 | Additional optimizer steps | 0 |
-| Additional model training | None |
-| Hardware requirement | CPU |
 
-### Human Semantic Rating Rubric
+### Semantic Rating Rubric
 
 | Rating | Interpretation |
 |---:|---|
@@ -1056,179 +1116,86 @@ Research workflow completion indicated by the Day 14 completion checklist.
 | 1 | Partially preserved intended meaning |
 | 2 | Correctly preserved intended meaning |
 
-Weighted semantic performance is calculated as:
+Weighted semantic score:
 
-`Weighted semantic score (%) = (Sum of human ratings / Maximum possible rating sum) × 100`
-
-Fully correct translation percentage is reported separately.
+`Weighted semantic score (%) = Sum of ratings / Maximum possible rating sum × 100`
 
 ### Linguistic Error Taxonomy
 
-| Error category | Description |
+| Category | Description |
 |---|---|
 | NONE | No substantive semantic error |
 | LITERAL | Literal interpretation loses figurative meaning |
-| SEMANTIC | Incorrect interpretation of intended meaning |
+| SEMANTIC | Incorrect intended meaning |
 | CULTURAL | Loss of culturally dependent meaning |
 | OMISSION | Important information omitted |
 | ADDITION | Unsupported information introduced |
 | CONTRADICTION | Meaning reversed or contradicted |
 | FLUENCY | Significant grammatical or readability problem |
-| OTHER | Another identifiable linguistic error |
+| OTHER | Other identifiable linguistic error |
 
-The annotation procedure records one primary error category per candidate. Additional observations can be documented in annotation notes.
-
-Under the implemented rubric, fully correct semantic ratings receive the NONE category, with minor non-semantic issues documented separately.
-
-### Interactive Human Annotation
-
-The annotation workflow was designed to provide:
+### Annotation Methodology
 
 - Randomized candidate presentation.
-- Hausa source expressions.
-- Intended English reference meanings.
-- Candidate translations.
-- Human semantic rating controls.
-- Linguistic error selection.
-- Optional linguistic explanations.
-- Automatic annotation progress backups.
-- Persistent Google Drive storage.
+- Structured human semantic rating.
+- Primary linguistic error classification.
+- Optional annotation notes.
+- Persistent annotation backups.
 - Annotation completeness verification.
-- Annotation locking before model identity association.
+- Annotation locking.
+- Model identity association after annotation locking.
+- Candidate translation identity verification.
 
-The procedure separates model identities during annotation but does not establish independent blinding, because the researcher previously examined model outputs.
+The procedure separates model identities but does not guarantee independent blinding because the researcher previously examined model outputs.
 
-### Research Integrity Procedures
+### Statistical Analysis
 
-The Day 14 protocol includes:
+- Pearson correlation.
+- Spearman rank correlation.
+- Paired metric direction agreement.
+- Paired percentile bootstrap.
+- Wilcoxon signed-rank test.
+- Exact paired sign test.
+- Holm multiple-comparison correction.
+- Human rating transition matrices.
+- Linguistic error transition matrices.
 
-1. Verification of Day 13 research artifact hashes.
-2. Recovery of the original annotation template.
-3. Preservation of annotation source fields.
-4. Completion checks for all 40 candidate annotations.
-5. Validation of the semantic rating scale.
-6. Validation of linguistic error categories.
-7. SHA-256 fingerprinting of locked annotations.
-8. Association of model identities after annotation locking.
-9. Verification of candidate translation identities.
-10. Reproducible statistical analysis.
-11. Final artifact integrity verification.
+### Experimental Results
 
-### Human Evaluation Measurements
+Measured human semantic results are maintained in:
 
-The experiment records:
+- `human_semantic_summary.csv`
+- `paired_human_translation_comparison.csv`
+- `paired_human_change_summary.csv`
+- `linguistic_error_frequency.csv`
+- `automatic_human_correlations.csv`
+- `metric_human_direction_agreement.csv`
+- `human_paired_bootstrap.csv`
+- `human_paired_statistical_tests.csv`
+- `day14_experiment_summary.csv`
 
-- Weighted human semantic score.
-- Fully correct translation percentage.
-- Correct translation count.
-- Partially correct translation count.
-- Incorrect translation count.
-- Mean human rating.
-- Paired improvements.
-- Paired deterioration.
-- Unchanged translations.
-- Category-level semantic performance.
-- Linguistic error frequencies.
-- Linguistic error transitions.
-
-### Automatic Metric Agreement
-
-Day 14 compares human semantic ratings against:
-
-- BLEU.
-- chrF.
-- Sentence embedding semantic similarity.
-
-The analysis includes:
-
-- Pearson correlations.
-- Spearman rank correlations.
-- Automatic and human direction agreement.
-- Paired metric-change correlations.
-- Automatic metric disagreement cases.
-
-Undefined correlations are retained as missing values rather than being incorrectly reported as zero.
-
-### Statistical Methodology
-
-| Method | Application |
-|---|---|
-| Paired percentile bootstrap | Estimate uncertainty in weighted human score changes |
-| Wilcoxon signed-rank test | Investigate paired human rating differences |
-| Exact paired sign test | Compare improvement and deterioration directions |
-| Holm correction | Adjust the two paired statistical tests |
-| Human rating transition matrix | Examine movement between semantic rating categories |
-| Linguistic error transition matrix | Examine changes in primary error categories |
-
-Correlation analyses are exploratory and their reported p-values are unadjusted.
-
-### Human Evaluation Results
-
-The experiment generates the following measurements from the actual human annotations:
-
-| Measurement | Result source |
-|---|---|
-| Pretrained weighted semantic score | human_semantic_summary.csv |
-| Adapted weighted semantic score | human_semantic_summary.csv |
-| Human semantic score change | day14_experiment_summary.csv |
-| Improved expressions | paired_human_change_summary.csv |
-| Unchanged expressions | paired_human_change_summary.csv |
-| Declined expressions | paired_human_change_summary.csv |
-| Linguistic error frequencies | linguistic_error_frequency.csv |
-| Automatic metric correlations | automatic_human_correlations.csv |
-| Metric direction agreement | metric_human_direction_agreement.csv |
-| Bootstrap confidence interval | human_paired_bootstrap.csv |
-| Paired statistical tests | human_paired_statistical_tests.csv |
-
-Exact numerical results are maintained in the generated experiment documentation.
-
-No claim of improved figurative translation performance is made here without examining the measured human evaluation results.
+No unsupported numerical improvement claim is made in this overview.
 
 ### Research Outputs
 
-| Artifact | Count |
+| Artifact | Quantity |
 |---|---:|
 | Human annotation candidates | 40 |
-| Paired figurative expressions | 20 |
-| CSV research artifacts | 21 |
-| Research visualizations | 7 |
-| Configuration files | 1 |
-| Documentation files | 2 |
-| Artifacts covered by integrity manifest | 31 |
+| Paired expressions | 20 |
+| Research CSV files | 21 |
+| Research figures | 7 |
+| Verified artifact hashes | 31 |
 | Complete archive files | 32 |
-
-### Research Visualizations
-
-- Human semantic performance comparison.
-- Human rating distribution.
-- Linguistic error frequency comparison.
-- Paired human translation changes.
-- Human rating transition heatmap.
-- Automatic metric and human judgment agreement.
-- Human semantic bootstrap uncertainty.
 
 ### Limitations
 
 - Small development dataset.
-- Single-researcher human evaluation.
-- No independent human annotators.
-- No independently blinded evaluation.
+- Single-researcher evaluation.
+- No independent annotators.
 - Previous exposure to model outputs.
 - Potential researcher expectation bias.
-- Reference meaning influence during annotation.
-- Single primary error category per candidate.
 - Limited statistical power.
-- Exploratory correlation analysis.
-- No external replication.
-- No independently unseen figurative-language benchmark.
-
-### Research Significance
-
-Day 14 extends HausaBridge beyond automatic evaluation by introducing structured human linguistic assessment of pretrained and adapted model outputs.
-
-The experiment provides a framework for investigating whether numerical metric changes correspond to meaningful linguistic improvements.
-
-Positive, negative and unchanged outcomes are all legitimate research findings.
+- No independent external replication.
 
 ### Research Artifacts
 
@@ -1237,82 +1204,533 @@ Positive, negative and unchanged outcomes are all legitimate research findings.
 
 ---
 
-# 8. Major Research Findings
+## Day 15 — Research Consolidation and Model Improvement Strategy
 
-The research conducted through Day 14 supports the following observations and methodological conclusions:
+### Status
 
-1. Preliminary pretrained translation experiments revealed substantial difficulty in preserving Hausa figurative meaning.
+Completed. All verification checks and GitHub publication were reported as successful by the researcher.
 
-2. Multilingual tokenization and embedding representations provide useful linguistic insights but do not independently establish translation correctness.
+### Objectives
 
-3. BLEU and chrF can assign relatively high similarity scores to semantically contradictory translations.
+- Consolidate experimental findings from Days 12–14.
+- Investigate ordinary-to-figurative adaptation transfer.
+- Identify persistent and newly introduced semantic failures.
+- Examine annotation consistency.
+- Evaluate automatic metric reliability.
+- Establish evidence-informed linguistic improvement priorities.
+- Develop a responsible future corpus expansion strategy.
 
-4. Sentence embedding similarity can also assign higher similarity to contradictory sentences than to valid paraphrases.
+### Historical Artifact Verification
 
-5. Contextual information does not automatically improve translation performance under every experimental configuration.
+| Source experiment | Artifact hashes |
+|---|---:|
+| Day 12 | 32 |
+| Day 13 | 26 |
+| Day 14 | 31 |
+| Total | 89 |
 
-6. Neural network optimization success does not guarantee reliable generalization outside the training distribution.
+### Research Consolidation
 
-7. External corpus discovery must be accompanied by provenance verification, linguistic quality assessment and permission checks.
+The experiment integrates:
 
-8. Unicode normalization is essential for preserving Hausa orthographic information.
+- Ordinary-language pilot test performance.
+- Automatic figurative-language evaluation.
+- Human semantic evaluation.
+- Paired translation outcomes.
+- Linguistic error frequencies.
+- Automatic metric reliability.
+- Statistical uncertainty.
+- Experimental continuity verification.
 
-9. Group-aware dataset splitting provides stronger protection against semantic-group leakage than uncontrolled random splitting in the examined experiment.
+### Semantic Failure Classification
 
-10. Character-based similarity screening is useful but insufficient for detecting every form of semantic contamination.
+| Outcome | Definition |
+|---|---|
+| Correctness preserved | Both model outputs receive a rating of 2 |
+| Failure resolved | Pretrained rating below 2 and adapted rating of 2 |
+| New semantic failure | Pretrained rating of 2 and adapted rating below 2 |
+| Persistent semantic failure | Both model outputs receive ratings below 2 |
 
-11. LoRA enables parameter-efficient adaptation of large multilingual translation models.
+### Annotation Consistency
 
-12. Controlled fine-tuning requires reliable optimizer-step accounting, checkpoint selection and restoration verification.
+Day 15 introduces an integrity analysis examining whether identical pretrained and adapted translations receive different human ratings.
 
-13. Ordinary sentence adaptation must be evaluated separately from figurative-language translation performance.
+Original annotations are preserved.
 
-14. Automatic evaluation metrics cannot independently establish culturally accurate meaning preservation.
+A secondary sensitivity analysis excludes identical-output rating disagreements without modifying the original evaluation records.
 
-15. Structured human semantic evaluation provides an additional method for investigating translation quality.
+### Automatic Metric Reliability
 
-16. Paired linguistic error analysis enables investigation of improvements, deterioration and persistent translation failures.
+The analysis examines:
 
-17. Statistical significance and confidence intervals must be interpreted within the limitations of small development datasets.
+- Automatic improvement signals.
+- Human-rated improvement signals.
+- Automatic improvements not confirmed by human ratings.
+- Automatic improvement accompanied by human-rated deterioration.
+- Precision and recall of improvement signals.
+- Descriptive metric agreement rankings.
 
-18. Research reproducibility requires transparent documentation of data, configurations, results and unsuccessful experiments.
+These rankings are restricted to the examined development dataset.
+
+### Linguistic Improvement Prioritization
+
+An exploratory severity-weighted priority score is defined as:
+
+`Priority score = 2 × Incorrect records + Partially correct records`
+
+The score provides a planning heuristic for future corpus development.
+
+It is not an independently validated measure of linguistic importance.
+
+### Proposed Corpus Expansion
+
+| Corpus component | Proposed records | Proportion |
+|---|---:|---:|
+| Ordinary Hausa–English sentences | 80 | 40% |
+| New figurative expressions | 60 | 30% |
+| Semantic contrast and negation | 40 | 20% |
+| Culturally contextualized expressions | 20 | 10% |
+| Total | 200 | 100% |
+
+The proposed proportions are exploratory research design decisions.
+
+No new training records were collected or approved during Day 15.
+
+### Proposed Future Experimental Conditions
+
+| Condition | Model |
+|---|---|
+| FUTURE_A | Pretrained NLLB |
+| FUTURE_B | NLLB with ordinary-language LoRA adaptation |
+| FUTURE_C | NLLB with mixed ordinary and figurative-language LoRA adaptation |
+
+Future experiments should use:
+
+- Controlled training budgets.
+- Documented model configurations.
+- Multiple random seeds.
+- A common independently unseen evaluation dataset.
+- Genuine linguistic review.
+- Independent human evaluation where feasible.
+
+### Experimental Results
+
+Measured findings are preserved in:
+
+- `consolidated_model_performance.csv`
+- `adaptation_transfer_analysis.csv`
+- `consolidated_human_outcomes.csv`
+- `semantic_failure_summary.csv`
+- `severe_semantic_failure_cases.csv`
+- `annotation_consistency_sensitivity.csv`
+- `automatic_metric_reliability_summary.csv`
+- `linguistic_improvement_priorities.csv`
+- `day15_experiment_summary.csv`
+
+### Research Outputs
+
+| Artifact | Quantity |
+|---|---:|
+| Historical artifact hashes verified | 89 |
+| Previous human annotations analyzed | 40 |
+| Research CSV files | 22 |
+| Research figures | 6 |
+| New verified artifact hashes | 31 |
+| Complete archive files | 32 |
+| Additional optimizer steps | 0 |
+| New human annotations | 0 |
+
+### Research Significance
+
+Day 15 establishes a structured transition from experimental evaluation to evidence-informed model improvement planning.
+
+Observed linguistic weaknesses guide future corpus requirements without converting protected development examples into training records.
+
+The effectiveness of the proposed interventions remains experimentally unverified.
+
+### Research Artifacts
+
+- `notebooks/15_research_consolidation_and_model_improvement.ipynb`
+- `experiments/research_consolidation/`
 
 ---
 
-# 9. Protected Hausa Figurative-Language Development Dataset
+## Day 16 — Figurative-Language Corpus Development and Quality Assurance
 
-The protected development dataset is a central linguistic research resource within HausaBridge.
+### Status
+
+Implementation prepared. Experimental completion and measured screening results remain subject to verification.
+
+### Objectives
+
+- Implement the Day 15 corpus expansion strategy.
+- Construct a controlled AI-assisted Hausa–English candidate corpus.
+- Preserve protected development records.
+- Investigate duplicate and conflicting translations.
+- Preserve Hausa orthographic characters.
+- Screen candidate overlap with previous datasets.
+- Investigate internal character similarity.
+- Establish conservative leakage clusters.
+- Prepare provisional group-aware partitions.
+- Generate structured linguistic review materials.
+- Maintain responsible corpus authorization safeguards.
+
+### Candidate Corpus Composition
+
+| Category | Candidate records | Proportion | Original groups |
+|---|---:|---:|---:|
+| Ordinary sentences | 80 | 40% | 10 |
+| Figurative-language candidates | 60 | 30% | 20 |
+| Semantic contrast and negation | 40 | 20% | 10 |
+| Cultural context | 20 | 10% | 10 |
+| Total | 200 | 100% | 50 |
+
+### Ordinary-Language Component
+
+The ordinary-language component contains ten controlled sentence templates combined with eight subject-name variants.
+
+The purpose is to provide candidate examples involving everyday activities and ordinary sentence structures.
+
+These examples are AI-assisted and require linguistic review.
+
+### Figurative-Language Component
+
+The figurative component contains twenty idiomatic seeds, each with three controlled variants.
+
+The candidate expressions investigate:
+
+- Emotional states.
+- Figurative interpretations.
+- Idiomatic actions.
+- Context-dependent meaning.
+- Hope and disappointment.
+- Encouragement.
+- Responsibility.
+- Interpersonal communication.
+
+The 60 figurative candidates are not presented as 60 independently sourced or authenticated traditional Hausa proverbs.
+
+### Semantic Contrast Component
+
+The semantic contrast component contains ten construction groups.
+
+Each group contains affirmative and negative sentence pairs with controlled temporal variants.
+
+The purpose is to investigate future model sensitivity to:
+
+- Negation.
+- Contradiction.
+- Meaning reversal.
+- Semantically important grammatical differences.
+
+### Cultural Context Component
+
+The cultural component contains ten candidate seeds with two variants per seed.
+
+The examples explore:
+
+- Greetings.
+- Hospitality.
+- Community elders.
+- Naming ceremonies.
+- Traditional foods.
+- Communal work.
+- Reconciliation.
+- Cultural responsibilities.
+
+Cultural authenticity and translation correctness remain subject to genuine review.
+
+### Corpus Provenance
+
+All newly constructed records are identified as AI-assisted candidates.
+
+The corpus does not claim:
+
+- Independent linguistic authentication.
+- Verified traditional proverb provenance.
+- Independent human translation.
+- Automatic legal permission.
+- Automatic training authorization.
+
+### Quality Assurance Pipeline
+
+The Day 16 implementation incorporates:
+
+1. Historical artifact verification.
+2. Protected development dataset fingerprint verification.
+3. Original corpus preservation.
+4. Unicode NFC normalization.
+5. Hausa special-character preservation.
+6. Exact duplicate detection.
+7. Normalized duplicate detection.
+8. Potential translation conflict screening.
+9. Protected dataset overlap screening.
+10. Previous pilot corpus overlap screening.
+11. Internal character-similarity analysis.
+12. Length and completeness screening.
+13. Conservative leakage clustering.
+14. Provisional group-aware partitioning.
+15. Cross-partition overlap verification.
+16. Structured linguistic review preparation.
+17. Final research artifact integrity verification.
+
+### Unicode Preservation
+
+The normalization procedure preserves Hausa orthographic characters, including:
+
+- Ɓ / ɓ
+- Ɗ / ɗ
+- Ƙ / ƙ
+- Ƴ / ƴ
+
+Original text is preserved separately from normalized screening representations.
+
+Normalization is used for auditing and does not silently replace the original linguistic records.
+
+### Similarity Screening Configuration
+
+| Screening component | Configuration |
+|---|---:|
+| Protected-source similarity threshold | 75% |
+| Previous pilot similarity threshold | 85% |
+| Internal cross-group similarity threshold | 85% |
+| Random seed | 42 |
+
+These thresholds are exploratory screening decisions rather than independently validated universal semantic similarity thresholds.
+
+### Pairwise Comparison Targets
+
+| Comparison type | Comparisons |
+|---|---:|
+| Candidate versus protected development sources | 4,000 |
+| Candidate versus previous pilot sources | 12,000 |
+| Internal candidate pairwise comparisons | 19,900 |
+| Total planned comparisons | 35,900 |
+
+The internal comparison count follows:
+
+`200 × 199 / 2 = 19,900`
+
+Character similarity provides a screening mechanism but cannot establish semantic equivalence or complete dataset independence.
+
+### Conservative Leakage Clustering
+
+Original construction groups are combined into conservative leakage clusters when screening identifies:
+
+- Shared normalized Hausa sources.
+- Shared normalized English targets.
+- Cross-group character similarity above the selected threshold.
+
+Related records remain together during provisional partitioning.
+
+The clustering procedure reduces detected overlap risk but may combine unrelated examples because character similarity is imperfect.
+
+### Provisional Dataset Partitioning
+
+The implementation attempts to create group-aware partitions using eligible leakage clusters.
+
+Possible assignments include:
+
+- Provisional training.
+- Provisional validation.
+- Provisional test.
+- Quarantine.
+- Pending partition.
+
+Clusters associated with protected dataset overlap, previous pilot overlap or invalid text are conservatively quarantined.
+
+Exact partition proportions are not guaranteed because construction groups and leakage clusters may have unequal sizes.
+
+A provisional partition is not equivalent to an approved training dataset or independently unseen benchmark.
+
+### Linguistic Review Template
+
+The implementation prepares a structured review template containing:
+
+- Record ID.
+- Group ID.
+- Corpus category.
+- Linguistic subtype.
+- Original Hausa text.
+- Original English text.
+- Review priority.
+- Provenance.
+- Linguistic rating.
+- Corrected Hausa text.
+- Corrected English text.
+- Reviewer notes.
+- Source reference.
+- Traditional-expression authentication status.
+- Linguistic review completion status.
+- Training permission status.
+- Redistribution permission status.
+- Training approval status.
+
+### Corpus Authorization
+
+| Authorization measurement | Day 16 design |
+|---|---:|
+| Candidate records | 200 |
+| Human-reviewed records | 0 |
+| Authenticated traditional expressions | 0 |
+| Training-approved records | 0 |
+| Additional optimizer steps | 0 |
+
+The corpus remains unapproved for training.
+
+Genuine linguistic validation and permission verification must occur before any subsequent model adaptation.
+
+### Experimental Results
+
+Measured overlap counts, review flags, leakage cluster counts and provisional partition sizes are calculated by the notebook.
+
+The results are maintained in:
+
+- `candidate_corpus_composition.csv`
+- `unicode_preservation_audit.csv`
+- `duplicate_conflict_summary.csv`
+- `protected_dataset_overlap_audit.csv`
+- `previous_pilot_overlap_audit.csv`
+- `internal_similarity_comparisons.csv`
+- `internal_cross_group_review_flags.csv`
+- `consolidated_quality_screening.csv`
+- `leakage_cluster_summary.csv`
+- `provisional_partition_summary.csv`
+- `provisional_partition_overlap_audit.csv`
+- `final_corpus_integrity_audit.csv`
+- `day16_experiment_summary.csv`
+
+No unverified screening results or partition counts are reported in this overview.
+
+### Expected Research Outputs
+
+| Artifact | Quantity |
+|---|---:|
+| Candidate records | 200 |
+| Original construction groups | 50 |
+| Historical artifact hashes to verify | 63 |
+| Internal similarity comparisons | 19,900 |
+| Research CSV files | 25 |
+| Research figures | 6 |
+| Configuration files | 1 |
+| Documentation files | 2 |
+| New artifact hashes | 34 |
+| Complete archive files | 35 |
+
+### Research Visualizations
+
+- Candidate corpus composition.
+- Automated quality screening.
+- Protected dataset similarity distribution.
+- Internal character-similarity distribution.
+- Provisional partition distribution.
+- Corpus authorization status.
+
+### Research Limitations
+
+- AI-assisted corpus construction.
+- Template-based linguistic variation.
+- Limited independent linguistic diversity.
+- Unverified translation correctness.
+- Unverified cultural authenticity.
+- Unverified training and redistribution permissions.
+- Imperfect character-similarity screening.
+- Potential semantic relationships across construction groups.
+- Provisional rather than finalized partitions.
+- No independently unseen benchmark.
+- No additional model adaptation.
+- No demonstrated translation improvement from the candidate corpus.
+
+### Research Significance
+
+Day 16 implements a controlled candidate corpus development pipeline informed by the previous research consolidation stage.
+
+The methodology distinguishes corpus construction, automated screening, linguistic validation, permission verification and training approval as separate research processes.
+
+This separation is essential for responsible low-resource language model development.
+
+### Research Artifacts
+
+- `notebooks/16_figurative_corpus_development.ipynb`
+- `experiments/figurative_corpus_development/`
+
+### Next Research Stage
+
+Day 17 — Corpus Validation, Linguistic Quality Control and Training Authorization.
+
+---
+
+# 8. Major Research Findings
+
+HausaBridge has established the following observations and methodological conclusions:
+
+1. Pretrained translation demonstrates substantial difficulty with the examined traditional Hausa proverbs.
+
+2. Multilingual tokenization and embedding representations provide useful linguistic insights but do not independently establish semantic correctness.
+
+3. BLEU and chrF can assign relatively high scores to semantically contradictory translations.
+
+4. Sentence embeddings may also assign higher similarity to contradictory sentences than to legitimate paraphrases.
+
+5. Additional contextual information does not automatically improve translation performance.
+
+6. Low neural network training loss does not guarantee reliable extrapolation.
+
+7. External corpus discovery must be accompanied by provenance assessment, linguistic review and permission verification.
+
+8. Unicode-preserving normalization is essential for Hausa orthographic integrity.
+
+9. Group-aware partitioning reduces measured information leakage in the examined controlled corpus.
+
+10. Character-based similarity screening cannot identify every semantic relationship.
+
+11. LoRA enables parameter-efficient adaptation of large multilingual translation models.
+
+12. Controlled fine-tuning requires reliable optimizer-step accounting and checkpoint verification.
+
+13. Ordinary-language adaptation must be evaluated separately from figurative-language translation performance.
+
+14. Automatic translation metrics do not independently establish culturally accurate meaning preservation.
+
+15. Structured human semantic evaluation provides additional evidence about translation quality.
+
+16. Paired linguistic error analysis enables investigation of resolved, persistent and newly introduced translation failures.
+
+17. Identical-output rating disagreements should be investigated as potential annotation inconsistencies.
+
+18. Observed linguistic weaknesses can guide future research priorities without establishing causal mechanisms.
+
+19. Corpus construction and corpus authorization are separate processes.
+
+20. Template-based candidate expansion increases record count but does not necessarily produce equivalent growth in independent linguistic diversity.
+
+21. Automated corpus screening cannot replace genuine linguistic validation.
+
+22. Future model improvement claims require controlled experimental comparison and stronger evaluation resources.
+
+---
+
+# 9. Protected Figurative-Language Development Dataset
 
 ## Dataset Composition
 
 | Category | Records |
 |---|---:|
 | Traditional Hausa proverbs | 14 |
-| AI-assisted contemporary expressions | 6 |
+| AI-assisted contemporary figurative expressions | 6 |
 | Total | 20 |
 
 ## Historical Evaluation
 
 | Measurement | Result |
 |---|---:|
-| Correct | 6 |
-| Partially correct | 7 |
-| Incorrect | 7 |
+| Correct translations | 6 |
+| Partially correct translations | 7 |
+| Incorrect translations | 7 |
 | Fully correct percentage | 30.00% |
 | Weighted semantic score | 47.50% |
 
-These historical ratings are associated with earlier development-stage outputs and must not be automatically transferred to later model predictions.
-
-## Dataset Protection Principles
-
-- Preserve the original dataset.
-- Maintain dataset fingerprints.
-- Prevent protected records from entering training partitions.
-- Investigate exact and near-duplicate overlap.
-- Preserve linguistic categories.
-- Document dataset provenance.
-- Distinguish historical ratings from new human annotations.
-- Avoid presenting previously examined development data as an independently unseen test benchmark.
+These historical ratings correspond to earlier translation outputs and must not be automatically transferred to newly generated model predictions.
 
 ## Dataset Fingerprint
 
@@ -1324,11 +1742,40 @@ SHA-256:
 
 `data/hausa_proverbs_semantic_development.csv`
 
+## Protection Principles
+
+- Preserve the original dataset.
+- Maintain documented dataset fingerprints.
+- Exclude protected records from future training.
+- Investigate exact and approximate overlap.
+- Preserve historical annotation records.
+- Distinguish historical ratings from new human judgments.
+- Avoid presenting previously examined development examples as an independently unseen benchmark.
+- Preserve a separate unseen evaluation resource for stronger future generalization assessment.
+
 ---
 
-# 10. Repository Structure
+# 10. Research Dataset Inventory
 
-The repository follows a structured research organization. Private backups, model weights and restricted materials are maintained separately when necessary.
+| Dataset | Records | Research status |
+|---|---:|---|
+| Initial proverb development dataset | 8 | Historical development resource |
+| Protected figurative development dataset | 20 | Excluded from training |
+| External corpus convenience sample | 100 | Investigated, not training-approved |
+| Controlled corpus-cleaning demonstration | 20 | Research demonstration |
+| Controlled splitting corpus | 30 | Leakage investigation |
+| Day 12 pilot corpus | 60 | Controlled adaptation experiment |
+| Day 16 candidate corpus | 200 | Implementation prepared; training unapproved |
+
+Dataset counts represent different research resources and should not be summed as unique independently sourced training examples.
+
+---
+
+# 11. Repository Structure
+
+The repository is organized around reproducible notebooks, research datasets, experiment artifacts, visualizations and model documentation.
+
+The Day 16 paths represent the intended organization following successful execution and publication.
 
 ```text
 HausaBridge/
@@ -1351,7 +1798,9 @@ HausaBridge/
 │   ├── 11_parameter_efficient_finetuning_and_lora.ipynb
 │   ├── 12_lora_finetuning_pilot_clean.ipynb
 │   ├── 13_pretrained_vs_finetuned_evaluation.ipynb
-│   └── 14_linguistic_error_analysis_and_human_evaluation.ipynb
+│   ├── 14_linguistic_error_analysis_and_human_evaluation.ipynb
+│   ├── 15_research_consolidation_and_model_improvement.ipynb
+│   └── 16_figurative_corpus_development.ipynb
 │
 ├── data/
 │   ├── README.md
@@ -1373,7 +1822,9 @@ HausaBridge/
 │   ├── lora_configuration/
 │   ├── lora_finetuning_pilot_clean/
 │   ├── figurative_model_comparison/
-│   └── linguistic_error_analysis/
+│   ├── linguistic_error_analysis/
+│   ├── research_consolidation/
+│   └── figurative_corpus_development/
 │
 ├── figures/
 │   ├── README.md
@@ -1383,17 +1834,41 @@ HausaBridge/
     └── README.md
 ```
 
+Candidate corpus files requiring redistribution permission are maintained privately until publication authorization is established.
+
 Each major experiment maintains its own documentation, configuration and supporting research artifacts.
 
 ---
 
-# 11. Research Visualizations
+# 12. Research Visualizations
 
-Research figures are generated programmatically to support experimental interpretation and reproducibility.
+Research visualizations are generated programmatically to support experimental interpretation and reproducibility.
 
-## Context-Assisted Translation
+## Day 5 — Context-Assisted Translation
 
 ![Context Translation Completeness](figures/context_translation_completeness.png)
+
+## Day 10 — Dataset Splitting and Leakage Prevention
+
+### Exact Cross-Split Leakage
+
+![Exact Leakage](figures/exact_cross_split_leakage.png)
+
+### Normalized Cross-Split Leakage
+
+![Normalized Leakage](figures/normalized_cross_split_leakage.png)
+
+### Splitting Strategy Comparison
+
+![Splitting Strategy Comparison](figures/splitting_strategy_leakage_comparison.png)
+
+### Sentence Group Distribution
+
+![Sentence Group Distribution](figures/sentence_group_distribution_comparison.png)
+
+### Similarity Threshold Sensitivity
+
+![Threshold Sensitivity](figures/similarity_threshold_sensitivity.png)
 
 ## Day 12 — Controlled LoRA Fine-Tuning
 
@@ -1417,11 +1892,11 @@ Research figures are generated programmatically to support experimental interpre
 
 ![Model Loss Comparison](figures/pilot_model_loss_comparison.png)
 
-## Day 13 — Figurative Translation Evaluation
+## Day 13 — Comparative Figurative Translation Evaluation
 
 ### Lexical Metric Comparison
 
-![Figurative Lexical Metric Comparison](figures/figurative_lexical_metric_comparison.png)
+![Figurative Lexical Metrics](figures/figurative_lexical_metric_comparison.png)
 
 ### Semantic Similarity Comparison
 
@@ -1431,7 +1906,7 @@ Research figures are generated programmatically to support experimental interpre
 
 ![Paired Semantic Changes](figures/figurative_paired_semantic_changes.png)
 
-### Category-Level Performance
+### Category-Level Comparison
 
 ![Category Comparison](figures/figurative_category_comparison.png)
 
@@ -1473,37 +1948,93 @@ Research figures are generated programmatically to support experimental interpre
 
 ![Human Semantic Bootstrap Uncertainty](figures/human_semantic_bootstrap_uncertainty.png)
 
-The complete research figure collection is documented in `figures/README.md`.
+## Day 15 — Research Consolidation and Model Improvement
+
+### Ordinary versus Figurative Adaptation Transfer
+
+![Ordinary Figurative Transfer](figures/ordinary_figurative_transfer_comparison.png)
+
+### Semantic Failure Outcomes
+
+![Semantic Failure Outcomes](figures/semantic_failure_outcomes.png)
+
+### Linguistic Improvement Priorities
+
+![Linguistic Improvement Priorities](figures/linguistic_improvement_priorities.png)
+
+### Automatic Metric Improvement Reliability
+
+![Automatic Metric Improvement Reliability](figures/automatic_metric_improvement_reliability.png)
+
+### Annotation Consistency Sensitivity
+
+![Annotation Consistency Sensitivity](figures/annotation_consistency_sensitivity.png)
+
+### Future Corpus Composition
+
+![Future Corpus Composition](figures/future_corpus_composition.png)
+
+## Day 16 — Figurative-Language Corpus Development
+
+The following figures are generated by the Day 16 implementation and should be available following successful execution and publication.
+
+### Candidate Corpus Composition
+
+![Candidate Corpus Composition](figures/day16_candidate_corpus_composition.png)
+
+### Automated Quality Screening
+
+![Automated Quality Screening](figures/day16_quality_screening.png)
+
+### Protected Dataset Similarity Distribution
+
+![Protected Dataset Similarity](figures/day16_protected_similarity_distribution.png)
+
+### Internal Similarity Distribution
+
+![Internal Similarity Distribution](figures/day16_internal_similarity_distribution.png)
+
+### Provisional Partition Distribution
+
+![Provisional Partition Distribution](figures/day16_provisional_partition_distribution.png)
+
+### Corpus Authorization Status
+
+![Corpus Authorization Status](figures/day16_corpus_authorization_status.png)
+
+The complete figure collection is documented in `figures/README.md`.
+
+Recent research figures are configured for 300 DPI export.
 
 ---
 
-# 12. Research Methodology
+# 13. Research Methodology
 
 HausaBridge follows a progressive experimental methodology.
 
 ## Stage 1 — Foundational Model Investigation
 
 - Establish pretrained translation baselines.
-- Examine multilingual tokenization.
-- Investigate embedding representations.
+- Investigate multilingual tokenization.
+- Examine embedding representations.
 - Analyze transformer architecture.
-- Examine attention mechanisms.
+- Investigate attention mechanisms.
 
-## Stage 2 — Linguistic Evaluation
+## Stage 2 — Linguistic and Semantic Evaluation
 
 - Develop figurative-language datasets.
-- Compare lexical evaluation metrics.
-- Investigate semantic similarity.
+- Investigate lexical evaluation metrics.
+- Examine semantic similarity.
 - Evaluate context-assisted translation.
-- Identify translation limitations.
+- Identify linguistic translation limitations.
 
 ## Stage 3 — Responsible Dataset Engineering
 
 - Discover external corpora.
 - Examine provenance and licensing.
 - Conduct corpus quality audits.
-- Preserve Unicode linguistic characters.
-- Identify duplicate and conflicting records.
+- Preserve Hausa orthographic characters.
+- Detect duplicate and conflicting translations.
 - Develop annotation procedures.
 - Prevent cross-partition contamination.
 
@@ -1511,10 +2042,10 @@ HausaBridge follows a progressive experimental methodology.
 
 - Investigate LoRA configurations.
 - Verify trainable and frozen parameters.
-- Develop controlled pilot training data.
+- Develop controlled pilot training resources.
 - Conduct parameter-efficient fine-tuning.
 - Select checkpoints using validation performance.
-- Verify adapter serialization and restoration.
+- Verify adapter restoration.
 
 ## Stage 5 — Comparative Model Evaluation
 
@@ -1523,33 +2054,51 @@ HausaBridge follows a progressive experimental methodology.
 - Calculate lexical and semantic metrics.
 - Investigate paired translation changes.
 - Conduct statistical uncertainty analysis.
-- Prepare model-separated annotation materials.
 
 ## Stage 6 — Human Linguistic Validation
 
 - Conduct structured human semantic annotation.
-- Apply a consistent rating rubric.
+- Apply consistent rating rubrics.
 - Categorize primary linguistic errors.
 - Compare human-rated model performance.
 - Investigate automatic metric agreement.
 - Analyze linguistic error transitions.
-- Document statistical uncertainty and evaluation limitations.
 
-## Stage 7 — Future Research Development
+## Stage 7 — Research Consolidation
 
-- Expand independently reviewed datasets.
-- Introduce additional human annotators.
-- Investigate inter-annotator agreement.
-- Develop independently unseen evaluation benchmarks.
-- Conduct larger controlled training experiments.
-- Investigate improved figurative translation methodologies.
-- Evaluate generalization and external reproducibility.
+- Verify historical experimental artifacts.
+- Consolidate previous research findings.
+- Investigate adaptation transfer.
+- Examine persistent semantic failures.
+- Investigate annotation consistency.
+- Establish evidence-informed improvement priorities.
+
+## Stage 8 — Targeted Corpus Development
+
+- Construct new candidate sentence pairs.
+- Document AI-assisted provenance.
+- Preserve original linguistic records.
+- Investigate exact and approximate overlap.
+- Establish conservative leakage clusters.
+- Prepare provisional partitions.
+- Generate structured review materials.
+
+## Stage 9 — Corpus Validation and Future Adaptation
+
+- Conduct genuine linguistic review.
+- Verify provenance and permission.
+- Authenticate traditional expressions where applicable.
+- Resolve flagged linguistic and structural problems.
+- Establish finalized training authorization.
+- Develop independently unseen evaluation resources.
+- Conduct controlled mixed-corpus adaptation experiments.
+- Investigate generalization and external reproducibility.
 
 ---
 
-# 13. Research Reproducibility
+# 14. Reproducibility and Experimental Integrity
 
-HausaBridge emphasizes transparent and reproducible experimentation.
+HausaBridge emphasizes transparent and reproducible research.
 
 ## Reproducibility Practices
 
@@ -1557,167 +2106,234 @@ HausaBridge emphasizes transparent and reproducible experimentation.
 - Documented model identifiers and revisions.
 - Recorded experimental configurations.
 - Fixed random seeds.
-- Explicit training and evaluation partitions.
+- Explicit dataset partitions.
 - Preserved dataset fingerprints.
-- Persistent research backups.
-- Documented dependency versions.
+- Persistent Google Drive backups.
+- Documented software dependency versions.
 - Training history preservation.
 - Validation-based checkpoint selection.
 - Adapter weight verification.
-- Model restoration testing.
+- Independent restoration procedures.
 - Annotation progress preservation.
-- Annotation locking and fingerprinting.
+- Annotation locking.
 - Model identity verification.
 - Statistical methodology documentation.
-- Programmatic research visualization.
+- Programmatically generated visualizations.
 - SHA-256 artifact integrity verification.
+- Research archive verification.
+- Preservation of original corpus records.
 
-## Running the Research Notebooks
+## Research Archive Inventory
+
+| Research stage | Archive | Expected or recorded file count |
+|---|---|---:|
+| Day 12 | hausa_bridge_day12_exports.zip | 33 |
+| Day 13 | hausa_bridge_day13_exports.zip | 27 |
+| Day 14 | hausa_bridge_day14_exports.zip | 32 |
+| Day 15 | hausa_bridge_day15_exports.zip | 32 |
+| Day 16 | hausa_bridge_day16_exports.zip | 35 |
+
+Complete research archives may contain private linguistic materials, model artifacts or annotation records and are not necessarily distributed publicly.
+
+## Running Research Notebooks
 
 1. Clone or download the repository.
 2. Open the relevant notebook in Google Colab.
-3. Install the dependencies specified in the notebook.
+3. Install the specified dependencies.
 4. Select the appropriate runtime configuration.
-5. Supply the required datasets or verified experimental archives.
-6. Execute the notebook cells sequentially.
-7. Complete genuine human annotation tasks where required.
-8. Review generated experimental results.
-9. Verify artifact integrity.
+5. Supply the required datasets or verified research archives.
+6. Execute notebook cells sequentially.
+7. Complete genuine human review tasks where required.
+8. Examine experimental outputs.
+9. Verify research artifact integrity.
 10. Preserve the generated research archive.
 
 ## Runtime Requirements
 
-GPU acceleration is recommended for neural model training and translation generation.
+GPU acceleration is recommended for model training and translation generation.
 
-CPU execution is sufficient for many dataset engineering, statistical analysis and human annotation tasks, including Day 14.
+CPU execution is sufficient for many dataset engineering, statistical analysis, annotation and corpus-development tasks.
 
-Some experiments require private research archives or adapter weights that are not automatically distributed through the public repository.
+Days 14–16 are designed to operate without GPU acceleration.
 
 ---
 
-# 14. Research Ethics and Data Governance
+# 15. Corpus Governance and Training Authorization
 
-HausaBridge is committed to responsible AI research.
+HausaBridge distinguishes between corpus availability, linguistic quality, structural integrity and legal permission.
 
-The project follows the following principles:
+A candidate record must not automatically receive training approval simply because it passes automated screening.
 
-- Respect linguistic and cultural diversity.
-- Preserve Hausa orthographic integrity.
+## Required Governance Procedures
+
+- Document source provenance.
+- Verify training permission.
+- Verify redistribution permission separately.
+- Preserve Hausa Unicode characters.
+- Conduct genuine linguistic review.
+- Identify duplicate sentence pairs.
+- Investigate conflicting translations.
+- Exclude protected development examples.
+- Screen semantic and approximate overlap.
+- Keep related examples in the same partition.
+- Establish independently unseen evaluation resources.
+- Freeze evaluation data before model selection.
+- Record corpus versions and fingerprints.
+- Require explicit training authorization.
+
+## Corpus Authorization Stages
+
+| Stage | Purpose |
+|---|---|
+| Candidate construction | Prepare potential linguistic examples |
+| Automated screening | Identify structural and similarity-related concerns |
+| Linguistic review | Assess translation correctness and naturalness |
+| Provenance verification | Establish the origin of the material |
+| Permission verification | Establish permitted research uses |
+| Final leakage audit | Investigate training and evaluation separation |
+| Explicit approval | Authorize eligible records for training |
+
+The Day 16 candidate corpus remains at the construction and automated-screening stage until genuine review and permission requirements are satisfied.
+
+---
+
+# 16. Research Ethics and Responsible AI
+
+HausaBridge recognizes the importance of responsible artificial intelligence research, particularly when working with underrepresented languages and culturally significant expressions.
+
+The project follows these principles:
+
+- Respect Hausa language and cultural heritage.
+- Preserve linguistic and orthographic integrity.
+- Maintain transparent dataset provenance.
+- Respect intellectual property and licensing.
+- Avoid fabricated experimental findings.
+- Avoid fabricated human annotations.
+- Distinguish AI-assisted and independently sourced materials.
 - Avoid unsupported claims of translation accuracy.
-- Distinguish human annotations from AI-assisted assessments.
-- Avoid fabricating research results.
-- Document negative and inconclusive outcomes.
-- Protect development datasets from training contamination.
-- Respect third-party dataset licenses.
-- Investigate upstream data provenance.
-- Avoid unauthorized dataset redistribution.
-- Maintain transparent experimental records.
-- Protect private annotation materials where appropriate.
+- Preserve unsuccessful and inconclusive experiments.
+- Protect evaluation datasets.
+- Avoid unauthorized redistribution.
+- Maintain transparent research limitations.
+- Distinguish research hypotheses from verified conclusions.
 - Avoid presenting single-researcher evaluation as independent validation.
-- Report statistical uncertainty and methodological limitations.
 
-External datasets are not automatically approved for training or redistribution simply because they are publicly accessible.
+External datasets are not automatically approved for training or redistribution because they are publicly accessible.
 
-Model weights, adapter artifacts and third-party datasets remain subject to their respective licenses and usage conditions.
+Model weights, adapter artifacts and external resources remain subject to their respective licensing requirements.
 
 ---
 
-# 15. AI-Assisted Research Disclosure
+# 17. AI-Assisted Research Disclosure
 
-HausaBridge uses AI-assisted educational and research support during its development.
+HausaBridge is an AI-assisted independent research and educational project.
 
-AI assistance has contributed to:
+Artificial intelligence tools support:
 
-- Programming guidance.
-- Research methodology explanations.
-- Experimental code development.
-- Debugging assistance.
-- Documentation preparation.
+- Research planning.
+- Python programming guidance.
+- Mathematical explanations.
+- Experimental implementation.
+- Debugging.
 - Statistical methodology guidance.
-- Controlled synthetic sentence-pair generation.
+- Documentation preparation.
+- Research visualization.
+- Controlled sentence-pair construction.
 - Preliminary linguistic evaluation exercises.
-- Research visualization development.
 
-AI-assisted dataset records and simulated annotation exercises are distinguished from genuine human evaluation.
+The researcher participates in executing experiments, examining results, managing research artifacts, reviewing linguistic examples and maintaining project documentation.
 
-The researcher is responsible for reviewing experimental procedures, executing notebooks, examining outputs and maintaining the research repository.
+AI-assisted datasets are identified as such.
 
-AI-generated numerical examples are not presented as measured experimental findings.
+Simulated annotation exercises are distinguished from genuine independent human annotation.
 
-Day 14 human semantic ratings must originate from the human researcher rather than automated generation.
+Human semantic ratings must originate from actual human judgments.
+
+The Day 16 candidate corpus is explicitly identified as AI-assisted and template-based.
+
+The project does not present AI-generated examples as independently authenticated traditional Hausa proverbs.
+
+AI-generated numerical illustrations are not presented as measured experimental findings.
 
 ---
 
-# 16. Current Research Limitations
+# 18. Research Limitations
 
-HausaBridge remains an ongoing research and educational project.
+HausaBridge remains an ongoing exploratory research and educational project.
 
-Its current limitations include:
+Current limitations include:
 
-- Limited availability of independently verified Hausa–English parallel corpora.
 - Small figurative-language development dataset.
-- Small controlled fine-tuning pilot.
+- Small controlled fine-tuning corpus.
 - Limited held-out pilot test size.
-- AI-assisted corpus construction.
-- Potential linguistic and cultural representation bias.
-- Limited computing resources.
-- Previously examined development expressions.
-- Lack of an independently unseen figurative-language benchmark.
-- Single-researcher human annotation.
-- Absence of independent inter-annotator agreement measurements.
+- AI-assisted dataset construction.
+- Template-based linguistic variation.
+- Limited independent linguistic diversity.
+- Limited dialect representation.
+- Potential domain bias.
+- Computational resource constraints.
+- Dependence on pretrained multilingual architectures.
+- Previously examined development examples.
+- Potential pretraining exposure.
+- Limited independent human annotation.
 - Potential researcher expectation bias.
-- Limitations of lexical and embedding-based evaluation metrics.
+- Limitations of automatic translation metrics.
 - Limited statistical power.
-- Lack of independent external replication.
-- Unverified generalization to broader Hausa language usage.
+- Incomplete external corpus provenance verification.
+- Lack of a large independently unseen benchmark.
+- Lack of independent experimental replication.
+- Unverified effectiveness of proposed mixed-corpus adaptation.
 
-The project does not currently claim state-of-the-art Hausa translation performance, comprehensive linguistic understanding or production-ready translation reliability.
+HausaBridge does not currently claim state-of-the-art Hausa translation performance, comprehensive cultural understanding or production-ready translation reliability.
 
 ---
 
-# 17. Research Roadmap
+# 19. Research Roadmap
 
-## Phase 1 — AI and Translation Foundations
+## Phase I — AI and Translation Foundations
 
 - [x] Establish pretrained translation baseline.
 - [x] Investigate multilingual tokenization.
-- [x] Examine embedding representations.
+- [x] Examine word embeddings.
 - [x] Understand transformer architecture.
 - [x] Investigate attention mechanisms.
-- [x] Introduce automatic translation metrics.
-- [x] Develop initial figurative-language dataset.
-- [x] Investigate contextual translation.
-- [x] Understand gradient-based optimization.
-- [x] Implement neural network training demonstrations.
+- [x] Introduce lexical evaluation metrics.
+- [x] Investigate semantic similarity.
+- [x] Evaluate context-assisted translation.
+- [x] Implement neural network demonstrations.
+- [x] Understand backpropagation and optimization.
 
-## Phase 2 — Responsible Dataset Engineering
+## Phase II — Responsible Dataset Engineering
 
+- [x] Develop initial Hausa proverb dataset.
+- [x] Expand figurative-language development dataset.
+- [x] Establish structured semantic rating rubric.
 - [x] Discover external Hausa–English corpora.
 - [x] Investigate corpus quality.
-- [x] Examine dataset provenance.
-- [x] Implement Unicode normalization.
+- [x] Implement Unicode-preserving normalization.
 - [x] Investigate duplicate and conflicting records.
-- [x] Develop structured annotation procedures.
+- [x] Develop linguistic annotation procedures.
 - [x] Investigate annotation agreement through simulation.
 - [x] Implement group-aware dataset splitting.
 - [x] Investigate data leakage.
 - [x] Establish protected development dataset safeguards.
 
-## Phase 3 — Parameter-Efficient Adaptation
+## Phase III — Parameter-Efficient Adaptation
 
-- [x] Understand LoRA architecture.
+- [x] Understand LoRA mathematical foundations.
+- [x] Configure LoRA for pretrained NLLB.
 - [x] Investigate adapter rank configurations.
 - [x] Verify frozen base parameters.
-- [x] Examine trainable adapter parameters.
-- [x] Investigate gradient behavior.
+- [x] Investigate trainable adapter parameters.
+- [x] Verify gradient behavior.
 - [x] Develop controlled pilot corpus.
-- [x] Conduct NLLB LoRA fine-tuning pilot.
+- [x] Conduct actual LoRA fine-tuning.
 - [x] Preserve training history.
-- [x] Select validation-based checkpoint.
+- [x] Implement validation-based checkpoint selection.
 - [x] Verify adapter restoration.
 - [ ] Independently replicate fine-tuning results.
 
-## Phase 4 — Comparative and Human Evaluation
+## Phase IV — Comparative and Human Evaluation
 
 - [x] Compare pretrained and adapted figurative translation outputs.
 - [x] Conduct lexical metric evaluation.
@@ -1728,45 +2344,80 @@ The project does not currently claim state-of-the-art Hausa translation performa
 - [x] Prepare model-separated annotation materials.
 - [x] Develop interactive human annotation workflow.
 - [x] Develop linguistic error taxonomy.
-- [x] Implement annotation locking and identity verification.
-- [x] Implement human semantic performance analysis.
-- [x] Implement linguistic error transition analysis.
-- [x] Implement automatic metric and human judgment comparison.
-- [ ] Independently verify the numerical Day 14 results.
+- [x] Conduct human semantic evaluation.
+- [x] Investigate linguistic error transitions.
+- [x] Compare automatic metrics and human judgments.
 - [ ] Conduct independent human annotation.
 - [ ] Measure genuine inter-annotator agreement.
+
+## Phase V — Research Consolidation
+
+- [x] Verify Days 12–14 research artifacts.
+- [x] Consolidate previous experimental findings.
+- [x] Investigate ordinary-to-figurative adaptation transfer.
+- [x] Identify persistent semantic failures.
+- [x] Investigate newly introduced linguistic errors.
+- [x] Examine annotation consistency.
+- [x] Investigate automatic metric reliability.
+- [x] Establish linguistic improvement priorities.
+- [x] Develop future corpus expansion strategy.
+- [x] Establish future controlled experimental conditions.
+
+## Phase VI — Figurative-Language Corpus Development
+
+- [x] Design 200-record candidate corpus.
+- [x] Prepare ordinary sentence construction pipeline.
+- [x] Prepare figurative-language candidate construction pipeline.
+- [x] Prepare semantic contrast construction pipeline.
+- [x] Prepare cultural context construction pipeline.
+- [x] Implement Unicode preservation auditing.
+- [x] Implement duplicate and conflict screening.
+- [x] Implement protected dataset overlap screening.
+- [x] Implement previous pilot overlap screening.
+- [x] Implement internal similarity analysis.
+- [x] Implement conservative leakage clustering.
+- [x] Implement provisional group-aware partitioning.
+- [x] Prepare linguistic review template.
+- [ ] Verify completed Day 16 experimental outputs.
+- [ ] Conduct genuine corpus linguistic review.
+- [ ] Authenticate traditional expressions where applicable.
+- [ ] Verify training and redistribution permissions.
+- [ ] Resolve flagged candidate records.
+- [ ] Finalize corpus authorization.
+
+## Phase VII — Advanced Model Improvement
+
 - [ ] Establish independently unseen evaluation benchmark.
-
-## Phase 5 — Advanced Research Development
-
-- [ ] Expand high-quality Hausa–English parallel data.
-- [ ] Establish stronger corpus provenance.
-- [ ] Develop larger independently reviewed linguistic datasets.
-- [ ] Investigate improved figurative-language training strategies.
-- [ ] Conduct larger controlled adaptation experiments.
-- [ ] Compare alternative model architectures.
+- [ ] Prepare approved mixed-language adaptation corpus.
+- [ ] Conduct controlled ordinary-language adaptation comparison.
+- [ ] Conduct mixed ordinary and figurative-language adaptation.
+- [ ] Evaluate negation and semantic contrast sensitivity.
+- [ ] Compare pretrained and adapted models.
 - [ ] Investigate broader linguistic generalization.
-- [ ] Conduct external reproducibility studies.
-- [ ] Develop a HausaBridge translation demonstration.
-- [ ] Prepare a comprehensive research report.
+- [ ] Conduct independent human evaluation.
+- [ ] Conduct multiple-seed experimental replication.
+- [ ] Investigate alternative model architectures.
+- [ ] Develop HausaBridge translation demonstration interface.
+- [ ] Prepare comprehensive research report.
+- [ ] Conduct responsible public research release.
 
 ---
 
-# 18. Academic Learning Assessment
+# 20. Academic Learning Assessment
 
-The project incorporates structured AI education alongside practical research experimentation.
+HausaBridge incorporates structured artificial intelligence education alongside practical research experimentation.
 
-The historical cumulative assessment through Day 10 is:
+The historical cumulative assessment through Day 10 remains preserved.
 
 | Measurement | Result |
 |---|---:|
-| Cumulative score | 1,313 |
-| Maximum possible score | 1,365 |
-| Historical assessment percentage | 96.19% |
+| Achieved points | 1,313 |
+| Maximum possible points | 1,365 |
+| Historical assessment score | 96.19% |
 
-This assessment reflects guided educational exercises and is not an externally accredited academic examination.
+This assessment reflects guided educational exercises rather than an independently accredited academic examination.
 
-Subsequent practical research milestones have continued without additional formal assessment scores.
+Subsequent implementation-focused research milestones continue without additional formal assessment scores.
 
 ## Developed Research Competencies
 
@@ -1786,22 +2437,26 @@ Subsequent practical research milestones have continued without additional forma
 - Corpus engineering.
 - Unicode normalization.
 - Linguistic annotation.
-- Dataset splitting.
+- Dataset partitioning.
 - Data leakage prevention.
 - Parameter-efficient fine-tuning.
 - LoRA configuration.
-- Checkpoint restoration.
+- Model checkpoint restoration.
 - Statistical hypothesis testing.
 - Bootstrap confidence intervals.
 - Human semantic evaluation.
 - Linguistic error analysis.
+- Annotation consistency analysis.
+- Evidence-informed research planning.
+- Candidate corpus construction.
+- Responsible corpus governance.
 - Research reproducibility.
 - Scientific documentation.
 - GitHub version control.
 
 ---
 
-# 19. Academic Vision
+# 21. Academic Vision
 
 HausaBridge represents an independent research initiative developed through progressive learning and practical experimentation in artificial intelligence.
 
@@ -1811,20 +2466,20 @@ The project reflects a long-term academic interest in:
 - Multilingual artificial intelligence.
 - Low-resource language technologies.
 - Neural machine translation.
-- Responsible AI development.
 - Computational linguistics.
+- Responsible AI development.
 - Culturally aware language systems.
 - Accessible artificial intelligence.
 
-As a prospective undergraduate applicant interested in studying artificial intelligence at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), the researcher aims to develop stronger theoretical foundations, practical research skills and responsible AI methodologies.
+As a prospective undergraduate applicant interested in studying artificial intelligence at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI), the researcher aims to develop stronger theoretical foundations, practical research skills and responsible scientific methodologies.
 
 HausaBridge serves as a portfolio of ongoing learning, experimental research and commitment to addressing linguistic challenges affecting underrepresented languages.
 
-The long-term ambition is to contribute to AI systems that serve diverse linguistic communities while maintaining scientific rigor, cultural sensitivity and responsible research practices.
+The broader ambition is to contribute toward artificial intelligence systems that serve diverse linguistic communities while maintaining scientific rigor, cultural sensitivity and responsible research practices.
 
 ---
 
-# 20. References
+# 22. Academic References
 
 ## Transformer Architecture
 
@@ -1838,7 +2493,7 @@ NLLB Team, et al. (2022). No Language Left Behind: Scaling Human-Centered Machin
 
 https://arxiv.org/abs/2207.04672
 
-## Low-Rank Adaptation
+## Parameter-Efficient Fine-Tuning
 
 Hu, E. J., et al. (2021). LoRA: Low-Rank Adaptation of Large Language Models.
 
@@ -1850,13 +2505,13 @@ Papineni, K., Roukos, S., Ward, T., and Zhu, W. J. (2002). BLEU: A Method for Au
 
 https://aclanthology.org/P02-1040/
 
-## chrF Evaluation
+## Character-Level Evaluation
 
 Popović, M. (2015). chrF: Character n-gram F-score for Automatic MT Evaluation.
 
 https://aclanthology.org/W15-3049/
 
-## Sentence Embeddings
+## Semantic Sentence Embeddings
 
 Reimers, N., and Gurevych, I. (2019). Sentence-BERT: Sentence Embeddings Using Siamese BERT-Networks.
 
@@ -1864,7 +2519,7 @@ https://arxiv.org/abs/1908.10084
 
 ## Bootstrap Statistical Analysis
 
-Efron, B., and Tibshirani, R. J. (1993). An Introduction to the Bootstrap. Chapman & Hall/CRC.
+Efron, B., and Tibshirani, R. J. (1993). An Introduction to the Bootstrap.
 
 ## Paired Statistical Testing
 
@@ -1880,20 +2535,21 @@ Cohen, J. (1960). A Coefficient of Agreement for Nominal Scales. Educational and
 
 ## Technical Documentation
 
-- Hugging Face Transformers: https://huggingface.co/docs/transformers/
 - NLLB Model: https://huggingface.co/facebook/nllb-200-distilled-600M
-- PEFT: https://huggingface.co/docs/peft/
+- Hugging Face Transformers: https://huggingface.co/docs/transformers/
+- Hugging Face PEFT: https://huggingface.co/docs/peft/
 - Sentence Transformers: https://www.sbert.net/
 - SacreBLEU: https://github.com/mjpost/sacrebleu
 - PyTorch: https://pytorch.org/
 - SciPy: https://docs.scipy.org/
 - Scikit-learn: https://scikit-learn.org/
-- ipywidgets: https://ipywidgets.readthedocs.io/
 - Matplotlib: https://matplotlib.org/
+- ipywidgets: https://ipywidgets.readthedocs.io/
+- Unicode Normalization: https://unicode.org/reports/tr15/
 
 ---
 
-# 21. License
+# 23. License
 
 Original HausaBridge project code is intended to be distributed under the MIT License, subject to the repository's LICENSE file.
 
@@ -1903,66 +2559,71 @@ The MIT License does not automatically extend to:
 - External datasets.
 - Restricted linguistic resources.
 - Third-party software dependencies.
-- Adapter artifacts subject to underlying model restrictions.
+- Derived model artifacts subject to upstream restrictions.
 - Materials with unresolved redistribution permissions.
 
-Users must comply with the applicable licenses and usage conditions of all external resources.
+The underlying NLLB model and associated derived artifacts remain subject to applicable model licensing conditions.
+
+Users must comply with the licenses and usage conditions of all external research resources.
 
 ---
 
-# 22. Acknowledgments
+# 24. Acknowledgments
 
 HausaBridge acknowledges the contributions of:
 
+- Hausa-speaking linguistic communities.
+- African language technology researchers.
 - The open-source artificial intelligence community.
-- Researchers advancing multilingual neural machine translation.
-- Developers of PyTorch and Hugging Face technologies.
-- Researchers developing parameter-efficient fine-tuning methods.
-- Contributors to low-resource language technologies.
-- The Hausa-speaking linguistic community.
+- The NLLB research team.
+- Hugging Face contributors.
+- PyTorch contributors.
+- Sentence Transformers contributors.
+- Google Colab.
 - Developers of open-source scientific computing tools.
+- Researchers advancing low-resource natural language processing.
 - AI-assisted educational and research support systems.
 
 The project recognizes the importance of preserving linguistic diversity and expanding access to artificial intelligence technologies for underrepresented language communities.
 
 ---
 
-# 23. Project Status
+# 25. Current Research Status
 
-**Project:** HausaBridge
-
-**Researcher:** Darma
-
-**Current research milestone:** Day 14 — Linguistic Error Analysis and Human Semantic Evaluation
-
-**Project status:** Active and ongoing
-
-**Research notebooks developed:** 14
-
-**Protected figurative-language development records:** 20
-
-**Controlled pilot training corpus:** 60 sentence pairs
-
-**Clean pilot optimizer steps:** 120
-
-**LoRA adapter parameters:** 1,179,648
-
-**Day 13 candidate translations:** 40
-
-**Day 14 human annotation candidates:** 40
-
-**Historical academic learning assessment:** 96.19%
-
-**Next milestone:** Day 15
+| Research measurement | Current status |
+|---|---|
+| Project | HausaBridge |
+| Researcher | Darma |
+| Completed research milestones | 15 |
+| Current milestone | Day 16 |
+| Research notebook implementations | 16 |
+| Protected development expressions | 20 |
+| Day 12 pilot corpus | 60 sentence pairs |
+| Clean pilot optimizer steps | 120 |
+| LoRA adapter parameters | 1,179,648 |
+| Day 13 candidate translations | 40 |
+| Day 14 annotation candidates | 40 |
+| Day 15 historical artifact hashes | 89 |
+| Day 16 candidate corpus target | 200 |
+| Day 16 original construction groups | 50 |
+| Day 16 internal comparison target | 19,900 |
+| New Day 16 training approvals | 0 |
+| Historical learning assessment | 96.19% |
+| Next milestone | Day 17 — Corpus Validation and Training Authorization |
+| Project status | Active Research and Development |
 
 ---
 
 ## HausaBridge — Bridging Languages Through Artificial Intelligence
 
-Building toward more accessible, linguistically accurate and culturally sensitive artificial intelligence for Hausa and other underrepresented languages.
+*Advancing linguistically accurate, culturally sensitive and inclusive artificial intelligence for Hausa and other underrepresented languages.*
 
 **Learn. Experiment. Evaluate. Improve.**
 
+**Researcher: Darma**
+
+**Research Focus:** Hausa–English Neural Machine Translation | Low-Resource NLP | Semantic Evaluation | Parameter-Efficient Fine-Tuning | Responsible Dataset Engineering
+
 ---
 
-*HausaBridge is an ongoing independent research and educational project. Experimental findings are documented transparently, and conclusions remain subject to dataset limitations, human evaluation and further scientific validation.*
+*HausaBridge is an ongoing independent research and educational project. Experimental findings are documented transparently, and conclusions remain subject to dataset limitations, genuine linguistic evaluation and further scientific validation.*
