@@ -349,3 +349,45 @@ Cosine similarity changes are multiplied by 100 for visualization and are not in
 All figures are generated programmatically and exported at 300 DPI.
 
 Automatic metric improvements do not establish human-verified semantic correctness.
+
+## Day 15 — Research Consolidation and Improvement Strategy
+
+### Ordinary versus Figurative Transfer
+
+`ordinary_figurative_transfer_comparison.png`
+
+Compares observed BLEU and chrF changes on the ordinary pilot test partition and figurative-language development dataset.
+
+### Semantic Failure Outcomes
+
+`semantic_failure_outcomes.png`
+
+Displays preserved correctness, resolved failures, newly introduced semantic failures and persistent failures.
+
+### Linguistic Improvement Priorities
+
+`linguistic_improvement_priorities.png`
+
+Displays exploratory severity-weighted priorities derived from previously recorded human linguistic annotations.
+
+### Automatic Metric Improvement Reliability
+
+`automatic_metric_improvement_reliability.png`
+
+Compares automatic improvement signals with human-rated translation improvements.
+
+### Annotation Consistency Sensitivity
+
+`annotation_consistency_sensitivity.png`
+
+Compares original human semantic score changes with a secondary analysis excluding identical-output rating disagreements.
+
+### Future Corpus Composition
+
+`future_corpus_composition.png`
+
+Illustrates the proposed distribution of 200 future corpus records across ordinary, figurative, contrastive and culturally contextualized examples.
+
+All figures are generated programmatically and exported at 300 DPI.
+
+Proposed research interventions are not presented as experimentally verified improvements.
