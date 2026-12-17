@@ -565,3 +565,29 @@ Model identities are associated with completed annotations after the annotation-
 The evaluation does not constitute independently blinded human assessment or an independently unseen benchmark.
 
 Private annotation materials and identity keys are preserved separately when necessary.
+
+## Day 15 — Evidence-Informed Corpus Expansion Strategy
+
+Day 15 consolidates the findings from the controlled LoRA fine-tuning pilot, automatic figurative translation evaluation and human semantic evaluation.
+
+A proposed future corpus contains 200 sentence pairs distributed across four research components.
+
+| Corpus component | Proposed records |
+|---|---:|
+| Ordinary Hausa–English sentences | 80 |
+| New authenticated figurative expressions | 60 |
+| Semantic contrast and negation examples | 40 |
+| Culturally contextualized expressions | 20 |
+| Total | 200 |
+
+The proposed corpus proportions are exploratory research design decisions.
+
+No new sentence pairs were collected or approved for training during Day 15.
+
+Future records require documented provenance, linguistic review, permission verification, Unicode-preserving normalization, duplicate detection and leakage-aware partitioning.
+
+The protected 20-record figurative-language development dataset remains excluded from training.
+
+An independently unseen evaluation resource is required for stronger generalization assessment.
+
+Research planning artifacts are maintained in `experiments/research_consolidation/`.
