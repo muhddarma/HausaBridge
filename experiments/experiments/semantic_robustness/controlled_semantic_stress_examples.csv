@@ -1,0 +1,21 @@
+stress_id,perturbation_type,reference,meaning_changed_candidate,provenance,meaning_change_intended,human_validation_completed,actual_model_prediction,training_allowed
+STRESS24_001,Negation,The student understood the lesson.,The student did not understand the lesson.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_002,Negation,The farmer harvested the maize.,The farmer did not harvest the maize.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_003,Negation,The doctor examined the patient.,The doctor did not examine the patient.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_004,Negation,The children finished their homework.,The children did not finish their homework.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_005,Antonym,The market is open today.,The market is closed today.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_006,Antonym,The water is very hot.,The water is very cold.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_007,Antonym,The price increased significantly.,The price decreased significantly.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_008,Antonym,The door was locked.,The door was unlocked.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_009,Numerical change,She bought five bags of rice.,She bought nine bags of rice.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_010,Numerical change,The journey lasted two hours.,The journey lasted ten hours.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_011,Numerical change,There were twelve students in the room.,There were twenty students in the room.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_012,Numerical change,He paid fifty naira for the item.,He paid eighty naira for the item.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_013,Entity substitution,The farmer repaired the bicycle.,The farmer repaired the tractor.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_014,Entity substitution,The teacher spoke to the doctor.,The teacher spoke to the driver.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_015,Entity substitution,She placed the cup on the table.,She placed the cup on the shelf.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_016,Entity substitution,The family traveled to Kano.,The family traveled to Kaduna.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_017,Role reversal,The teacher helped the student.,The student helped the teacher.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_018,Role reversal,The mother called the daughter.,The daughter called the mother.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_019,Role reversal,The dog chased the cat.,The cat chased the dog.,AI-assisted controlled English perturbation,True,False,False,False
+STRESS24_020,Role reversal,The doctor thanked the nurse.,The nurse thanked the doctor.,AI-assisted controlled English perturbation,True,False,False,False

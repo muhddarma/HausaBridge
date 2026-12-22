@@ -1,0 +1,2 @@
+controlled_meaning_changes,chrf_threshold,character_similarity_threshold,high_chrf_cases,high_character_similarity_cases,combined_high_score_cases,combined_high_score_percent,actual_model_error_rate_established
+20,75.0,0.8,11,16,19,95.0,False

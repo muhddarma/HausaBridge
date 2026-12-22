@@ -1,0 +1,3 @@
+model,contrast_records,nonempty_records,true_positive_markers,true_negative_markers,false_positive_markers,false_negative_markers,empty_outputs,marker_precision_percent,marker_recall_percent,marker_f1_percent,nonempty_marker_accuracy_percent,overall_marker_consistency_percent,human_semantic_accuracy_verified
+Pretrained NLLB,10,10,5,5,0,0,0,100.0,100.0,100.0,100.0,100.0,False
+Day12 LoRA,10,10,5,5,0,0,0,100.0,100.0,100.0,100.0,100.0,False

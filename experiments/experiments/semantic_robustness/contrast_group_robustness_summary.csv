@@ -1,0 +1,3 @@
+model,contrast_groups,both_markers_preserved,contrast_collapse_flags,identical_outputs,group_marker_preservation_percent,contrast_collapse_percent,semantic_correctness_verified
+Pretrained NLLB,5,5,0,0,100.0,0.0,False
+Day12 LoRA,5,5,0,0,100.0,0.0,False

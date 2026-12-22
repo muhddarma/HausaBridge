@@ -1,0 +1,16 @@
+integrity_check,passed
+Historical artifact integrity,True
+Frozen evaluation fingerprint,True
+Baseline prediction fingerprint,True
+Adapted prediction fingerprint,True
+Paired prediction fingerprint,True
+Evaluation records preserved,True
+Complete eligible contrast groups,True
+Negation comparison accounting,True
+Contrast group comparison accounting,True
+Controlled stress comparison accounting,True
+Synthetic examples explicitly identified,True
+Controlled examples excluded from training,True
+Exact reference controls verified,True
+No fabricated human reviews,True
+Seven verified figures available,True

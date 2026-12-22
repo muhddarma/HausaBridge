@@ -1,0 +1,21 @@
+evaluation_id,group_id,model,subtype,sentence_chrf,semantic_similarity,marker_consistent,high_chrf,high_semantic_similarity,high_score_marker_inconsistency,verified_semantic_error
+HB18_041,CON18_001,Pretrained NLLB,affirmative,30.38508283326336,0.43615675,True,False,False,False,False
+HB18_042,CON18_001,Pretrained NLLB,negative,70.9282897187252,0.8572751,True,False,True,False,False
+HB18_043,CON18_002,Pretrained NLLB,affirmative,94.61329135608588,0.9364768,True,True,True,False,False
+HB18_044,CON18_002,Pretrained NLLB,negative,40.0958516447763,0.74201393,True,False,False,False,False
+HB18_045,CON18_003,Pretrained NLLB,affirmative,31.16198050973273,0.65199614,True,False,False,False,False
+HB18_046,CON18_003,Pretrained NLLB,negative,16.84510274734872,0.65462047,True,False,False,False,False
+HB18_047,CON18_004,Pretrained NLLB,affirmative,100.0,0.99999994,True,True,True,False,False
+HB18_048,CON18_004,Pretrained NLLB,negative,46.782929030986814,0.9461731,True,False,True,False,False
+HB18_049,CON18_005,Pretrained NLLB,affirmative,46.83534626285372,0.8296374,True,False,True,False,False
+HB18_050,CON18_005,Pretrained NLLB,negative,55.36204306722497,0.8436624,True,False,True,False,False
+HB18_041,CON18_001,Day12 LoRA,affirmative,30.38508283326336,0.43615675,True,False,False,False,False
+HB18_042,CON18_001,Day12 LoRA,negative,70.9282897187252,0.8572751,True,False,True,False,False
+HB18_043,CON18_002,Day12 LoRA,affirmative,94.61329135608588,0.9364768,True,True,True,False,False
+HB18_044,CON18_002,Day12 LoRA,negative,95.54645198617452,0.9333156,True,True,True,False,False
+HB18_045,CON18_003,Day12 LoRA,affirmative,51.33787322926708,0.8212042,True,False,True,False,False
+HB18_046,CON18_003,Day12 LoRA,negative,17.98796195851475,0.6747476,True,False,False,False,False
+HB18_047,CON18_004,Day12 LoRA,affirmative,100.0,0.99999994,True,True,True,False,False
+HB18_048,CON18_004,Day12 LoRA,negative,46.782929030986814,0.9461731,True,False,True,False,False
+HB18_049,CON18_005,Day12 LoRA,affirmative,33.9358793968538,0.73153025,True,False,False,False,False
+HB18_050,CON18_005,Day12 LoRA,negative,81.26040732689856,0.8613691,True,True,True,False,False

@@ -1,0 +1,11 @@
+evaluation_id,group_id,subtype,baseline_marker_consistent,adapted_marker_consistent,transition,semantic_improvement_verified
+HB18_041,CON18_001,affirmative,True,True,Both consistent,False
+HB18_042,CON18_001,negative,True,True,Both consistent,False
+HB18_043,CON18_002,affirmative,True,True,Both consistent,False
+HB18_044,CON18_002,negative,True,True,Both consistent,False
+HB18_045,CON18_003,affirmative,True,True,Both consistent,False
+HB18_046,CON18_003,negative,True,True,Both consistent,False
+HB18_047,CON18_004,affirmative,True,True,Both consistent,False
+HB18_048,CON18_004,negative,True,True,Both consistent,False
+HB18_049,CON18_005,affirmative,True,True,Both consistent,False
+HB18_050,CON18_005,negative,True,True,Both consistent,False

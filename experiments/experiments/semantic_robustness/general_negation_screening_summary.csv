@@ -1,0 +1,9 @@
+model,category,records,marker_disagreements,empty_outputs,review_required,review_required_percent
+Day12 LoRA,cultural_context,8,0,0,0,0.0
+Day12 LoRA,figurative,18,1,0,1,5.555555555555555
+Day12 LoRA,ordinary,17,0,0,0,0.0
+Day12 LoRA,semantic_contrast,10,0,0,0,0.0
+Pretrained NLLB,cultural_context,8,0,0,0,0.0
+Pretrained NLLB,figurative,18,1,0,1,5.555555555555555
+Pretrained NLLB,ordinary,17,0,0,0,0.0
+Pretrained NLLB,semantic_contrast,10,0,0,0,0.0

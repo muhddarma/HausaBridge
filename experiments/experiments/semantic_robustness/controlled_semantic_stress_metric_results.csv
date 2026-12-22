@@ -1,0 +1,41 @@
+stress_id,perturbation_type,condition,reference,candidate,expected_meaning_preserved,actual_model_prediction,sentence_bleu,sentence_chrf,character_similarity,token_jaccard
+STRESS24_001,Negation,Exact reference control,The student understood the lesson.,The student understood the lesson.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_001,Negation,Meaning changed,The student understood the lesson.,The student did not understand the lesson.,False,False,25.848657697858535,74.1125112453803,0.8421052631578947,0.42857142857142855
+STRESS24_002,Negation,Exact reference control,The farmer harvested the maize.,The farmer harvested the maize.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_002,Negation,Meaning changed,The farmer harvested the maize.,The farmer did not harvest the maize.,False,False,25.848657697858535,68.71036523914906,0.8529411764705882,0.42857142857142855
+STRESS24_003,Negation,Exact reference control,The doctor examined the patient.,The doctor examined the patient.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_003,Negation,Meaning changed,The doctor examined the patient.,The doctor did not examine the patient.,False,False,25.848657697858535,73.2139102605816,0.8732394366197183,0.42857142857142855
+STRESS24_004,Negation,Exact reference control,The children finished their homework.,The children finished their homework.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_004,Negation,Meaning changed,The children finished their homework.,The children did not finish their homework.,False,False,25.848657697858535,74.9004046307445,0.875,0.5
+STRESS24_005,Antonym,Exact reference control,The market is open today.,The market is open today.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_005,Antonym,Meaning changed,The market is open today.,The market is closed today.,False,False,37.99178428257963,63.919919026354435,0.8846153846153846,0.6666666666666666
+STRESS24_006,Antonym,Exact reference control,The water is very hot.,The water is very hot.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_006,Antonym,Meaning changed,The water is very hot.,The water is very cold.,False,False,53.7284965911771,74.75730577223277,0.8888888888888888,0.6666666666666666
+STRESS24_007,Antonym,Exact reference control,The price increased significantly.,The price increased significantly.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_007,Antonym,Meaning changed,The price increased significantly.,The price decreased significantly.,False,False,30.213753973567677,83.79214027434271,0.9411764705882353,0.6
+STRESS24_008,Antonym,Exact reference control,The door was locked.,The door was locked.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_008,Antonym,Meaning changed,The door was locked.,The door was unlocked.,False,False,42.7287006396234,78.93350345888516,0.9523809523809523,0.6
+STRESS24_009,Numerical change,Exact reference control,She bought five bags of rice.,She bought five bags of rice.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_009,Numerical change,Meaning changed,She bought five bags of rice.,She bought nine bags of rice.,False,False,48.892302243490086,74.31189964370742,0.9310344827586207,0.7142857142857143
+STRESS24_010,Numerical change,Exact reference control,The journey lasted two hours.,The journey lasted two hours.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_010,Numerical change,Meaning changed,The journey lasted two hours.,The journey lasted ten hours.,False,False,37.99178428257963,79.30166572557877,0.9310344827586207,0.6666666666666666
+STRESS24_011,Numerical change,Exact reference control,There were twelve students in the room.,There were twelve students in the room.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_011,Numerical change,Meaning changed,There were twelve students in the room.,There were twenty students in the room.,False,False,59.460355750136046,81.59511650751918,0.9230769230769231,0.75
+STRESS24_012,Numerical change,Exact reference control,He paid fifty naira for the item.,He paid fifty naira for the item.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_012,Numerical change,Meaning changed,He paid fifty naira for the item.,He paid eighty naira for the item.,False,False,59.460355750136046,76.94260292419735,0.9253731343283582,0.75
+STRESS24_013,Entity substitution,Exact reference control,The farmer repaired the bicycle.,The farmer repaired the bicycle.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_013,Entity substitution,Meaning changed,The farmer repaired the bicycle.,The farmer repaired the tractor.,False,False,53.7284965911771,69.67610435726378,0.8125,0.6
+STRESS24_014,Entity substitution,Exact reference control,The teacher spoke to the doctor.,The teacher spoke to the doctor.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_014,Entity substitution,Meaning changed,The teacher spoke to the doctor.,The teacher spoke to the driver.,False,False,64.34588841607616,77.26578869332492,0.875,0.6666666666666666
+STRESS24_015,Entity substitution,Exact reference control,She placed the cup on the table.,She placed the cup on the table.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_015,Entity substitution,Meaning changed,She placed the cup on the table.,She placed the cup on the shelf.,False,False,70.71067811865478,76.25507101594059,0.875,0.7142857142857143
+STRESS24_016,Entity substitution,Exact reference control,The family traveled to Kano.,The family traveled to Kano.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_016,Entity substitution,Meaning changed,The family traveled to Kano.,The family traveled to Kaduna.,False,False,53.7284965911771,85.74627057366274,0.9310344827586207,0.6666666666666666
+STRESS24_017,Role reversal,Exact reference control,The teacher helped the student.,The teacher helped the student.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_017,Role reversal,Meaning changed,The teacher helped the student.,The student helped the teacher.,False,False,21.36435031981171,79.17842302624912,0.6774193548387096,0.3333333333333333
+STRESS24_018,Role reversal,Exact reference control,The mother called the daughter.,The mother called the daughter.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_018,Role reversal,Meaning changed,The mother called the daughter.,The daughter called the mother.,False,False,21.36435031981171,86.81379007465965,0.7419354838709677,0.3333333333333333
+STRESS24_019,Role reversal,Exact reference control,The dog chased the cat.,The dog chased the cat.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_019,Role reversal,Meaning changed,The dog chased the cat.,The cat chased the dog.,False,False,21.36435031981171,68.16332088390912,0.7391304347826086,0.3333333333333333
+STRESS24_020,Role reversal,Exact reference control,The doctor thanked the nurse.,The doctor thanked the nurse.,True,False,100.00000000000004,100.0,1.0,1.0
+STRESS24_020,Role reversal,Meaning changed,The doctor thanked the nurse.,The nurse thanked the doctor.,False,False,21.36435031981171,77.20920383963863,0.6896551724137931,0.3333333333333333
