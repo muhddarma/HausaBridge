@@ -1,0 +1,12 @@
+error_type,screening_method,automatic_screening_available,human_error_verified
+Empty translation,Empty normalized output,True,False
+Possible omission,Prediction/reference word ratio below 0.5,True,False
+Possible addition,Prediction/reference word ratio above 2.0,True,False
+Repetition,Repeated word trigram,True,False
+Source copying,Normalized prediction equals source,True,False
+Possible polarity mismatch,Day24 reference-marker disagreement,True,False
+Low reference similarity,chrF below 40 or cosine similarity below 0.5,True,False
+Literal figurative translation,Human contextual review required,False,False
+Cultural meaning distortion,Human contextual review required,False,False
+Grammatical error,Human linguistic review required,False,False
+Semantic mistranslation,Human meaning-preservation review required,False,False

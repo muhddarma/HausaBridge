@@ -1,0 +1,9 @@
+screening_flag,baseline_flagged,adapted_flagged,resolved_flags,introduced_flags,persistent_flags,neither_flagged,net_flag_change,human_error_resolution_verified
+empty_translation_flag,0,0,0,0,0,53,0,False
+possible_omission_flag,0,0,0,0,0,53,0,False
+possible_addition_flag,0,0,0,0,0,53,0,False
+repetition_flag,0,0,0,0,0,53,0,False
+source_copy_flag,0,0,0,0,0,53,0,False
+possible_polarity_mismatch_flag,1,1,0,0,1,52,0,False
+low_reference_similarity_flag,15,14,4,3,11,35,-1,False
+any_screening_flag,16,15,4,3,12,34,-1,False

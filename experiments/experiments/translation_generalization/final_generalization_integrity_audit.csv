@@ -1,0 +1,16 @@
+integrity_check,passed
+Historical archive integrity,True
+Baseline prediction fingerprint,True
+Adapted prediction fingerprint,True
+Historical paired fingerprint,True
+Original evaluation text preserved,True
+Original model predictions preserved,True
+All evaluation records retained,True
+Unique evaluation identifiers,True
+Category accounting,True
+Domain accounting,True
+Linguistic screening accounting,True
+No fabricated human annotations,True
+No evaluation training authorization,True
+Final analysis fingerprint,True
+Eight verified research figures,True

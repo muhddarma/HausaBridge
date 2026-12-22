@@ -1,0 +1,17 @@
+feature,outcome,spearman_correlation,records,causal_relationship_established
+source_words,baseline_sentence_chrf,-0.034615480553749835,53,False
+source_words,adapted_sentence_chrf,0.01892527703955038,53,False
+source_words,sentence_chrf_change,0.1358630874370425,53,False
+source_words,semantic_similarity_change,-0.059084337147840185,53,False
+source_characters,baseline_sentence_chrf,0.08527646612280476,53,False
+source_characters,adapted_sentence_chrf,0.08443057982053634,53,False
+source_characters,sentence_chrf_change,0.07121512782098864,53,False
+source_characters,semantic_similarity_change,-0.09822487005698198,53,False
+reference_words,baseline_sentence_chrf,-0.18220579094074824,53,False
+reference_words,adapted_sentence_chrf,-0.12007736403337921,53,False
+reference_words,sentence_chrf_change,0.24259532632315065,53,False
+reference_words,semantic_similarity_change,0.02200772747343859,53,False
+hausa_special_character_count,baseline_sentence_chrf,-0.08912432214603064,53,False
+hausa_special_character_count,adapted_sentence_chrf,-0.15487812788900032,53,False
+hausa_special_character_count,sentence_chrf_change,0.02140402085667004,53,False
+hausa_special_character_count,semantic_similarity_change,-0.06366956434553231,53,False

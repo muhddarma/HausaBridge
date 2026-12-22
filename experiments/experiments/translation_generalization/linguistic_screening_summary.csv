@@ -1,0 +1,15 @@
+model,screening_flag,records,flagged_records,flag_rate_percent,human_verified_error_rate
+Day12 LoRA,empty_translation_flag,53,0,0.0,False
+Day12 LoRA,possible_omission_flag,53,0,0.0,False
+Day12 LoRA,possible_addition_flag,53,0,0.0,False
+Day12 LoRA,repetition_flag,53,0,0.0,False
+Day12 LoRA,source_copy_flag,53,0,0.0,False
+Day12 LoRA,possible_polarity_mismatch_flag,53,1,1.8867924528301887,False
+Day12 LoRA,low_reference_similarity_flag,53,14,26.41509433962264,False
+Pretrained NLLB,empty_translation_flag,53,0,0.0,False
+Pretrained NLLB,possible_omission_flag,53,0,0.0,False
+Pretrained NLLB,possible_addition_flag,53,0,0.0,False
+Pretrained NLLB,repetition_flag,53,0,0.0,False
+Pretrained NLLB,source_copy_flag,53,0,0.0,False
+Pretrained NLLB,possible_polarity_mismatch_flag,53,1,1.8867924528301887,False
+Pretrained NLLB,low_reference_similarity_flag,53,15,28.30188679245283,False

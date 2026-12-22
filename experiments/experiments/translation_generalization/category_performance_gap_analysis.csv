@@ -1,0 +1,4 @@
+metric,categories_available,baseline_category_range,adapted_category_range,range_change,statistical_significance_established
+corpus_bleu,4,15.48876540158146,16.228625036911467,0.7398596353300064,False
+corpus_chrf,4,21.128797930685415,20.563104747920377,-0.5656931827650382,False
+mean_semantic_similarity,4,0.15615140918300652,0.11740329208333322,-0.038748117099673296,False

@@ -1,0 +1,3 @@
+contains_special_characters,records,groups,mean_special_characters,baseline_mean_chrf,adapted_mean_chrf,mean_chrf_change,baseline_mean_semantic_similarity,adapted_mean_semantic_similarity,mean_semantic_change
+False,33,30,0.0,59.2213896362422,64.5903181201372,5.368928483894996,0.8286651172727273,0.8561964951515152,0.02753137787878787
+True,20,18,1.2,54.02692842407639,56.19859387503048,2.171665450954087,0.8137674734999999,0.802869183,-0.010898290500000001

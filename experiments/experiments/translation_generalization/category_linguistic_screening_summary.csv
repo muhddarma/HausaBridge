@@ -1,0 +1,9 @@
+model,category,records,flagged_records,total_screening_flags,mean_flags_per_record,flag_rate_percent
+Day12 LoRA,cultural_context,8,1,1,0.125,12.5
+Day12 LoRA,figurative,18,9,9,0.5,50.0
+Day12 LoRA,ordinary,17,2,2,0.11764705882352941,11.76470588235294
+Day12 LoRA,semantic_contrast,10,3,3,0.3,30.0
+Pretrained NLLB,cultural_context,8,0,0,0.0,0.0
+Pretrained NLLB,figurative,18,10,10,0.5555555555555556,55.55555555555556
+Pretrained NLLB,ordinary,17,3,3,0.17647058823529413,17.647058823529413
+Pretrained NLLB,semantic_contrast,10,3,3,0.3,30.0

@@ -1,0 +1,5 @@
+category,records,potential_positive_transfer,potential_negative_transfer,joint_substantial_gains,joint_substantial_losses,mixed_metric_changes,mean_chrf_change,mean_semantic_change,potential_negative_transfer_percent
+cultural_context,8,2,2,1,1,0,1.6076831669137643,0.012695067500000004,25.0
+figurative,18,3,1,2,0,0,4.485715835033651,0.032301740555555535,5.555555555555555
+ordinary,17,3,2,1,1,0,2.1903146444663832,-0.017215212941176474,11.76470588235294
+semantic_contrast,10,3,1,2,0,0,8.976824966577228,0.03002364100000001,10.0

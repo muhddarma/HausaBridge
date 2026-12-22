@@ -1,0 +1,4 @@
+baseline_difficulty_band,records,groups,baseline_mean_chrf,adapted_mean_chrf,mean_chrf_change,mean_semantic_change,improved_chrf_records,deteriorated_chrf_records
+High baseline score,17,17,86.02968490863144,85.88693301785062,-0.14275189078081205,0.0002102770588235283,3,2
+Low baseline score,15,14,27.030751486656452,32.22091225925286,5.190160772596417,0.0439399,10,1
+Medium baseline score,21,20,55.56564336813996,62.47908715585159,6.913443787711627,0.0013284023809523764,7,8

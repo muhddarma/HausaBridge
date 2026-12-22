@@ -1,0 +1,27 @@
+{
+  "research_day": 26,
+  "evaluation_input_sha256": "b2a9c9ffd45dd25d7c9f8f828efc83a8b5c459e92b9c519933f2d4ca1270b8c2",
+  "baseline_predictions_sha256": "ed4b0def1eed75fc760485d372416f43e924e72ee6e63aad5b73a4ad82adf6bf",
+  "adapted_predictions_sha256": "e5f864724bbece18a2369263bc1e1a32cd33ff0412c6d86c9e5ed127a3e4e63d",
+  "comprehensive_paired_predictions_sha256": "9c26e1c0b599430a384e03f4fd4d0d7af8891db2832750c6d116f0f5bb95e627",
+  "generalization_analysis_sha256": "f6b47b8fc97e677dcb064e62cc75c4a21c061fbcd45768d9f136fc91f4ca101f",
+  "evaluation_records": 53,
+  "evaluation_groups": 48,
+  "adapter_sha256": "98391e451fed54d96df463d25d016afef0cd7b0a5be8fa108d820ea1cfcfe0f2",
+  "generalization_summary_sha256": "c6f4a76c265902f91cc23bdd4bf41243c87fe23f9d12e50b434ef63890b79853",
+  "bootstrap_iterations": 10000,
+  "confidence_level": 0.95,
+  "random_seed": 42,
+  "resampling_unit": "evaluation group",
+  "additional_training_required": false,
+  "additional_model_inference_required": false,
+  "formal_benchmark_approved": false,
+  "planned_analysis": [
+    "Paired group bootstrap",
+    "Confidence intervals",
+    "Paired randomization testing",
+    "Effect size estimation",
+    "Multiple comparison correction",
+    "Statistical uncertainty"
+  ]
+}
