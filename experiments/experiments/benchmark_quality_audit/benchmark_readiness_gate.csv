@@ -1,0 +1,10 @@
+requirement,passed
+Historical archive integrity,True
+Original benchmark preserved,True
+Exploratory candidates available,True
+Hausa character preservation,True
+Evaluation training exclusion registry,True
+Independent linguistic validation,False
+Independent reference verification,False
+Pretraining contamination excluded,False
+Formal benchmark approval,False

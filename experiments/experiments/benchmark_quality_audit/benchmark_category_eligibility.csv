@@ -1,0 +1,5 @@
+category,candidates,groups,eligible,quarantined,benchmark_approved,eligible_percent
+cultural_context,8,8,8,0,0,100.0
+figurative,20,20,18,2,0,90.0
+ordinary,20,20,17,3,0,85.0
+semantic_contrast,12,6,10,2,0,83.33333333333334

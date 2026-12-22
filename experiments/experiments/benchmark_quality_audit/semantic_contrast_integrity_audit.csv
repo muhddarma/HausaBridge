@@ -1,0 +1,7 @@
+group_id,affirmative_id,negative_id,source_similarity,target_similarity,affirmative_source_marker,negative_source_marker,affirmative_target_marker,negative_target_marker,expected_marker_pattern,semantic_correctness_verified
+CON18_001,HB18_041,HB18_042,0.8695652173913043,0.7931034482758621,False,True,False,True,True,False
+CON18_002,HB18_043,HB18_044,0.8571428571428571,0.8148148148148148,False,True,False,True,True,False
+CON18_003,HB18_045,HB18_046,0.851063829787234,0.9487179487179487,False,True,False,True,True,False
+CON18_004,HB18_047,HB18_048,0.8636363636363636,0.9655172413793104,False,True,False,True,True,False
+CON18_005,HB18_049,HB18_050,0.8813559322033898,0.8636363636363636,False,True,False,True,True,False
+CON18_006,HB18_051,HB18_052,0.851063829787234,0.9411764705882353,True,True,False,True,False,False

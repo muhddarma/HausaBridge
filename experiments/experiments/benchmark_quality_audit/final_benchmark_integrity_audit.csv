@@ -1,0 +1,13 @@
+integrity_check,passed
+Historical artifact integrity,True
+Original benchmark text preserved,True
+Protected development dataset preserved,True
+All candidate records retained,True
+Unique evaluation IDs,True
+Hausa character preservation,True
+Historical comparison accounting,True
+Internal comparison accounting,True
+Group-aware quarantine,True
+No fabricated human reviews,True
+No training authorization,True
+No formal benchmark approval,True

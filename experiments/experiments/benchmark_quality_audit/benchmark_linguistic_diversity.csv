@@ -1,0 +1,5 @@
+category,records,groups,unique_sources,unique_targets,source_tokens,source_vocabulary_size,type_token_ratio,mean_source_words,mean_target_words,special_characters_preserved,special_characters_lost
+cultural_context,8,8,8,8,56,46,0.8214285714285714,7.0,7.875,2,0
+figurative,20,20,20,20,103,56,0.5436893203883495,5.15,5.45,9,0
+ordinary,20,20,20,20,102,82,0.803921568627451,5.1,5.9,10,0
+semantic_contrast,12,6,12,12,63,29,0.4603174603174603,5.25,6.666666666666667,4,0

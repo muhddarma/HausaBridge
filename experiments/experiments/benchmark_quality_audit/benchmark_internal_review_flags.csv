@@ -1,0 +1,2 @@
+record_a,record_b,group_a,group_b,same_group,source_similarity,target_similarity,exact_source,exact_target,cross_group_review_flag
+HB18_024,HB18_033,FIG18_004,FIG18_013,False,0.851063829787234,0.2608695652173913,False,False,True

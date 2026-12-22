@@ -1,0 +1,54 @@
+evaluation_id,group_id,category,subtype,hausa,english_reference,provenance,exploratory_evaluation_eligible,benchmark_approved,training_allowed
+HB18_002,ORD18_002,ordinary,Ordinary sentence,Motar ta tsaya kusa da gada.,The vehicle stopped near the bridge.,AI-assisted candidate,True,False,False
+HB18_004,ORD18_004,ordinary,Ordinary sentence,Ruwan kogin ya ƙaru sosai.,The water level in the river rose considerably.,AI-assisted candidate,True,False,False
+HB18_005,ORD18_005,ordinary,Ordinary sentence,Mai gyaran takalma ya dawo.,The shoemaker returned.,AI-assisted candidate,True,False,False
+HB18_006,ORD18_006,ordinary,Ordinary sentence,Daliban sun saurari malamin.,The students listened to the teacher.,AI-assisted candidate,True,False,False
+HB18_007,ORD18_007,ordinary,Ordinary sentence,An kunna fitila a ɗakin.,A light was switched on in the room.,AI-assisted candidate,True,False,False
+HB18_008,ORD18_008,ordinary,Ordinary sentence,Kare ya bi mai gidansa.,The dog followed its owner.,AI-assisted candidate,True,False,False
+HB18_009,ORD18_009,ordinary,Ordinary sentence,Ta zuba madara cikin kofi.,She poured milk into a cup.,AI-assisted candidate,True,False,False
+HB18_010,ORD18_010,ordinary,Ordinary sentence,Mun jira motar haya na awa ɗaya.,We waited for a taxi for one hour.,AI-assisted candidate,True,False,False
+HB18_011,ORD18_011,ordinary,Ordinary sentence,Iska ta kaɗa rassan bishiyar.,The wind blew the branches of the tree.,AI-assisted candidate,True,False,False
+HB18_012,ORD18_012,ordinary,Ordinary sentence,Yarinyar ta ɗebo ruwa daga rijiya.,The girl drew water from the well.,AI-assisted candidate,True,False,False
+HB18_013,ORD18_013,ordinary,Ordinary sentence,Ma'aikatan sun iso kafin ƙarfe takwas.,The workers arrived before eight o'clock.,AI-assisted candidate,True,False,False
+HB18_014,ORD18_014,ordinary,Ordinary sentence,An ajiye kayan lambu a firiji.,The vegetables were stored in the refrigerator.,AI-assisted candidate,True,False,False
+HB18_015,ORD18_015,ordinary,Ordinary sentence,Direban ya rage gudu.,The driver slowed down.,AI-assisted candidate,True,False,False
+HB18_016,ORD18_016,ordinary,Ordinary sentence,Ɗan kasuwar ya ƙirga kuɗinsa.,The trader counted his money.,AI-assisted candidate,True,False,False
+HB18_017,ORD18_017,ordinary,Ordinary sentence,Mun tsallaka hanya a hankali.,We crossed the road carefully.,AI-assisted candidate,True,False,False
+HB18_018,ORD18_018,ordinary,Ordinary sentence,An gyara rufin makarantar.,The school roof was repaired.,AI-assisted candidate,True,False,False
+HB18_019,ORD18_019,ordinary,Ordinary sentence,Yarinya ta ɗinka rigarta.,The girl sewed her dress.,AI-assisted candidate,True,False,False
+HB18_021,FIG18_001,figurative,Unverified idiomatic candidate,Ya yi ƙasa da murya.,He lowered his voice.,AI-assisted candidate,True,False,False
+HB18_022,FIG18_002,figurative,Unverified idiomatic candidate,Ta yi masa kallon raini.,She looked at him with contempt.,AI-assisted candidate,True,False,False
+HB18_023,FIG18_003,figurative,Unverified idiomatic candidate,Ya yi nisa a tunani.,He was deep in thought.,AI-assisted candidate,True,False,False
+HB18_025,FIG18_005,figurative,Unverified idiomatic candidate,Ta ɗauki abin da muhimmanci.,She took the matter seriously.,AI-assisted candidate,True,False,False
+HB18_026,FIG18_006,figurative,Unverified idiomatic candidate,Ya yi watsi da shawarar.,He disregarded the advice.,AI-assisted candidate,True,False,False
+HB18_027,FIG18_007,figurative,Unverified idiomatic candidate,Abin ya ɗaure masa kai.,The matter left him confused.,AI-assisted candidate,True,False,False
+HB18_028,FIG18_008,figurative,Unverified idiomatic candidate,Ta yi ƙoƙarin ɓoye damuwarta.,She tried to conceal her worries.,AI-assisted candidate,True,False,False
+HB18_029,FIG18_009,figurative,Unverified idiomatic candidate,Ya ɗauki alhakin abin da ya faru.,He accepted responsibility for what happened.,AI-assisted candidate,True,False,False
+HB18_030,FIG18_010,figurative,Unverified idiomatic candidate,Ta yi masa magana cikin zafi.,She spoke to him angrily.,AI-assisted candidate,True,False,False
+HB18_031,FIG18_011,figurative,Unverified idiomatic candidate,Ya tsaya tsayin daka.,He stood firm.,AI-assisted candidate,True,False,False
+HB18_032,FIG18_012,figurative,Unverified idiomatic candidate,Ta yi biris da zargin.,She ignored the accusation.,AI-assisted candidate,True,False,False
+HB18_034,FIG18_014,figurative,Unverified idiomatic candidate,Ya cika da mamaki.,He was astonished.,AI-assisted candidate,True,False,False
+HB18_035,FIG18_015,figurative,Unverified idiomatic candidate,Abin ya dame shi ƙwarai.,The matter troubled him greatly.,AI-assisted candidate,True,False,False
+HB18_036,FIG18_016,figurative,Unverified idiomatic candidate,Ta samu nutsuwa bayan labarin.,She became calm after hearing the news.,AI-assisted candidate,True,False,False
+HB18_037,FIG18_017,figurative,Unverified idiomatic candidate,Ya kau da kai daga matsalar.,He turned his attention away from the problem.,AI-assisted candidate,True,False,False
+HB18_038,FIG18_018,figurative,Unverified idiomatic candidate,Ya yi saurin yanke hukunci.,He was too quick to make a judgment.,AI-assisted candidate,True,False,False
+HB18_039,FIG18_019,figurative,Unverified idiomatic candidate,Ta yi masa nasiha cikin hikima.,She advised him wisely.,AI-assisted candidate,True,False,False
+HB18_040,FIG18_020,figurative,Unverified idiomatic candidate,Ya kasa shawo kan matsalar.,He was unable to overcome the problem.,AI-assisted candidate,True,False,False
+HB18_041,CON18_001,semantic_contrast,affirmative,Mai gadin ya ga baƙon.,The guard saw the visitor.,AI-assisted candidate,True,False,False
+HB18_042,CON18_001,semantic_contrast,negative,Mai gadin bai ga baƙon ba.,The guard did not see the visitor.,AI-assisted candidate,True,False,False
+HB18_043,CON18_002,semantic_contrast,affirmative,Sun yarda da sakamakon.,They accepted the result.,AI-assisted candidate,True,False,False
+HB18_044,CON18_002,semantic_contrast,negative,Ba su yarda da sakamakon ba.,They did not accept the result.,AI-assisted candidate,True,False,False
+HB18_045,CON18_003,semantic_contrast,affirmative,An samu maganin cutar.,A treatment for the disease was found.,AI-assisted candidate,True,False,False
+HB18_046,CON18_003,semantic_contrast,negative,Ba a samu maganin cutar ba.,A treatment for the disease was not found.,AI-assisted candidate,True,False,False
+HB18_047,CON18_004,semantic_contrast,affirmative,Ta iya buɗe akwatin.,She was able to open the box.,AI-assisted candidate,True,False,False
+HB18_048,CON18_004,semantic_contrast,negative,Ba ta iya buɗe akwatin ba.,She was unable to open the box.,AI-assisted candidate,True,False,False
+HB18_049,CON18_005,semantic_contrast,affirmative,Mun fahimci dalilin tafiyar.,We understood the reason for the journey.,AI-assisted candidate,True,False,False
+HB18_050,CON18_005,semantic_contrast,negative,Ba mu fahimci dalilin tafiyar ba.,We did not understand the reason for the journey.,AI-assisted candidate,True,False,False
+HB18_053,CUL18_001,cultural_context,Cultural-context candidate,An kai kayan lefe gidan amarya.,The bridal gifts were taken to the bride's home.,AI-assisted candidate,True,False,False
+HB18_054,CUL18_002,cultural_context,Cultural-context candidate,Sun yi zaman makoki tare da iyalan mamacin.,They joined the deceased person's family in mourning.,AI-assisted candidate,True,False,False
+HB18_055,CUL18_003,cultural_context,Cultural-context candidate,An raba sadaka ga mabukata.,Charity was distributed to people in need.,AI-assisted candidate,True,False,False
+HB18_056,CUL18_004,cultural_context,Cultural-context candidate,Mai masaukin ya kawo wa baƙi ruwa.,The host brought water for the guests.,AI-assisted candidate,True,False,False
+HB18_057,CUL18_005,cultural_context,Cultural-context candidate,An shirya liyafa domin murnar dawowarsa.,A feast was organized to celebrate his return.,AI-assisted candidate,True,False,False
+HB18_058,CUL18_006,cultural_context,Cultural-context candidate,Matasan unguwar sun taimaka wajen gyaran hanya.,The neighborhood youths helped repair the road.,AI-assisted candidate,True,False,False
+HB18_059,CUL18_007,cultural_context,Cultural-context candidate,An nemi albarkar iyaye kafin tafiya.,The parents' blessings were sought before the journey.,AI-assisted candidate,True,False,False
+HB18_060,CUL18_008,cultural_context,Cultural-context candidate,Sun kai ziyara ga iyalan da suka yi rashin ɗan uwa.,They visited the family that had lost a relative.,AI-assisted candidate,True,False,False

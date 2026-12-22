@@ -1,0 +1,5 @@
+dataset,records,unique_sources,unique_targets,available_targets
+Day12 pilot,60,60,60,60
+Day16 candidates,200,200,200,200
+Day17 corrected candidates,200,200,200,200
+Protected development,20,20,20,20

@@ -1,0 +1,5 @@
+historical_dataset,comparisons,evaluation_records,exact_source_records,exact_target_records,exact_pair_records,source_flagged_records,target_flagged_records,maximum_source_similarity
+Day12 pilot,3600,60,0,1,0,3,1,0.9811320754716981
+Day16 candidates,12000,60,0,0,0,0,0,0.6818181818181818
+Day17 corrected candidates,12000,60,0,0,0,0,0,0.6818181818181818
+Protected development,1200,60,0,0,0,0,0,0.6181818181818182
