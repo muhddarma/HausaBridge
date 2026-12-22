@@ -1,0 +1,10 @@
+integrity_check,passed
+Historical artifact hashes verified,True
+Original benchmark candidates preserved,True
+Protected dataset preserved,True
+All candidate records retained,True
+Unique evaluation identifiers,True
+Hausa characters preserved,True
+Training exclusion enforced in registry,True
+No fabricated human reviews,True
+No automatic benchmark approval,True

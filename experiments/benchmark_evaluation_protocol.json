@@ -1,0 +1,28 @@
+{
+  "benchmark_version": "HB18-candidate-v1",
+  "benchmark_records": 60,
+  "candidate_status": true,
+  "evaluation_only": true,
+  "training_exclusion_required": true,
+  "model_selection_using_final_test": false,
+  "independent_linguistic_review_required": true,
+  "reference_validation_required": true,
+  "semantic_overlap_review_required": true,
+  "future_training_overlap_reaudit_required": true,
+  "evaluation_metrics": [
+    "Corpus BLEU",
+    "Corpus chrF",
+    "Sentence-level semantic similarity",
+    "Human semantic rating",
+    "Negation preservation"
+  ],
+  "human_rating_scale": [
+    0,
+    1,
+    2
+  ],
+  "benchmark_approved": false,
+  "independently_unseen_status_established": false,
+  "pretraining_contamination_excluded": false,
+  "additional_optimizer_steps": 0
+}

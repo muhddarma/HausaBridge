@@ -1,0 +1,61 @@
+evaluation_id,group_id,category,normalized_source,source_sha256,training_exclusion_required,benchmark_version,benchmark_approved
+HB18_001,ORD18_001,ordinary,manomi ya shuka masara da safe,492f3a0a67e3331ba57e52e58ee4141af3b21c3d70af17281badee48cfe41cd5,True,HB18-candidate-v1,False
+HB18_002,ORD18_002,ordinary,motar ta tsaya kusa da gada,3c9ec5cc6faf410fb72cf3c671fc9bab3ddbfdcc7db3c0d3db56b1c5c62731ab,True,HB18-candidate-v1,False
+HB18_003,ORD18_003,ordinary,likita ya duba mara lafiyar,e7242db8b4ea64c7b075d566028e02843d024ee1eb881cfc67ffae157cbfa1f7,True,HB18-candidate-v1,False
+HB18_004,ORD18_004,ordinary,ruwan kogin ya ƙaru sosai,48cf9fa35d79d49d6deca65b631beca48fc10d11805fcd46239952884f8714ed,True,HB18-candidate-v1,False
+HB18_005,ORD18_005,ordinary,mai gyaran takalma ya dawo,d79ab12440375b49caca3f4f577da15c0c82f6adbe79cc2b1f30b90a9aed89e1,True,HB18-candidate-v1,False
+HB18_006,ORD18_006,ordinary,daliban sun saurari malamin,cdb4a091c54457ffe4da7992f3a2c576755944eaa5e6283f55dd859fcba2f5ad,True,HB18-candidate-v1,False
+HB18_007,ORD18_007,ordinary,an kunna fitila a ɗakin,9ec63180c15ecd885e677a8c7cb210d9b81e62a997aa3fc77364c06d37345569,True,HB18-candidate-v1,False
+HB18_008,ORD18_008,ordinary,kare ya bi mai gidansa,d15bc924fd84a138156788f541be82370a2c4f2fcda8de3d4ad5c585756127ce,True,HB18-candidate-v1,False
+HB18_009,ORD18_009,ordinary,ta zuba madara cikin kofi,dab97496680f580f826b5cf736e3d182ed00ad342019d2eede25e78e96cc3e60,True,HB18-candidate-v1,False
+HB18_010,ORD18_010,ordinary,mun jira motar haya na awa ɗaya,7455ae9a8101f4c34932a01474ad295d02f5d50f9a0b0f166e40db6e16e8c44f,True,HB18-candidate-v1,False
+HB18_011,ORD18_011,ordinary,iska ta kaɗa rassan bishiyar,84630f35cde189f77db468c39d3c34a0f09ec554589dd28f175e4f7b36f0ec27,True,HB18-candidate-v1,False
+HB18_012,ORD18_012,ordinary,yarinyar ta ɗebo ruwa daga rijiya,da4f5b28da63e71ae750518e1e9ece09d3658d9dddc51f9afae261c240bb0c59,True,HB18-candidate-v1,False
+HB18_013,ORD18_013,ordinary,ma'aikatan sun iso kafin ƙarfe takwas,6961bb4347e0b7be171e0671388cd009dac65c5009a2d7214e4275e61dc75beb,True,HB18-candidate-v1,False
+HB18_014,ORD18_014,ordinary,an ajiye kayan lambu a firiji,ba2720ee83b092212b3d74712c006a3564a24de7035339f17038420bb12e89ea,True,HB18-candidate-v1,False
+HB18_015,ORD18_015,ordinary,direban ya rage gudu,24c45778f92c0239858c7b73ac344c0c8514dcee9a124a0031be761855e35c7e,True,HB18-candidate-v1,False
+HB18_016,ORD18_016,ordinary,ɗan kasuwar ya ƙirga kuɗinsa,4482b1884dedeb90a8fc06dbb78554624a34d0c132d101f492b5d185d65bce7b,True,HB18-candidate-v1,False
+HB18_017,ORD18_017,ordinary,mun tsallaka hanya a hankali,3858bb0a9fdfed7fa57c8a6dbbd687210d432029cd2b74de09e46d4f795f4d9d,True,HB18-candidate-v1,False
+HB18_018,ORD18_018,ordinary,an gyara rufin makarantar,fb42fb2789f7d8e006b9a3516d8f2cd49e783f8c4d682c4d60e7a77a0b758e91,True,HB18-candidate-v1,False
+HB18_019,ORD18_019,ordinary,yarinya ta ɗinka rigarta,cf193a8f2dbbf7a7d38b14a0c33c6fc75a290d75ddeb925c33f3d85d3538ac5c,True,HB18-candidate-v1,False
+HB18_020,ORD18_020,ordinary,jirgin ya sauka lafiya,d061c6932e24922e6563176824f781a8089ff68a11e8156de03afa363b16567f,True,HB18-candidate-v1,False
+HB18_021,FIG18_001,figurative,ya yi ƙasa da murya,f2ab421babc95b52e49e80ac32b91576b080194e1dceeebf0b54b066b0a1ccef,True,HB18-candidate-v1,False
+HB18_022,FIG18_002,figurative,ta yi masa kallon raini,be6ccc27e933783eaff75b3057a670e803ec054199f2f48174a5a5141769bb0f,True,HB18-candidate-v1,False
+HB18_023,FIG18_003,figurative,ya yi nisa a tunani,bfb1b17a7d663aaca9642c0e8855d1999ed4b5926cab699e0d1763574c0ca1ce,True,HB18-candidate-v1,False
+HB18_024,FIG18_004,figurative,maganar ta yi masa nauyi,5ce45321c282ed9d56dd62a8ecf11b79daf91ce931b350e20587eea20d32090d,True,HB18-candidate-v1,False
+HB18_025,FIG18_005,figurative,ta ɗauki abin da muhimmanci,b22296442d55553d819cfc124757b46296c7e478434d5db39fda2ce5bcf750a2,True,HB18-candidate-v1,False
+HB18_026,FIG18_006,figurative,ya yi watsi da shawarar,2565b6bd7ef4679a2a70f89d441c034024b30adf24c187aa15e02d1749db009a,True,HB18-candidate-v1,False
+HB18_027,FIG18_007,figurative,abin ya ɗaure masa kai,fb121adcdcb721e28256faf1d6a4716ed0c6c4cb8059a71047794b470b878280,True,HB18-candidate-v1,False
+HB18_028,FIG18_008,figurative,ta yi ƙoƙarin ɓoye damuwarta,a8abe3b9b1ca89722ad5641035640ff7a917a271c75d21a458c8ce0912500a17,True,HB18-candidate-v1,False
+HB18_029,FIG18_009,figurative,ya ɗauki alhakin abin da ya faru,f6ad2f1c1dbea711e78c5cd611f9f529621e3b279912c966ff100eaf06ae80ef,True,HB18-candidate-v1,False
+HB18_030,FIG18_010,figurative,ta yi masa magana cikin zafi,90f94ec5529ccabd0665ad26fd6b9385b342e20dd3634d9b1612ff967b4e9a37,True,HB18-candidate-v1,False
+HB18_031,FIG18_011,figurative,ya tsaya tsayin daka,019250448ef16db7d9911f73a8e666886a8db1a70432945036b23bf1da2cbce4,True,HB18-candidate-v1,False
+HB18_032,FIG18_012,figurative,ta yi biris da zargin,a3108fd3181143e04e0bfb67f35c9e811d6403d5b5066d3a436758f33bd74829,True,HB18-candidate-v1,False
+HB18_033,FIG18_013,figurative,maganar ta yi mata daɗi,6a3fa378c54de224953ef9637ac7fce67468adc11df050ac76ebe7625fd80cf5,True,HB18-candidate-v1,False
+HB18_034,FIG18_014,figurative,ya cika da mamaki,97a880d28b3e9182c6a759c97734a10be6d544d83a5a99347feb4ad2555fed0c,True,HB18-candidate-v1,False
+HB18_035,FIG18_015,figurative,abin ya dame shi ƙwarai,aae7e7cc36408d0b0cef3ae53eea2d92220d85301c2cb6bdd6f2a18afd1290a9,True,HB18-candidate-v1,False
+HB18_036,FIG18_016,figurative,ta samu nutsuwa bayan labarin,a84d0f42e1e97bb87feb2603636529b8fb24f72684ca15c74d099eba7c03ec90,True,HB18-candidate-v1,False
+HB18_037,FIG18_017,figurative,ya kau da kai daga matsalar,3cc99dc81d586be65129ea7ee20bed2a307b02524a965e5ef0fdbaffe016a41a,True,HB18-candidate-v1,False
+HB18_038,FIG18_018,figurative,ya yi saurin yanke hukunci,8350d911b474f81463cd09d461ffcfa8b134fddc34f43fa99d230c40be41f1d2,True,HB18-candidate-v1,False
+HB18_039,FIG18_019,figurative,ta yi masa nasiha cikin hikima,bf498705bc0791f51e1f1d8c3787a620330f496ab501af8520d3e1df3c23ed78,True,HB18-candidate-v1,False
+HB18_040,FIG18_020,figurative,ya kasa shawo kan matsalar,40d59f672d7eb7861998cba6e5f470a617c90d8776fbc71f664e149f4d7c4084,True,HB18-candidate-v1,False
+HB18_041,CON18_001,semantic_contrast,mai gadin ya ga baƙon,0fb2017faa56a152ea264ba290297d00ddde998e8e5ec26f7d2331b5bc641cdd,True,HB18-candidate-v1,False
+HB18_042,CON18_001,semantic_contrast,mai gadin bai ga baƙon ba,5838c2dd90b267921d84539d5f7cbed8d3855c509e102f95769ec2d51c4ba4b9,True,HB18-candidate-v1,False
+HB18_043,CON18_002,semantic_contrast,sun yarda da sakamakon,7bcf306708e56dd2d4e3432f2fb1c6d178eca49364aa5c658489008393b57769,True,HB18-candidate-v1,False
+HB18_044,CON18_002,semantic_contrast,ba su yarda da sakamakon ba,b0cd26667248e532628c57669b32be9302f2167a3ff90cea4a9f3243b540ebc0,True,HB18-candidate-v1,False
+HB18_045,CON18_003,semantic_contrast,an samu maganin cutar,8487b936e0420e0c4020fb19c1a9dfee8c3d16ec02b986460c29144adca424ab,True,HB18-candidate-v1,False
+HB18_046,CON18_003,semantic_contrast,ba a samu maganin cutar ba,de5c7913a61e1cdcbdc3129b6e3218cfe8a09c001617ddcb44d58c1a4db86f12,True,HB18-candidate-v1,False
+HB18_047,CON18_004,semantic_contrast,ta iya buɗe akwatin,2708b29f530d7d62011ec31d2de32cc2472a832bbd94592b8afded3324ed609b,True,HB18-candidate-v1,False
+HB18_048,CON18_004,semantic_contrast,ba ta iya buɗe akwatin ba,3036d4e4f4f3830ebf555c7b407f987ebce20544518fa0be3fdd3b719a31f036,True,HB18-candidate-v1,False
+HB18_049,CON18_005,semantic_contrast,mun fahimci dalilin tafiyar,d142861218967fd4e299b6daf2c37a47c5beee78c8b4da559a13350537b29029,True,HB18-candidate-v1,False
+HB18_050,CON18_005,semantic_contrast,ba mu fahimci dalilin tafiyar ba,1f690ad7a3297e301fb27c3dac7e2e2bf23d4ee2dd9b1f9aef2894210f98ec42,True,HB18-candidate-v1,False
+HB18_051,CON18_006,semantic_contrast,an ba shi damar shiga,9f88f5d28f22505fb56b615d3aa7baf8b5d027917412a579f1fc7b459e23f266,True,HB18-candidate-v1,False
+HB18_052,CON18_006,semantic_contrast,ba a ba shi damar shiga ba,9389ff77e759c915d7a4152076c053b979cf061e1fc246ac1be9830d63d41062,True,HB18-candidate-v1,False
+HB18_053,CUL18_001,cultural_context,an kai kayan lefe gidan amarya,adf03c38604e60c8b7c113085e9f9c80de495af3291059d30895b24d86bfd464,True,HB18-candidate-v1,False
+HB18_054,CUL18_002,cultural_context,sun yi zaman makoki tare da iyalan mamacin,8b32a97b4a4b24b6bfb1af63035dfdfcb63c734514ca059e99ab14c6afb37bca,True,HB18-candidate-v1,False
+HB18_055,CUL18_003,cultural_context,an raba sadaka ga mabukata,d912386a423dd13d16e56d61bb40ef9d98912b0e6879c99f8d4a41c209251410,True,HB18-candidate-v1,False
+HB18_056,CUL18_004,cultural_context,mai masaukin ya kawo wa baƙi ruwa,8ab3ef379c3906fce7a2ba3a2790a75c038d2b747da86e94ecf91064419f5d25,True,HB18-candidate-v1,False
+HB18_057,CUL18_005,cultural_context,an shirya liyafa domin murnar dawowarsa,ee311fa348131adfd0379c6d3c2515782d38fc71a8a470b55ae872eb6463bdfa,True,HB18-candidate-v1,False
+HB18_058,CUL18_006,cultural_context,matasan unguwar sun taimaka wajen gyaran hanya,603868b3fb6a3bd1882a123f27306502227cd245d46876467bdaf7e3bfa43fbd,True,HB18-candidate-v1,False
+HB18_059,CUL18_007,cultural_context,an nemi albarkar iyaye kafin tafiya,6548ded6b692670e145d727210a29a6f14411b77f815e0946c3a6338fc8a03c1,True,HB18-candidate-v1,False
+HB18_060,CUL18_008,cultural_context,sun kai ziyara ga iyalan da suka yi rashin ɗan uwa,6ecf319a82079cfd7a196a12c1508914cdc26881153c16cb6385ed6cfca7fd3c,True,HB18-candidate-v1,False

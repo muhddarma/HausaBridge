@@ -1,0 +1,61 @@
+evaluation_id,group_id,category,hausa,english_reference,provenance,benchmark_status,linguistic_rating,corrected_hausa,corrected_reference,reviewer_name,reviewer_notes,source_reference,review_completed,reference_verified,independent_review
+HB18_001,ORD18_001,ordinary,Manomi ya shuka masara da safe.,The farmer planted maize in the morning.,AI-assisted candidate,Quarantine review required,,,,,,,False,False,False
+HB18_002,ORD18_002,ordinary,Motar ta tsaya kusa da gada.,The vehicle stopped near the bridge.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_003,ORD18_003,ordinary,Likita ya duba mara lafiyar.,The doctor examined the patient.,AI-assisted candidate,Quarantine review required,,,,,,,False,False,False
+HB18_004,ORD18_004,ordinary,Ruwan kogin ya ƙaru sosai.,The water level in the river rose considerably.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_005,ORD18_005,ordinary,Mai gyaran takalma ya dawo.,The shoemaker returned.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_006,ORD18_006,ordinary,Daliban sun saurari malamin.,The students listened to the teacher.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_007,ORD18_007,ordinary,An kunna fitila a ɗakin.,A light was switched on in the room.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_008,ORD18_008,ordinary,Kare ya bi mai gidansa.,The dog followed its owner.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_009,ORD18_009,ordinary,Ta zuba madara cikin kofi.,She poured milk into a cup.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_010,ORD18_010,ordinary,Mun jira motar haya na awa ɗaya.,We waited for a taxi for one hour.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_011,ORD18_011,ordinary,Iska ta kaɗa rassan bishiyar.,The wind blew the branches of the tree.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_012,ORD18_012,ordinary,Yarinyar ta ɗebo ruwa daga rijiya.,The girl drew water from the well.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_013,ORD18_013,ordinary,Ma'aikatan sun iso kafin ƙarfe takwas.,The workers arrived before eight o'clock.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_014,ORD18_014,ordinary,An ajiye kayan lambu a firiji.,The vegetables were stored in the refrigerator.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_015,ORD18_015,ordinary,Direban ya rage gudu.,The driver slowed down.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_016,ORD18_016,ordinary,Ɗan kasuwar ya ƙirga kuɗinsa.,The trader counted his money.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_017,ORD18_017,ordinary,Mun tsallaka hanya a hankali.,We crossed the road carefully.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_018,ORD18_018,ordinary,An gyara rufin makarantar.,The school roof was repaired.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_019,ORD18_019,ordinary,Yarinya ta ɗinka rigarta.,The girl sewed her dress.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_020,ORD18_020,ordinary,Jirgin ya sauka lafiya.,The aircraft landed safely.,AI-assisted candidate,Quarantine review required,,,,,,,False,False,False
+HB18_021,FIG18_001,figurative,Ya yi ƙasa da murya.,He lowered his voice.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_022,FIG18_002,figurative,Ta yi masa kallon raini.,She looked at him with contempt.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_023,FIG18_003,figurative,Ya yi nisa a tunani.,He was deep in thought.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_024,FIG18_004,figurative,Maganar ta yi masa nauyi.,He found the matter difficult to bear.,AI-assisted candidate,Quarantine review required,,,,,,,False,False,False
+HB18_025,FIG18_005,figurative,Ta ɗauki abin da muhimmanci.,She took the matter seriously.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_026,FIG18_006,figurative,Ya yi watsi da shawarar.,He disregarded the advice.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_027,FIG18_007,figurative,Abin ya ɗaure masa kai.,The matter left him confused.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_028,FIG18_008,figurative,Ta yi ƙoƙarin ɓoye damuwarta.,She tried to conceal her worries.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_029,FIG18_009,figurative,Ya ɗauki alhakin abin da ya faru.,He accepted responsibility for what happened.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_030,FIG18_010,figurative,Ta yi masa magana cikin zafi.,She spoke to him angrily.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_031,FIG18_011,figurative,Ya tsaya tsayin daka.,He stood firm.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_032,FIG18_012,figurative,Ta yi biris da zargin.,She ignored the accusation.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_033,FIG18_013,figurative,Maganar ta yi mata daɗi.,She was pleased by what was said.,AI-assisted candidate,Quarantine review required,,,,,,,False,False,False
+HB18_034,FIG18_014,figurative,Ya cika da mamaki.,He was astonished.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_035,FIG18_015,figurative,Abin ya dame shi ƙwarai.,The matter troubled him greatly.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_036,FIG18_016,figurative,Ta samu nutsuwa bayan labarin.,She became calm after hearing the news.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_037,FIG18_017,figurative,Ya kau da kai daga matsalar.,He turned his attention away from the problem.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_038,FIG18_018,figurative,Ya yi saurin yanke hukunci.,He was too quick to make a judgment.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_039,FIG18_019,figurative,Ta yi masa nasiha cikin hikima.,She advised him wisely.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_040,FIG18_020,figurative,Ya kasa shawo kan matsalar.,He was unable to overcome the problem.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_041,CON18_001,semantic_contrast,Mai gadin ya ga baƙon.,The guard saw the visitor.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_042,CON18_001,semantic_contrast,Mai gadin bai ga baƙon ba.,The guard did not see the visitor.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_043,CON18_002,semantic_contrast,Sun yarda da sakamakon.,They accepted the result.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_044,CON18_002,semantic_contrast,Ba su yarda da sakamakon ba.,They did not accept the result.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_045,CON18_003,semantic_contrast,An samu maganin cutar.,A treatment for the disease was found.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_046,CON18_003,semantic_contrast,Ba a samu maganin cutar ba.,A treatment for the disease was not found.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_047,CON18_004,semantic_contrast,Ta iya buɗe akwatin.,She was able to open the box.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_048,CON18_004,semantic_contrast,Ba ta iya buɗe akwatin ba.,She was unable to open the box.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_049,CON18_005,semantic_contrast,Mun fahimci dalilin tafiyar.,We understood the reason for the journey.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_050,CON18_005,semantic_contrast,Ba mu fahimci dalilin tafiyar ba.,We did not understand the reason for the journey.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_051,CON18_006,semantic_contrast,An ba shi damar shiga.,He was given permission to enter.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_052,CON18_006,semantic_contrast,Ba a ba shi damar shiga ba.,He was not given permission to enter.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_053,CUL18_001,cultural_context,An kai kayan lefe gidan amarya.,The bridal gifts were taken to the bride's home.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_054,CUL18_002,cultural_context,Sun yi zaman makoki tare da iyalan mamacin.,They joined the deceased person's family in mourning.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_055,CUL18_003,cultural_context,An raba sadaka ga mabukata.,Charity was distributed to people in need.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_056,CUL18_004,cultural_context,Mai masaukin ya kawo wa baƙi ruwa.,The host brought water for the guests.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_057,CUL18_005,cultural_context,An shirya liyafa domin murnar dawowarsa.,A feast was organized to celebrate his return.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_058,CUL18_006,cultural_context,Matasan unguwar sun taimaka wajen gyaran hanya.,The neighborhood youths helped repair the road.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_059,CUL18_007,cultural_context,An nemi albarkar iyaye kafin tafiya.,The parents' blessings were sought before the journey.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
+HB18_060,CUL18_008,cultural_context,Sun kai ziyara ga iyalan da suka yi rashin ɗan uwa.,They visited the family that had lost a relative.,AI-assisted candidate,Pending linguistic validation,,,,,,,False,False,False
