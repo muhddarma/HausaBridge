@@ -1,0 +1,8 @@
+requirement,passed
+Original corpus preserved,True
+Protected dataset preserved,True
+Human review completed for all candidates,False
+Eligible training candidates available,False
+All provisional partitions present,True
+Explicit training authorization granted,False
+Independent unseen benchmark established,False

@@ -1,0 +1,6 @@
+component,version
+Python,3.13.18
+Pandas,2.2.3
+NumPy,2.4.6
+Matplotlib,3.10.0
+ipywidgets,7.7.1

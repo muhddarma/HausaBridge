@@ -1,0 +1,5 @@
+category,candidates,human_reviewed,linguistic_quality_confirmed,permission_verified,technical_screening_pass,eligible_for_authorization,training_approved
+cultural_context,20,0,0,0,20,0,0
+figurative,60,0,0,0,60,0,0
+ordinary,80,0,0,0,79,0,0
+semantic_contrast,40,0,0,0,40,0,0

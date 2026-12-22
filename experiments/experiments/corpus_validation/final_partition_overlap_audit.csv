@@ -1,0 +1,4 @@
+split_a,split_b,records_a,records_b,shared_sources,shared_targets,shared_groups,shared_clusters
+train,validation,150,19,0,0,0,0
+train,test,150,23,0,0,0,0
+validation,test,19,23,0,0,0,0

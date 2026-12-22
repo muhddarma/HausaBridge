@@ -1,0 +1,5 @@
+category,records,construction_groups,unique_normalized_sources,unique_normalized_targets,source_vocabulary_size,records_per_group
+cultural_context,20,10,20,20,42,2.0
+figurative,60,20,60,60,54,3.0
+ordinary,80,10,80,80,31,8.0
+semantic_contrast,40,10,40,40,36,4.0
