@@ -1,0 +1,4 @@
+test_id,hausa,pretrained_translation,adapted_translation,translations_identical,both_outputs_nonempty,human_quality_verified
+SYS28_001,Ina kwana?,Where do you sleep?,Where do you sleep?,True,True,False
+SYS28_002,Ina son koyon ilimin kwamfuta.,I loved learning computer science.,I like to learn computer science.,False,True,False
+SYS28_003,Ina kasuwa take?,Where is the market?,Where is the market?,True,True,False

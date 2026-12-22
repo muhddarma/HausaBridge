@@ -1,0 +1,12 @@
+limitation,implication
+Translation quality,Outputs may contain linguistic and semantic errors.
+Language direction,Only Hausa-to-English translation is supported.
+Language identification,Input validation does not prove text is Hausa.
+Input length,Long inputs are rejected rather than silently truncated.
+Output length,Generated translations may reach the configured token limit.
+Evaluation,Functional tests do not establish translation accuracy.
+Performance,Generation timings are specific to the current runtime.
+Deployment,The prototype has not undergone production security testing.
+Application startup,Exported translation logic was tested using the loaded model.
+Model licensing,NLLB licensing restrictions must be respected.
+Privacy,No explicit persistent user-input logging is implemented.

@@ -1,0 +1,13 @@
+test_case,expected_acceptance,actual_acceptance,passed,message
+Valid Hausa,True,True,True,Accepted
+Empty input,False,False,True,Please enter Hausa text.
+Whitespace only,False,False,True,Please enter Hausa text.
+Numeric input,False,False,True,Input must contain letters.
+Punctuation only,False,False,True,Input must contain letters.
+Invalid data type,False,False,True,Input must be text.
+Character limit,False,False,True,Input exceeds the character limit.
+Token limit,False,False,True,Input contains 129 tokens. Maximum allowed: 128. Please shorten the sentence.
+Hausa orthography,True,True,True,Accepted
+Multiline text,True,True,True,Accepted
+Extra whitespace,True,True,True,Accepted
+Negative sentence,True,True,True,Accepted

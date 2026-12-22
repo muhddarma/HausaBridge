@@ -1,0 +1,5 @@
+test_case,expected_rejection,actual_rejection,error_type,error_message,passed
+Empty input,True,True,ValueError,Please enter Hausa text.,True
+Invalid model,True,True,ValueError,Unsupported model selection.,True
+Invalid type,True,True,ValueError,Input must be text.,True
+Excessive input,True,True,ValueError,Input exceeds the character limit.,True

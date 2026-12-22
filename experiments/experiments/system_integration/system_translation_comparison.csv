@@ -1,0 +1,11 @@
+test_id,category,hausa,translation_baseline,generation_seconds_baseline,translation_adapted,generation_seconds_adapted,translation_changed,generation_time_change,human_improvement_verified
+SYS28_001,Greeting,Ina kwana?,Where do you sleep?,2.011412835999977,Where do you sleep?,0.15142722699999922,False,-1.8599856089999776,False
+SYS28_002,Ordinary language,Ina son koyon ilimin kwamfuta.,I loved learning computer science.,0.12934977500003697,I like to learn computer science.,0.18232101000000966,True,0.052971234999972694,False
+SYS28_003,Question,Ina kasuwa take?,Where is the market?,0.1063919089999672,Where is the market?,0.1443637539999827,False,0.03797184500001549,False
+SYS28_004,Negation,Ba na son shan ruwa mai sanyi.,I didn't like drinking cold water.,0.18372046400008912,I don't like drinking cold water.,0.21401980899997852,True,0.0302993449998894,False
+SYS28_005,Past tense,Mun je makaranta jiya.,We went to school yesterday.,0.11721103900003982,We went to school yesterday.,0.17166595899993808,False,0.054454919999898266,False
+SYS28_006,Future tense,Za mu tafi Kano gobe.,We will go to Kano tomorrow.,0.13262479299999086,We will go to Kano tomorrow.,0.1787863519999746,False,0.046161558999983754,False
+SYS28_007,Hausa orthography,Yara suna ɗaukar littattafai.,Children take books.,0.08878369000001385,Children take books.,0.12637519099996553,False,0.03759150099995168,False
+SYS28_008,Numerical expression,Na sayi buhunan shinkafa guda uku.,I bought three bags of rice.,0.14449415399997179,I bought three bags of rice.,0.21192152599996916,False,0.06742737199999738,False
+SYS28_009,Figurative expression,"Komai nisan jifa, ƙasa zai faɗo.","No matter how far away a stone is, it will fall.",0.21053804500002116,"No matter how far away a stone is, the earth will fall.",0.32436745500001507,True,0.11382940999999391,False
+SYS28_010,Longer sentence,Muna amfani da kwamfuta domin gudanar da bincike da inganta iliminmu.,We use computers to conduct research and improve our knowledge.,0.1871777320000092,We use computers to conduct research and improve our knowledge.,0.2607866109999577,False,0.0736088789999485,False

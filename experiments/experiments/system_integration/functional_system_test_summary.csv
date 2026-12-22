@@ -1,0 +1,8 @@
+test_suite,total_tests,passed_tests,failed_tests,pass_rate_percent
+Input validation,12,12,0,100.0
+Model integration,20,20,0,100.0
+Comparison mode,3,3,0,100.0
+Repeatability,2,2,0,100.0
+Error handling,4,4,0,100.0
+Application handler,5,5,0,100.0
+Exported application logic,2,2,0,100.0

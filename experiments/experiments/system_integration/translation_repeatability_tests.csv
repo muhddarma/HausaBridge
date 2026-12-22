@@ -1,0 +1,3 @@
+model,first_translation,second_translation,identical_outputs,sampling_enabled,same_runtime
+Pretrained NLLB,I loved learning computer science.,I loved learning computer science.,True,False,True
+Day12 LoRA,I like to learn computer science.,I like to learn computer science.,True,False,True

@@ -1,0 +1,11 @@
+test_id,category,hausa,purpose,human_validated,training_allowed
+SYS28_001,Greeting,Ina kwana?,Functional system testing,False,False
+SYS28_002,Ordinary language,Ina son koyon ilimin kwamfuta.,Functional system testing,False,False
+SYS28_003,Question,Ina kasuwa take?,Functional system testing,False,False
+SYS28_004,Negation,Ba na son shan ruwa mai sanyi.,Functional system testing,False,False
+SYS28_005,Past tense,Mun je makaranta jiya.,Functional system testing,False,False
+SYS28_006,Future tense,Za mu tafi Kano gobe.,Functional system testing,False,False
+SYS28_007,Hausa orthography,Yara suna ɗaukar littattafai.,Functional system testing,False,False
+SYS28_008,Numerical expression,Na sayi buhunan shinkafa guda uku.,Functional system testing,False,False
+SYS28_009,Figurative expression,"Komai nisan jifa, ƙasa zai faɗo.",Functional system testing,False,False
+SYS28_010,Longer sentence,Muna amfani da kwamfuta domin gudanar da bincike da inganta iliminmu.,Functional system testing,False,False

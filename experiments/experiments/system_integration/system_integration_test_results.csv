@@ -1,0 +1,21 @@
+test_id,category,hausa,model,translation,source_tokens,generated_tokens,generation_seconds,output_limit_reached,eos_present,device,execution_successful,error_message,human_quality_verified
+SYS28_001,Greeting,Ina kwana?,Pretrained NLLB,Where do you sleep?,5,7,2.011412835999977,False,True,cuda,True,,False
+SYS28_001,Greeting,Ina kwana?,Day12 LoRA,Where do you sleep?,5,7,0.15142722699999922,False,True,cuda,True,,False
+SYS28_002,Ordinary language,Ina son koyon ilimin kwamfuta.,Pretrained NLLB,I loved learning computer science.,10,8,0.12934977500003697,False,True,cuda,True,,False
+SYS28_002,Ordinary language,Ina son koyon ilimin kwamfuta.,Day12 LoRA,I like to learn computer science.,10,9,0.18232101000000966,False,True,cuda,True,,False
+SYS28_003,Question,Ina kasuwa take?,Pretrained NLLB,Where is the market?,6,7,0.1063919089999672,False,True,cuda,True,,False
+SYS28_003,Question,Ina kasuwa take?,Day12 LoRA,Where is the market?,6,7,0.1443637539999827,False,True,cuda,True,,False
+SYS28_004,Negation,Ba na son shan ruwa mai sanyi.,Pretrained NLLB,I didn't like drinking cold water.,10,11,0.18372046400008912,False,True,cuda,True,,False
+SYS28_004,Negation,Ba na son shan ruwa mai sanyi.,Day12 LoRA,I don't like drinking cold water.,10,11,0.21401980899997852,False,True,cuda,True,,False
+SYS28_005,Past tense,Mun je makaranta jiya.,Pretrained NLLB,We went to school yesterday.,7,8,0.11721103900003982,False,True,cuda,True,,False
+SYS28_005,Past tense,Mun je makaranta jiya.,Day12 LoRA,We went to school yesterday.,7,8,0.17166595899993808,False,True,cuda,True,,False
+SYS28_006,Future tense,Za mu tafi Kano gobe.,Pretrained NLLB,We will go to Kano tomorrow.,8,9,0.13262479299999086,False,True,cuda,True,,False
+SYS28_006,Future tense,Za mu tafi Kano gobe.,Day12 LoRA,We will go to Kano tomorrow.,8,9,0.1787863519999746,False,True,cuda,True,,False
+SYS28_007,Hausa orthography,Yara suna ɗaukar littattafai.,Pretrained NLLB,Children take books.,8,6,0.08878369000001385,False,True,cuda,True,,False
+SYS28_007,Hausa orthography,Yara suna ɗaukar littattafai.,Day12 LoRA,Children take books.,8,6,0.12637519099996553,False,True,cuda,True,,False
+SYS28_008,Numerical expression,Na sayi buhunan shinkafa guda uku.,Pretrained NLLB,I bought three bags of rice.,14,10,0.14449415399997179,False,True,cuda,True,,False
+SYS28_008,Numerical expression,Na sayi buhunan shinkafa guda uku.,Day12 LoRA,I bought three bags of rice.,14,10,0.21192152599996916,False,True,cuda,True,,False
+SYS28_009,Figurative expression,"Komai nisan jifa, ƙasa zai faɗo.",Pretrained NLLB,"No matter how far away a stone is, it will fall.",14,15,0.21053804500002116,False,True,cuda,True,,False
+SYS28_009,Figurative expression,"Komai nisan jifa, ƙasa zai faɗo.",Day12 LoRA,"No matter how far away a stone is, the earth will fall.",14,16,0.32436745500001507,False,True,cuda,True,,False
+SYS28_010,Longer sentence,Muna amfani da kwamfuta domin gudanar da bincike da inganta iliminmu.,Pretrained NLLB,We use computers to conduct research and improve our knowledge.,16,13,0.1871777320000092,False,True,cuda,True,,False
+SYS28_010,Longer sentence,Muna amfani da kwamfuta domin gudanar da bincike da inganta iliminmu.,Day12 LoRA,We use computers to conduct research and improve our knowledge.,16,13,0.2607866109999577,False,True,cuda,True,,False

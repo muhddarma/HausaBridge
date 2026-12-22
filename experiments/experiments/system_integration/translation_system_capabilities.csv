@@ -1,0 +1,17 @@
+capability,implemented_or_verified
+Hausa-English translation,True
+Pretrained model selection,True
+LoRA model selection,True
+Side-by-side comparison,True
+Input validation,True
+Token length validation,True
+Generation timing,True
+Adapter fingerprint verification,True
+Concurrent adapter access protection,True
+Gradio interface construction,True
+Standalone Python source export,True
+English-Hausa translation,False
+Independent language identification,False
+Human-verified accuracy,False
+Production deployment,False
+Independent application startup test,False

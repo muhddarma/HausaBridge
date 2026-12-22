@@ -1,0 +1,6 @@
+test_case,mode,pretrained_output_available,adapted_output_available,status_available,passed
+Pretrained mode,Pretrained NLLB,True,False,True,True
+Adapted mode,Day12 LoRA,False,True,True,True
+Comparison mode,Compare both,True,True,True,True
+Empty input,Compare both,False,False,True,True
+Invalid selection,Invalid,False,False,True,True

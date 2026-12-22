@@ -1,0 +1,25 @@
+{
+  "research_day": 29,
+  "model_id": "facebook/nllb-200-distilled-600M",
+  "model_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "adapter_sha256": "98391e451fed54d96df463d25d016afef0cd7b0a5be8fa108d820ea1cfcfe0f2",
+  "adapter_config_sha256": "ff21c1cff0de2a5cdc394399a1bc50aaf41c3ceaafe4f9f182a29ebc0c1d1190",
+  "system_configuration_sha256": "4b487525b399656f14e0fb67a06cd9fc51d92288dcadcd4b7be4282fbf0fda2e",
+  "application_source_sha256": "29cf87ee0fd1aeb50e330ea815af7e9e8717ff79b1ff3a6539525cb78e932912",
+  "system_summary_sha256": "cef5107f001469c4cdd86ca7cbae3889f58388ab1442d75d287403918e5c03ee",
+  "functional_tests": 48,
+  "passed_functional_tests": 48,
+  "additional_training_required": false,
+  "additional_model_inference_required": false,
+  "planned_analysis": [
+    "Historical research artifact inventory",
+    "Cross-day fingerprint verification",
+    "Dataset provenance and training authorization",
+    "Model lineage verification",
+    "Statistical evidence verification",
+    "Application implementation audit",
+    "Reproducibility assessment",
+    "Final research claim verification"
+  ],
+  "production_deployment_completed": false
+}

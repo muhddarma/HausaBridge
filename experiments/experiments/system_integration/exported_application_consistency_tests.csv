@@ -1,0 +1,3 @@
+model,notebook_translation,exported_application_translation,outputs_identical,generation_seconds,standalone_constructor_tested
+Pretrained NLLB,I love to read.,I love to read.,True,0.2936722040000177,False
+Day12 LoRA,I love to read.,I love to read.,True,0.20929504399998677,False
