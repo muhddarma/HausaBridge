@@ -1,0 +1,24 @@
+{
+  "research_day": 28,
+  "model_id": "facebook/nllb-200-distilled-600M",
+  "model_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "adapter_sha256": "98391e451fed54d96df463d25d016afef0cd7b0a5be8fa108d820ea1cfcfe0f2",
+  "adapter_config_sha256": "ff21c1cff0de2a5cdc394399a1bc50aaf41c3ceaafe4f9f182a29ebc0c1d1190",
+  "source_language": "hau_Latn",
+  "target_language": "eng_Latn",
+  "max_source_length": 128,
+  "max_new_tokens": 128,
+  "num_beams": 1,
+  "computational_summary_sha256": "90ccae35b7c763ee3f8daad5a46001f6ffc1a5fdd5d005165532c40c99f07128",
+  "recommended_initial_batch_size": 1,
+  "additional_training_required": false,
+  "planned_analysis": [
+    "Translation pipeline integration",
+    "Pretrained and adapted model selection",
+    "Input validation",
+    "Interactive translation prototype",
+    "Error handling",
+    "System smoke testing"
+  ],
+  "production_deployment_completed": false
+}

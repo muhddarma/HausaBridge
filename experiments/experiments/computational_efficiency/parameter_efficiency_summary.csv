@@ -1,0 +1,2 @@
+base_parameters,adapter_parameters,combined_parameters,adapter_parameter_percent,parameter_overhead_percent,historical_lora_rank,historical_lora_alpha,additional_optimizer_steps
+615073792,1179648,616253440,0.1914225419983051,0.19178967066117492,8,16,0

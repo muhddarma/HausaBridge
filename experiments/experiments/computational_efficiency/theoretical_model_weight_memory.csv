@@ -1,0 +1,5 @@
+precision,base_weight_memory_gib,fp32_adapter_memory_mib,combined_weight_memory_gib,activation_memory_included,quantization_overhead_included,actual_quantized_inference_performed,estimate_only
+FP32,2.2913284301757812,4.5,2.2957229614257812,False,False,False,True
+FP16,1.1456642150878906,4.5,1.1500587463378906,False,False,False,True
+INT8,0.5728321075439453,4.5,0.5772266387939453,False,False,False,True
+INT4,0.28641605377197266,4.5,0.29081058502197266,False,False,False,True

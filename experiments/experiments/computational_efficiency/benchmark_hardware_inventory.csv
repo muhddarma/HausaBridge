@@ -1,0 +1,12 @@
+component,value
+Operating system,Linux-6.6.159+-x86_64-with-glibc2.39
+Python,3.13.18
+Processor architecture,x86_64
+Logical CPU cores,2
+PyTorch CPU threads,1
+System RAM GiB,12.6714
+Inference device,cuda
+Precision,FP32
+GPU name,Tesla T4
+GPU memory GiB,14.5632
+CUDA version,13.0

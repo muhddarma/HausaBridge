@@ -1,0 +1,3 @@
+model,base_parameters,adapter_parameters,total_parameters,trainable_inference_parameters,parameter_storage_mib
+Pretrained NLLB,615073792,0,615073792,0,2346.3203125
+Day12 LoRA,615073792,1179648,616253440,0,2350.8203125

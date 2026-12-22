@@ -1,0 +1,13 @@
+benchmark_id,hausa,source_words,source_characters,purpose,human_quality_validated,training_allowed,source_tokens
+BENCH27_001,Ina son koyon sabon abu.,5,24,Computational benchmarking only,False,False,9
+BENCH27_002,Yara suna tafiya zuwa makaranta.,5,32,Computational benchmarking only,False,False,8
+BENCH27_003,Mun sayi kayan abinci daga kasuwa.,6,34,Computational benchmarking only,False,False,10
+BENCH27_004,Malamin ya bayyana darasin sosai.,5,33,Computational benchmarking only,False,False,10
+BENCH27_005,Da safe muka tashi domin yin aiki.,7,34,Computational benchmarking only,False,False,10
+BENCH27_006,Manomi yana shuka masara a gonarsa.,6,35,Computational benchmarking only,False,False,13
+BENCH27_007,Bayan an gama aiki muka koma gida.,7,34,Computational benchmarking only,False,False,10
+BENCH27_008,Dalibai suna karanta littattafai a dakin karatu.,7,48,Computational benchmarking only,False,False,12
+BENCH27_009,Idan aka samu lokaci za mu ziyarci abokanmu.,8,44,Computational benchmarking only,False,False,13
+BENCH27_010,Muna amfani da kwamfuta domin gudanar da bincike.,8,49,Computational benchmarking only,False,False,12
+BENCH27_011,Mutane da yawa sun halarci taron da aka shirya.,9,47,Computational benchmarking only,False,False,13
+BENCH27_012,Yana da muhimmanci mu kula da ingancin bayanan bincike.,9,55,Computational benchmarking only,False,False,13

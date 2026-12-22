@@ -1,0 +1,10 @@
+limitation,implication
+Single hardware environment,Results may differ on other devices
+Ten measured trials per condition,Tail latency estimates have limited precision
+Shared base model residency,Memory results do not represent isolated deployments
+Different generated output lengths,Latency differences cannot be attributed solely to LoRA
+Generation-only timing,Tokenization and decoding overhead are excluded
+CPU RSS snapshots,CPU peak memory was not measured
+Theoretical quantization estimates,Actual quantized model performance was not tested
+Synthetic computational inputs,Workload may not represent real-world usage
+No translation quality annotations,Efficiency does not establish semantic accuracy

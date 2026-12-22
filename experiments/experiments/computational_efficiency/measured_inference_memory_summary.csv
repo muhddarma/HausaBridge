@@ -1,0 +1,7 @@
+model,batch_size,device,mean_process_rss_before_mib,mean_process_rss_after_mib,mean_process_rss_change_mib,mean_gpu_peak_allocated_mib,maximum_gpu_peak_allocated_mib,mean_gpu_incremental_peak_mib,gpu_measurement_available,cpu_peak_memory_measured,shared_model_residency
+Day12 LoRA,1,cuda,2390.609765625,2390.609765625,0.0,2372.81064453125,2373.72900390625,5.82041015625,True,False,True
+Day12 LoRA,2,cuda,2390.669140625,2390.669140625,0.0,2379.25693359375,2380.54443359375,12.26669921875,True,False,True
+Day12 LoRA,4,cuda,2390.72109375,2390.721484375,0.000390625,2392.4240234375,2394.0927734375,25.4337890625,True,False,True
+Pretrained NLLB,1,cuda,2390.611328125,2390.611328125,0.0,2372.86689453125,2373.72900390625,5.87666015625,True,False,True
+Pretrained NLLB,2,cuda,2390.669140625,2390.66953125,0.000390625,2379.36943359375,2380.91943359375,12.37919921875,True,False,True
+Pretrained NLLB,4,cuda,2390.72109375,2390.72109375,0.0,2392.9490234375,2394.8427734375,25.9587890625,True,False,True

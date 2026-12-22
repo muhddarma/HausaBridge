@@ -1,0 +1,16 @@
+integrity_check,passed
+Historical artifact integrity,True
+Historical adapter fingerprint,True
+Original base parameter count,True
+Original adapter parameter count,True
+Combined parameter accounting,True
+Benchmark input fingerprint,True
+All measured trials retained,True
+Unique measured trial identities,True
+Warm-up trials excluded,True
+Positive measured latency,True
+Paired benchmark accounting,True
+Adapter weights unchanged,True
+All model parameters frozen,True
+No additional optimizer updates,True
+Eight verified figures,True
