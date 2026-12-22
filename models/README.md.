@@ -1,1695 +1,2491 @@
-# HausaBridge
+# HausaBridge — Model Documentation
 
-## Advancing Hausa–English Neural Machine Translation Through Linguistic and Semantic Research
+## Low-Resource Hausa–English Neural Machine Translation
 
 **Researcher:** Darma  
-**Research Area:** Artificial Intelligence, Natural Language Processing and Low-Resource Neural Machine Translation  
-**Current Milestone:** Day 13 — Comparative Figurative Translation Evaluation  
-**Primary Architecture:** NLLB-200 Distilled 600M  
-**Project Status:** Active Research and Development  
-**License:** MIT — Original Project Code Only
+**Project:** HausaBridge  
+**Research Programme:** Days 1–30  
+**Primary Model:** NLLB-200 Distilled 600M  
+**Adaptation Method:** Low-Rank Adaptation (LoRA)  
+**Research Status:** Independent Exploratory Research  
+
+![PyTorch](https://img.shields.io/badge/Framework-PyTorch-EE4C2C)
+![Transformers](https://img.shields.io/badge/Hugging%20Face-Transformers-yellow)
+![NLLB](https://img.shields.io/badge/Model-NLLB--200-blue)
+![LoRA](https://img.shields.io/badge/Adaptation-LoRA-green)
+![PEFT](https://img.shields.io/badge/Fine--Tuning-PEFT-purple)
+![Safetensors](https://img.shields.io/badge/Serialization-Safetensors-orange)
+![Research](https://img.shields.io/badge/Status-Exploratory-darkgreen)
 
 ---
 
-# 1. Project Overview
+## 1. Overview
 
-HausaBridge is an independent artificial intelligence research project investigating the challenges of Hausa–English neural machine translation, with particular emphasis on figurative language, cultural expressions, traditional proverbs and semantic preservation.
+This directory documents the machine learning models, parameter-efficient adaptation methods, model configurations and historical adapter artifacts investigated throughout the HausaBridge 30-day artificial intelligence research programme.
 
-The project combines theoretical learning, practical implementation, controlled experimentation, responsible dataset development, transformer architecture analysis, parameter-efficient fine-tuning and quantitative and qualitative evaluation.
+HausaBridge investigates low-resource Hausa–English neural machine translation through pretrained multilingual transformer models and controlled parameter-efficient fine-tuning.
 
-Rather than focusing exclusively on producing grammatically fluent translations, HausaBridge investigates whether machine translation systems accurately preserve the intended meaning, cultural context and underlying message of Hausa expressions.
+The model research component emphasizes:
 
-The project follows an incremental, research-oriented methodology emphasizing reproducibility, transparency, experimental integrity and responsible artificial intelligence development.
+- Multilingual neural machine translation.
+- Transformer architecture investigation.
+- Tokenization and contextual representations.
+- Attention mechanism analysis.
+- Parameter-efficient fine-tuning.
+- Controlled model adaptation.
+- Training and validation integrity.
+- Checkpoint preservation.
+- Model lineage verification.
+- Comparative translation evaluation.
+- Statistical uncertainty.
+- Computational efficiency.
+- Functional translation system integration.
+- Reproducible model management.
+- Responsible artificial intelligence development.
 
----
-
-# 2. Research Motivation
-
-Hausa is widely spoken across West Africa, yet it remains comparatively underrepresented in modern natural language processing research and multilingual artificial intelligence systems.
-
-Existing machine translation systems may struggle with:
-
-- Traditional Hausa proverbs.
-- Figurative expressions.
-- Cultural references.
-- Context-dependent meanings.
-- Semantic ambiguity.
-- Idiomatic language.
-- Linguistic variation.
-- Hausa orthographic characters.
-- Preservation of implicit meaning.
-
-As a native Hausa speaker, the researcher brings linguistic familiarity and cultural understanding to the investigation.
-
-HausaBridge aims to explore these challenges through systematic experimentation and contribute toward more inclusive multilingual artificial intelligence.
+HausaBridge is an exploratory research project rather than a production-ready translation service.
 
 ---
 
-# 3. Research Objectives
+## 2. Model Research Objectives
 
-The primary objectives of HausaBridge are to:
+The principal model research objectives are to:
 
-1. Investigate pretrained Hausa–English neural machine translation performance.
-2. Identify weaknesses in figurative and culturally dependent translation.
-3. Understand transformer architecture and multilingual tokenization.
-4. Develop structured Hausa linguistic research datasets.
-5. Investigate automatic translation evaluation metrics.
-6. Examine the relationship between lexical similarity and semantic correctness.
-7. Evaluate context-assisted translation approaches.
-8. Understand neural network optimization and backpropagation.
-9. Investigate responsible low-resource corpus development.
-10. Implement parameter-efficient fine-tuning using LoRA.
-11. Evaluate whether ordinary-language adaptation transfers to figurative translation.
-12. Investigate linguistic errors through human semantic evaluation.
-13. Develop reproducible research experiments.
-14. Explore pathways toward improved low-resource language representation in artificial intelligence.
-
----
-
-# 4. Research Questions
-
-HausaBridge investigates the following questions:
-
-- How effectively does pretrained NLLB translate ordinary Hausa sentences?
-- Why do machine translation systems struggle with traditional Hausa proverbs?
-- Can lexical evaluation metrics accurately measure figurative translation quality?
-- Does semantic similarity reliably distinguish correct meanings from contradictions?
-- Can additional context improve culturally dependent translation?
-- How does multilingual tokenization represent Hausa linguistic features?
-- What effect does dataset quality have on translation research?
-- How can data leakage be reduced during dataset partitioning?
-- Can parameter-efficient fine-tuning improve Hausa–English translation?
-- Does adaptation on ordinary sentences transfer to figurative-language translation?
-- How closely do automatic evaluation metrics correspond to human linguistic judgments?
+1. Investigate pretrained multilingual translation models.
+2. Examine Hausa and English tokenization behaviour.
+3. Explore contextual word representations.
+4. Investigate transformer attention mechanisms.
+5. Understand encoder-decoder architectures.
+6. Examine model parameter counts.
+7. Investigate theoretical model memory requirements.
+8. Understand trainable and frozen parameters.
+9. Explore Low-Rank Adaptation.
+10. Conduct controlled NLLB fine-tuning.
+11. Preserve historical adapter checkpoints.
+12. Verify model and adapter identity.
+13. Compare pretrained and adapted translation performance.
+14. Investigate linguistic robustness.
+15. Assess statistical uncertainty.
+16. Investigate inference efficiency.
+17. Integrate the research models into a functional application.
+18. Preserve reproducible model research evidence.
 
 ---
 
-# 5. Technology Stack
+## 3. Model Inventory
 
-| Technology | Research Application |
+HausaBridge investigates the following model conditions.
+
+| Model | Research Role |
 |---|---|
-| Python | Research implementation |
-| PyTorch | Neural network development |
-| Hugging Face Transformers | Pretrained transformer models |
-| NLLB-200 | Hausa–English machine translation |
-| PEFT | Parameter-efficient fine-tuning |
-| LoRA | Low-rank adaptation |
-| Sentence Transformers | Semantic representation |
-| MiniLM | Sentence embeddings |
+| M2M100 | Foundational multilingual transformer investigation |
+| Pretrained NLLB-200 Distilled 600M | Principal translation baseline |
+| NLLB with Day 12 LoRA adapter | Historically adapted translation model |
+
+The LoRA-adapted model is not a separately pretrained language model.
+
+It consists of the original pretrained NLLB model combined with a trained parameter-efficient adapter.
+
+---
+
+## 4. Model Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Model research programming |
+| PyTorch | Deep learning and tensor computation |
+| Hugging Face Transformers | Transformer model implementation |
+| Hugging Face PEFT | Parameter-efficient adaptation |
+| NLLB-200 | Multilingual machine translation |
+| M2M100 | Foundational multilingual translation investigation |
+| LoRA | Low-rank model adaptation |
+| SentencePiece | Subword tokenization |
+| Tokenizers | Tokenization implementation |
+| Accelerate | Model loading and execution support |
+| Safetensors | Adapter tensor serialization |
+| NumPy | Numerical analysis |
+| Pandas | Model research evidence management |
 | SacreBLEU | Translation evaluation |
-| BLEU | Lexical evaluation |
-| chrF | Character-level evaluation |
-| NumPy | Numerical computation |
-| Pandas | Dataset management |
-| SciPy | Statistical analysis |
-| Scikit-learn | Dataset partitioning |
-| Matplotlib | Research visualization |
-| Safetensors | Model weight serialization |
-| Google Colab | Experimental computing |
-| Google Drive | Persistent research backups |
-| GitHub | Research documentation and version control |
+| Matplotlib | Model research visualization |
+| Gradio | Translation application integration |
+| Google Colab | Experimental computing environment |
+| Google Drive | Persistent checkpoint preservation |
+| SHA-256 | Model artifact fingerprint verification |
+
+Exact package versions are preserved in the corresponding experimental configuration and environment artifacts.
 
 ---
 
-# 6. Research Progress
+## 5. Principal Research Model
 
-| Day | Research Milestone | Status |
-|---|---|---|
-| 01 | Baseline Hausa–English Translation | Completed |
-| 02 | Tokenization and Dataset Development | Completed |
-| 03 | Transformer Architecture and Evaluation | Completed |
-| 04 | Semantic Evaluation and Dataset Expansion | Completed |
-| 05 | Context-Assisted Translation | Completed |
-| 06 | Neural Networks and Backpropagation | Completed |
-| 07 | Translation Training and Fine-Tuning Preparation | Completed |
-| 08 | Corpus Discovery and Data Collection | Completed |
-| 09 | Corpus Cleaning and Linguistic Annotation | Completed |
-| 10 | Dataset Splitting and Data Leakage | Completed |
-| 11 | Parameter-Efficient Fine-Tuning and LoRA | Completed |
-| 12 | Responsible Corpus Preparation and LoRA Fine-Tuning | Clean-run completion reported |
-| 13 | Pretrained versus Fine-Tuned Figurative Translation Evaluation | In progress |
-| 14 | Linguistic Error Analysis and Human Evaluation | Planned |
+The principal model used during controlled adaptation and comparative translation evaluation is:
 
----
+`facebook/nllb-200-distilled-600M`
 
-# 7. Detailed Research History
+NLLB stands for No Language Left Behind.
 
-## Day 1 — Baseline Hausa–English Translation
+NLLB was developed as part of Meta AI's multilingual machine translation research initiative.
 
-### Objective
-
-Establish an initial machine translation baseline and investigate differences between ordinary and figurative Hausa expressions.
-
-### Research Activities
-
-- Initialized the pretrained NLLB translation model.
-- Implemented Hausa–English translation functions.
-- Evaluated ordinary Hausa sentences.
-- Investigated traditional Hausa proverbs.
-- Introduced a structured translation evaluation rubric.
-- Identified preliminary semantic translation weaknesses.
-
-### Experimental Results
-
-| Evaluation | Weighted Score |
-|---|---:|
-| Initial ordinary sentence evaluation | 85.71% |
-| Initial proverb evaluation | 33.33% |
-| Initial combined evaluation | 70.00% |
-| Expanded ordinary sentence evaluation | 85.71% |
-| Expanded proverb evaluation | 16.67% |
-| Expanded combined evaluation | 53.85% |
-
-These preliminary results used AI-assisted evaluation and should not be interpreted as independently validated human performance estimates.
-
-### Research Finding
-
-Pretrained translation demonstrated stronger performance on ordinary Hausa sentences than on culturally dependent figurative expressions.
-
-**Notebook:** [Day 1 — Baseline Translation](notebooks/01_baseline_translation.ipynb)
-
----
-
-## Day 2 — Tokenization and Dataset Development
-
-### Objective
-
-Investigate multilingual tokenization, embedding representations and structured Hausa proverb evaluation.
-
-### Research Activities
-
-- Compared Hausa and English tokenization.
-- Investigated multilingual token representations.
-- Examined embedding dimensions.
-- Calculated cosine similarity between Hausa word representations.
-- Expanded the proverb development dataset.
-- Applied a structured semantic rating rubric.
-
-### Tokenization Results
-
-| Measurement | Result |
-|---|---:|
-| Sentence pairs | 5 |
-| Hausa tokens | 31 |
-| English tokens | 34 |
-| Hausa-to-English token ratio | 0.9118 |
-| Embedding dimensions | 1,024 |
-
-### Embedding Similarity
-
-| Word Comparison | Cosine Similarity |
-|---|---:|
-| Karatu — Ilimi | 0.3123 |
-| Karatu — Abinci | 0.1957 |
-| Karatu — Makaranta | 0.3356 |
-
-### Proverb Evaluation
-
-| Measurement | Result |
-|---|---:|
-| Total proverbs | 8 |
-| Correct | 0 |
-| Partially correct | 4 |
-| Incorrect | 4 |
-| Weighted semantic score | 25.00% |
-
-### Research Finding
-
-Multilingual tokenization and embedding similarity provide useful linguistic representations but do not independently establish accurate cultural or semantic understanding.
-
-**Notebook:** [Day 2 — Tokenization and Dataset Development](notebooks/02_tokenization_and_dataset.ipynb)
-
-**Dataset:** [Hausa Proverbs Development](data/hausa_proverbs_development.csv)
-
----
-
-## Day 3 — Transformer Architecture and Evaluation
-
-### Objective
-
-Investigate the internal architecture of NLLB and examine the limitations of automatic translation evaluation metrics.
-
-### Model Architecture
-
-| Component | Configuration |
-|---|---:|
-| Total parameters | 615,073,792 |
-| Encoder layers | 12 |
-| Decoder layers | 12 |
-| Attention heads | 16 |
-| Hidden dimensions | 1,024 |
-| Attention head dimensions | 64 |
-| Feed-forward dimensions | 4,096 |
-| Attention modules | 36 |
-| Attention heads across modules | 576 |
-
-### Attention Investigation
-
-| Measurement | Result |
-|---|---:|
-| Initial EOS attention | 38.34% |
-| Subsequent EOS attention | 55.88% |
-| Increase | Approximately 17.55 percentage points |
-
-### Automatic Metric Stress Test
-
-Reference sentence: **I love reading.**
-
-| Candidate | BLEU | chrF |
-|---|---:|---:|
-| I love reading. | 100.00 | 100.00 |
-| I enjoy studying. | 19.00 | 18.51 |
-| I do not love reading. | 32.47 | 83.45 |
-
-### Proverb Evaluation
-
-| Metric | Result |
-|---|---:|
-| Corpus BLEU | 0.88 |
-| Corpus chrF | 14.02 |
-| Mean sentence BLEU | 3.32 |
-| Mean sentence chrF | 14.63 |
-| Weighted human semantic score | 25.00% |
-
-### Metric Correlation
-
-| Metric | Pearson | Spearman |
-|---|---:|---:|
-| BLEU | 0.1302 | -0.1646 |
-| chrF | 0.0002 | 0.0000 |
-
-### Research Finding
-
-Lexical overlap can reward contradictory translations while assigning lower scores to legitimate paraphrases.
-
-Automatic lexical metrics must therefore be interpreted alongside linguistic and semantic evaluation.
-
-**Notebook:** [Day 3 — Transformers and Evaluation](notebooks/03_transformers_and_evaluation.ipynb)
-
-**Dataset:** [Evaluated Hausa Proverbs](data/hausa_proverbs_evaluated.csv)
-
----
-
-## Day 4 — Semantic Evaluation and Dataset Expansion
-
-### Objective
-
-Investigate sentence-level semantic similarity and expand the figurative-language development dataset.
-
-### Semantic Model
-
-`sentence-transformers/all-MiniLM-L6-v2`
-
-**Embedding dimensions:** 384
-
-### Semantic Stress Test
-
-| Candidate Type | Cosine Similarity |
-|---|---:|
-| Paraphrase | 0.5545 |
-| Contradiction | 0.7330 |
-| Unrelated sentence | -0.0027 |
-
-### Dataset Expansion
-
-| Category | Records | Weighted Semantic Score |
-|---|---:|---:|
-| Traditional Hausa proverbs | 14 | 28.57% |
-| AI-assisted contemporary figurative examples | 6 | 91.67% |
-| Combined development dataset | 20 | 47.50% |
-
-### Human Rating Distribution
-
-| Rating | Records |
-|---|---:|
-| Correct | 6 |
-| Partially correct | 7 |
-| Incorrect | 7 |
-
-### Automatic Evaluation
-
-| Metric | Result |
-|---|---:|
-| Mean sentence BLEU | 4.2053 |
-| Mean sentence chrF | 15.7428 |
-| Mean semantic similarity | 0.2624 |
-| Fully correct translations | 30.00% |
-
-### Correlation with Human Ratings
-
-| Metric | Pearson | Spearman |
-|---|---:|---:|
-| BLEU | 0.0282 | 0.0594 |
-| chrF | 0.5412 | 0.5333 |
-| Semantic similarity | 0.0982 | 0.0973 |
-
-### Research Finding
-
-Semantic embeddings can identify related language but may fail to distinguish semantic contradiction from legitimate paraphrasing.
-
-The 20-record dataset is preserved as a protected development resource for subsequent comparative evaluation.
-
-**Notebook:** [Day 4 — Semantic Evaluation and Dataset Expansion](notebooks/04_semantic_evaluation_and_dataset_expansion.ipynb)
-
-**Dataset:** [Protected Figurative Development Dataset](data/hausa_proverbs_semantic_development.csv)
-
----
-
-## Day 5 — Context-Assisted Translation
-
-### Objective
-
-Investigate whether additional linguistic or situational context improves challenging Hausa figurative translations.
-
-### Experimental Conditions
-
-- Condition A: Expression alone.
-- Condition B: Expression with short contextual information.
-- Condition C: Expression with expanded situational context.
-
-### Experimental Results
-
-| Condition | Extraction Success | Omission Rate | Weighted Semantic Score |
-|---|---:|---:|---:|
-| A | 100% | 0% | 10% |
-| B | 60% | 20% | 0% |
-| C | 0% | 80% | 0% |
-
-### Paired Comparison
-
-| Comparison | Improved | Unchanged | Deteriorated |
-|---|---:|---:|---:|
-| Condition B versus A | 0 | 4 | 1 |
-| Condition C versus A | 0 | 4 | 1 |
-
-### Optimization Demonstration
-
-| Measurement | Result |
-|---|---:|
-| Target value | 10 |
-| Initial parameter | 0 |
-| Learning rate | 0.1 |
-| Optimization steps | 20 |
-| Final parameter | 9.884708 |
-| Final loss | 0.013292 |
-| Loss reduction | 99.9867% |
-
-### Research Finding
-
-Providing additional context did not improve the selected challenging expressions under the tested experimental conditions.
-
-Longer contextual inputs introduced additional translation extraction and omission difficulties.
-
-**Notebook:** [Day 5 — Context-Assisted Translation](notebooks/05_context_assisted_translation.ipynb)
-
-### Research Artifacts
-
-- `data/hausa_context_experiment_raw.csv`
-- `data/hausa_context_experiment_annotated.csv`
-- `data/hausa_context_experiment_summary.csv`
-- `data/hausa_context_experiment_paired.csv`
-
----
-
-## Day 6 — Neural Networks and Backpropagation
-
-### Objective
-
-Develop practical understanding of neural network learning, loss functions, gradient computation and optimization.
-
-### Single-Neuron Experiment
-
-| Measurement | Result |
-|---|---:|
-| Initial prediction | 3.50 |
-| Target | 5.00 |
-| Initial loss | 2.25 |
-| Updated prediction | 3.92 |
-| Updated loss | 1.1664 |
-| Loss reduction | 48.16% |
-
-### Nonlinear Neural Network
-
-Architecture:
-
-`1 → 16 → 16 → 1`
-
-| Configuration | Value |
-|---|---|
-| Activation | ReLU |
-| Training samples | 100 |
-| Trainable parameters | 321 |
-| Optimizer | Adam |
-| Learning rate | 0.01 |
-| Training epochs | 500 |
-
-### Training Results
-
-| Measurement | Result |
-|---|---:|
-| Initial loss | 17.336542 |
-| Final loss | 0.001415 |
-| Loss reduction | 99.9918% |
-
-### Generalization Experiment
-
-| Evaluation | MSE | MAE |
-|---|---:|---:|
-| Interpolation | 0.000895 | 0.028023 |
-| Extrapolation | 15.626312 | 3.319975 |
-
-### Research Finding
-
-A neural network can achieve excellent performance within its training distribution while demonstrating substantially weaker extrapolation performance.
-
-Low training loss does not guarantee reliable generalization.
-
-**Notebook:** [Day 6 — Neural Networks and Backpropagation](notebooks/06_neural_networks_and_backpropagation.ipynb)
-
-**Experiment:** [Quadratic Neural Network](experiments/quadratic/)
-
----
-
-## Day 7 — Translation Training and Fine-Tuning Preparation
-
-### Objective
-
-Investigate translation training preparation, multilingual sequence processing and parameter-efficient adaptation.
+The model supports translation across a large collection of languages, including Hausa.
 
 ### Model Configuration
 
-| Component | Result |
-|---|---:|
-| NLLB parameters | 615,073,792 |
-| Model vocabulary size | 256,206 |
-| Tokenizer vocabulary size | 256,204 |
-| Hausa language token ID | 256,066 |
-| English language token ID | 256,047 |
-
-### Training Batch Preparation
-
-| Measurement | Result |
+| Property | Configuration |
 |---|---|
-| Demonstration sentence pairs | 5 |
-| Source tensor shape | 5 × 12 |
-| Target tensor shape | 5 × 11 |
-| Valid target tokens | 44 |
-| Ignored padding tokens | 11 |
+| Model family | NLLB-200 |
+| Model variant | Distilled 600M |
+| Architecture | Encoder-decoder transformer |
+| Research task | Neural machine translation |
+| Source language | Hausa |
+| Source language code | `hau_Latn` |
+| Target language | English |
+| Target language code | `eng_Latn` |
+| Adaptation method | LoRA |
+| Adaptation framework | Hugging Face PEFT |
+| Deep learning framework | PyTorch |
 
-### Synthetic LoRA Demonstration
+Model documentation:
 
-| Measurement | Result |
-|---|---:|
-| Original matrix parameters | 1,048,576 |
-| LoRA rank | 8 |
-| Adapter parameters | 16,384 |
-| Trainable proportion | 1.5625% |
-| Parameter reduction | 98.4375% |
+https://huggingface.co/facebook/nllb-200-distilled-600M
 
-### Numerical Precision Comparison
-
-| Precision | Loss |
-|---|---:|
-| FP16 | 1.160156 |
-| FP32 | 1.160467 |
-
-### Research Finding
-
-Parameter-efficient adaptation provides a computationally practical alternative to updating every parameter of a large pretrained model.
-
-No NLLB optimizer updates were performed during this preparation stage.
-
-**Notebook:** [Day 7 — Translation Training and Fine-Tuning Preparation](notebooks/07_translation_training_and_finetuning_preparation.ipynb)
-
-**Experiment:** [Fine-Tuning Preparation](experiments/finetuning_preparation/)
-
-**Dataset:** [Translation Demonstration](data/hausa_translation_demonstration.csv)
+The exact parameter count should be obtained from the recorded experimental parameter inventory rather than inferred from the model's commercial name.
 
 ---
 
-## Day 8 — Corpus Discovery and Data Collection
+## 6. Foundational M2M100 Investigation
 
-### Objective
+The early HausaBridge research stages investigated multilingual transformer architecture using M2M100.
 
-Investigate available Hausa–English parallel corpora and evaluate preliminary corpus quality.
+The foundational research examined:
 
-### Investigated Dataset
+- Model vocabulary.
+- Encoder architecture.
+- Decoder architecture.
+- Hidden representations.
+- Attention mechanisms.
+- Feed-forward networks.
+- Parameter counts.
+- Theoretical model weight memory.
 
-`michsethowusu/english-hausa_sentence-pairs_mt560`
+### Previously Recorded Architecture
 
-**Dataset revision:**
-
-`2b194e424d50a2fa2dd22efcbc2608e6307a8df5`
-
-The dataset declares a CC BY 4.0 license. Upstream provenance and redistribution permissions require additional verification.
-
-### Corpus Quality Audit
-
-| Measurement | Result |
+| Property | Recorded Value |
 |---|---:|
-| Sampled records | 100 |
-| Missing records | 0 |
-| Exact duplicates | 0 |
-| Mean Hausa sentence length | 26.93 |
-| Mean English sentence length | 19.21 |
-| Mean length ratio | 1.4650 |
-| Automatically flagged records | 11 |
-| Unflagged records | 89 |
+| Vocabulary size | 256,206 |
+| Hidden dimension | 1,024 |
+| Encoder layers | 12 |
+| Decoder layers | 12 |
+| Encoder attention heads per layer | 16 |
+| Decoder attention heads per layer | 16 |
+| Feed-forward dimension | 4,096 |
+| Attention head dimension | 64 |
+| Total parameters | 615,073,792 |
 
-### Linguistic Review
+These values refer to the foundational M2M100 investigation.
 
-| Measurement | Result |
+They must not automatically be attributed to the later NLLB adaptation model.
+
+### Theoretical Weight Memory
+
+| Precision | Approximate Weight Memory |
 |---|---:|
-| Reviewed records | 20 |
-| Correct | 15 |
-| Partially correct | 4 |
-| Incorrect | 1 |
+| FP32 | 2.29 GiB |
+| FP16 | 1.15 GiB |
+| INT8 | 0.57 GiB |
+| INT4 | 0.29 GiB |
 
-### Quality Screening Performance
+These values represent theoretical parameter storage estimates rather than measured runtime memory.
 
-| Metric | Raw | Adjusted Estimate |
+---
+
+## 7. Model Research Architecture
+
+```mermaid
+flowchart TD
+    A[Hausa Source Text] --> B[Unicode Normalization]
+    B --> C[Multilingual Tokenizer]
+    C --> D[Token IDs and Attention Mask]
+    D --> E[Transformer Encoder]
+    E --> F[Contextual Representations]
+    F --> G[Transformer Decoder]
+    G --> H[English Token Generation]
+    H --> I[English Translation]
+
+    J[Approved Pilot Training Corpus] --> K[Controlled LoRA Training]
+    K --> L[Historical Trained Adapter]
+    L --> E
+    L --> G
+```
+
+This diagram illustrates the conceptual relationship between multilingual translation and parameter-efficient adaptation.
+
+The exact adapter placement is determined by the recorded LoRA configuration.
+
+---
+
+## 8. Model Research Timeline — Days 1–30
+
+### Phase I — Artificial Intelligence and Transformer Foundations
+
+#### Day 1 — Hausa–English Translation Foundations
+
+Research activities included:
+
+- Loading pretrained multilingual translation models.
+- Generating initial Hausa–English translations.
+- Investigating model translation behaviour.
+- Examining Hausa proverb translation.
+- Introducing native-speaker evaluation.
+- Identifying limitations in figurative meaning preservation.
+
+The foundational stage established the initial model investigation.
+
+#### Day 2 — Tokenization and Contextual Embeddings
+
+Research activities included:
+
+- Comparing Hausa and English tokenization.
+- Investigating subword representations.
+- Extracting contextual embeddings.
+- Calculating cosine similarity.
+- Expanding the exploratory proverb evaluation dataset.
+- Investigating relationships between linguistic representations.
+
+The research demonstrated practical use of multilingual model representations.
+
+#### Day 3 — Transformer Architecture and Attention
+
+Research activities included:
+
+- Investigating encoder-decoder architecture.
+- Examining hidden dimensions.
+- Investigating attention heads.
+- Extracting attention matrices.
+- Examining feed-forward layers.
+- Calculating model parameter counts.
+- Estimating theoretical weight memory.
+
+This stage established the architectural foundation for subsequent model adaptation research.
+
+### Phase II — Dataset and Model Evaluation Preparation
+
+#### Days 4–9 — Intermediate Model Research
+
+This phase bridges foundational transformer investigation and controlled experimental preparation.
+
+The broader research programme incorporates:
+
+- Translation evaluation.
+- Dataset quality investigation.
+- Linguistic analysis.
+- Model input preparation.
+- Research integrity.
+- Evaluation contamination prevention.
+
+The exact individual daily activities remain documented in their original research notebooks.
+
+They are not inferred from incomplete historical evidence.
+
+#### Day 10 — Dataset Splitting and Leakage Prevention
+
+Model-related research investigated how dataset partitioning can influence evaluation reliability.
+
+Activities included:
+
+- Conventional random splitting.
+- Group-aware splitting.
+- Cross-partition overlap auditing.
+- Duplicate and similarity detection.
+- Structural integrity assessment.
+
+No translation accuracy improvement was established solely through this partitioning experiment.
+
+### Phase III — Parameter-Efficient Model Adaptation
+
+#### Day 11 — LoRA Adaptation Preparation
+
+Research activities included:
+
+- Investigating low-rank adaptation.
+- Examining trainable parameters.
+- Examining frozen parameters.
+- Investigating adapter configuration.
+- Calculating parameter efficiency.
+- Preparing the controlled fine-tuning workflow.
+
+#### Day 12 — Controlled Pilot LoRA Fine-Tuning
+
+Research activities included:
+
+- Preparing the controlled pilot corpus.
+- Recording training authorization.
+- Establishing dataset partitions.
+- Loading the pretrained NLLB model.
+- Initializing LoRA adapters.
+- Freezing pretrained model parameters.
+- Executing historical optimizer updates.
+- Recording training and validation losses.
+- Preserving epoch checkpoints.
+- Selecting the historical checkpoint.
+- Investigating adapter restoration.
+- Exporting model research artifacts.
+
+This stage produced the historical trained adapter intended for subsequent comparative evaluation.
+
+The final verified Day 12 configuration remains authoritative for the selected training run.
+
+#### Days 13–18 — Post-Training Model Research
+
+This phase extends the historical adaptation experiment toward systematic evaluation.
+
+The broader model research objectives include:
+
+- Historical adapter investigation.
+- Model identity preservation.
+- Checkpoint continuity.
+- Translation analysis.
+- Evaluation preparation.
+- Research artifact preservation.
+
+Exact daily model configurations and numerical findings remain documented in the original research notebooks.
+
+### Phase IV — Comparative Translation Evaluation
+
+#### Day 19 — Exploratory Evaluation Resource Preparation
+
+Model-related activities included:
+
+- Preparing evaluation inputs.
+- Investigating reference translation suitability.
+- Examining potential contamination.
+- Establishing evaluation training-exclusion requirements.
+- Preparing matched model evaluation conditions.
+
+#### Day 20 — Pretrained NLLB Baseline Evaluation
+
+Research activities included:
+
+- Restoring the pretrained model.
+- Loading the recorded tokenizer.
+- Generating baseline translations.
+- Calculating automatic evaluation metrics.
+- Preserving model configurations.
+- Exporting baseline predictions.
+
+#### Day 21 — Protected Evaluation Overlap Audit
+
+Research activities investigated potential relationships between training and evaluation inputs.
+
+The audit supported evaluation integrity rather than introducing additional model training.
+
+#### Day 22 — Historical LoRA Adapter Evaluation
+
+Research activities included:
+
+- Recovering the historical trained adapter.
+- Verifying adapter fingerprints.
+- Restoring the pretrained model revision.
+- Loading the trained adapter.
+- Generating adapted translations.
+- Calculating automatic translation metrics.
+- Preserving adapted model predictions.
+
+#### Day 23 — Comprehensive Comparative Evaluation
+
+Research activities included:
+
+- Comparing pretrained and adapted predictions.
+- Examining paired metric differences.
+- Investigating translation changes.
+- Consolidating model comparison evidence.
+- Investigating category-level performance.
+
+#### Day 24 — Semantic Robustness Analysis
+
+Research activities included:
+
+- Investigating model sensitivity to linguistic variation.
+- Examining semantic similarity.
+- Investigating meaning preservation.
+- Examining negation-related behaviour.
+- Investigating limitations of automatic semantic evaluation.
+
+#### Day 25 — Generalization and Linguistic Screening
+
+Research activities included:
+
+- Examining category-level model performance.
+- Investigating potential omissions.
+- Investigating potential additions.
+- Examining repetition.
+- Investigating polarity disagreement.
+- Investigating reference similarity.
+- Preparing paired model evidence for statistical evaluation.
+
+### Phase V — Statistical and Computational Model Research
+
+#### Day 26 — Statistical Evaluation
+
+Research activities included:
+
+- Investigating paired model metric differences.
+- Designing group-aware bootstrap resampling.
+- Investigating confidence intervals.
+- Investigating paired randomization tests.
+- Applying multiple comparison correction.
+- Examining effect sizes.
+- Investigating sensitivity to evaluation group composition.
+
+No additional model training was required for the statistical analysis of preserved predictions.
+
+#### Day 27 — Computational Efficiency Benchmarking
+
+Research activities included:
+
+- Examining base-model parameter counts.
+- Examining adapter parameter counts.
+- Investigating adapter storage overhead.
+- Benchmarking generation latency.
+- Investigating sentence throughput.
+- Investigating generated token throughput.
+- Examining batch-size scaling.
+- Investigating memory requirements.
+- Verifying adapter weight integrity.
+
+#### Day 28 — Functional Translation System Integration
+
+Research activities included:
+
+- Restoring the historical model and adapter.
+- Integrating pretrained and adapted inference.
+- Implementing model selection.
+- Implementing side-by-side comparison.
+- Developing input validation.
+- Implementing translation error handling.
+- Constructing a Gradio application.
+- Designing automated functional tests.
+- Exporting reusable application source.
+
+### Phase VI — Final Model Evidence Synthesis
+
+#### Day 29 — Comprehensive Reproducibility Audit
+
+Model-related audit objectives included:
+
+- Verifying historical model revisions.
+- Verifying adapter fingerprints.
+- Inspecting adapter tensor inventories.
+- Investigating historical optimizer updates.
+- Examining training and validation records.
+- Verifying cross-day model continuity.
+- Investigating metric reproducibility.
+- Documenting outstanding evidence limitations.
+
+The initial comprehensive audit encountered an incomplete Day 10 archive.
+
+The final audit status must be obtained from the verified research artifacts.
+
+#### Day 30 — Final Model Research Synthesis
+
+The final synthesis consolidates:
+
+- Historical model lineage.
+- Recorded training evidence.
+- Parameter efficiency.
+- Comparative translation metrics.
+- Statistical uncertainty.
+- Computational efficiency.
+- Application functionality.
+- Model research limitations.
+- Future model research directions.
+
+No additional model training or inference is required for the final synthesis.
+
+---
+
+## 9. Transformer Architecture
+
+The principal translation models use an encoder-decoder transformer architecture.
+
+### Encoder
+
+The encoder processes tokenized source-language input and constructs contextual representations.
+
+Its components include:
+
+- Token embeddings.
+- Positional representations.
+- Self-attention.
+- Feed-forward transformations.
+- Residual connections.
+- Layer normalization.
+
+### Decoder
+
+The decoder generates target-language tokens using:
+
+- Previously generated target tokens.
+- Masked self-attention.
+- Encoder-decoder cross-attention.
+- Feed-forward transformations.
+- Output vocabulary probabilities.
+
+### Translation Generation
+
+The decoder generates an English sequence conditioned on the encoded Hausa input.
+
+The generated tokens are subsequently decoded into readable text.
+
+---
+
+## 10. Tokenization
+
+Multilingual tokenization converts text into numerical token identifiers suitable for transformer processing.
+
+The research investigates:
+
+- Subword segmentation.
+- Vocabulary coverage.
+- Hausa-specific characters.
+- Special language tokens.
+- Attention masks.
+- Source sequence lengths.
+- Target sequence lengths.
+- Padding.
+- Truncation.
+
+### Previously Recorded Day 2 Findings
+
+| Metric | Hausa | English |
 |---|---:|---:|
-| Precision | 18.18% | 18.18% |
-| Recall | 40.00% | 6.32% |
-| Specificity | 40.00% | 86.83% |
-| Accuracy | 40.00% | 61.33% |
-| F1 score | 25.00% | 9.38% |
+| Total tokens | 31 | 34 |
+| Average tokens | 6.2 | 6.8 |
 
-### Semantic Quality Estimates
+The recorded Hausa-to-English token ratio was approximately 0.9118.
 
-| Measurement | Raw | Adjusted Estimate |
-|---|---:|---:|
-| Weighted semantic quality | 85.00% | 83.67% |
-| Fully correct | 75.00% | 68.33% |
-| Problematic translations | 25.00% | 31.67% |
+Within this small sample, Hausa required approximately 8.82% fewer tokens than English.
 
-### Research Finding
+This does not establish universal Hausa tokenization efficiency.
 
-Automatic length-based screening alone is insufficient for reliable linguistic quality assessment.
-
-The examined corpus also demonstrated domain concentration, limiting conclusions about broader Hausa-language representation.
-
-No external corpus records were used for model training during this stage.
-
-**Notebook:** [Day 8 — Corpus Discovery and Data Collection](notebooks/08_corpus_discovery_and_data_collection.ipynb)
-
-**Experiment:** [Corpus Quality](experiments/corpus_quality/)
+Tokenization behaviour depends on the selected model, vocabulary and input sentences.
 
 ---
 
-## Day 9 — Corpus Cleaning and Linguistic Annotation
+## 11. Contextual Embeddings
 
-### Objective
+Contextual embeddings represent tokens using multidimensional numerical vectors.
 
-Develop responsible corpus-cleaning procedures and structured linguistic annotation methods.
+Unlike fixed word representations, contextual representations may change according to surrounding text.
 
-### Unicode Preservation
+Previously recorded Day 2 similarity findings include:
 
-| Normalization Method | Preserved Target Characters |
+| Word Pair | Cosine Similarity |
 |---|---:|
-| ASCII conversion | 0 of 9 |
-| Unicode NFC normalization | 9 of 9 |
+| karatu — ilimi | 0.3123 |
+| karatu — abinci | 0.1957 |
+| karatu — makaranta | 0.3356 |
 
-Six of ten examined examples were affected by destructive normalization.
+The recorded embedding tensor shape was:
 
-### Duplicate Detection
+`[1, 6, 1024]`
 
-| Measurement | Result |
-|---|---:|
-| Input records | 12 |
-| Exact duplicate records | 2 |
-| Normalized duplicate records | 4 |
-| Unique normalized records | 8 |
-| Conflicting groups | 3 |
-| Records in conflicting groups | 9 |
+### Interpretation
 
-### Linguistic Annotation Exercise
+These observations provide exploratory evidence about numerical linguistic representations.
 
-| Rating | Records |
-|---|---:|
-| Correct | 2 |
-| Partially correct | 3 |
-| Incorrect | 5 |
-| Weighted semantic score | 35.00% |
-
-### Simulated Annotation Agreement
-
-| Measurement | Result |
-|---|---:|
-| Observed agreement | 80.00% |
-| Expected agreement | 35.00% |
-| Cohen's kappa | 0.6923 |
-| Linear weighted kappa | 0.7727 |
-| Quadratic weighted kappa | 0.8507 |
-
-These agreement results were generated using a simulated annotation exercise and do not represent independent human annotators.
-
-### Corpus-Cleaning Pipeline
-
-| Measurement | Result |
-|---|---:|
-| Input records | 20 |
-| Invalid records | 4 |
-| Valid records | 16 |
-| Review flags | 15 |
-| Automatic pass records | 5 |
-| Records retained for audit | 20 |
-| Records permanently deleted | 0 |
-| Training-approved records | 0 |
-
-### Research Finding
-
-Responsible corpus preparation must preserve Hausa orthography, identify conflicting translations and distinguish automatic screening from genuine linguistic approval.
-
-**Notebook:** [Day 9 — Corpus Cleaning and Linguistic Annotation](notebooks/09_corpus_cleaning_and_linguistic_annotation.ipynb)
-
-**Experiment:** [Corpus Cleaning](experiments/corpus_cleaning/)
+They do not independently establish human-like language understanding or semantic equivalence.
 
 ---
 
-## Day 10 — Dataset Splitting and Data Leakage
+## 12. Attention Mechanisms
 
-### Objective
+HausaBridge investigates attention as a fundamental component of transformer models.
 
-Investigate how dataset partitioning strategies influence information leakage and experimental reliability.
+### Encoder Self-Attention
 
-### Experimental Dataset
+Examines relationships between source-language token positions.
 
-| Measurement | Result |
-|---|---:|
-| Sentence pairs | 30 |
-| Semantic groups | 10 |
-| Records per group | 3 |
-| Training records | 24 |
-| Validation records | 3 |
-| Test records | 3 |
+### Decoder Self-Attention
 
-### Partitioning Comparison
+Examines relationships between previously generated target-language tokens.
 
-| Leakage Measurement | Random Split | Group-Aware Split |
-|---|---:|---:|
-| Cross-partition groups | 5 | 0 |
-| Affected records | 15 | 0 |
-| Evaluation records sharing training groups | 6 | 0 |
-| Source overlap | 4 | 0 |
-| Target overlap | 6 | 0 |
-| Exact pair overlap | 4 | 0 |
-| Maximum character similarity | 100% | 64% |
-| Audit checks passed | 5 of 6 | 6 of 6 |
+### Encoder-Decoder Cross-Attention
 
-### Character-Similarity Screening
+Allows the decoder to condition target-language generation on encoder representations.
 
-| Measurement | Result |
-|---|---:|
-| Similarity threshold | 75% |
-| Pairwise comparisons | 144 |
-| Precision | 100% |
-| Recall | 90% |
-| F1 score | 94.74% |
+### Attention Head Dimension
 
-### Semantic Stress Test
+```text
+Attention head dimension =
+Hidden dimension / Number of attention heads
+```
 
-| Measurement | Result |
-|---|---:|
-| Evaluated pairs | 6 |
-| Precision | 60% |
-| Recall | 100% |
-| F1 score | 75% |
+For the previously investigated foundational architecture:
 
-### Research Finding
+```text
+1024 / 16 = 64
+```
 
-Group-aware dataset splitting substantially reduced measured information leakage in the controlled experimental dataset.
+Attention weights provide information about internal model computations.
 
-Character-level similarity screening remains insufficient for identifying every semantic relationship.
-
-**Notebook:** [Day 10 — Dataset Splitting and Data Leakage](notebooks/10_dataset_splitting_and_data_leakage.ipynb)
-
-**Experiment:** [Dataset Splitting](experiments/dataset_splitting/)
+They should not automatically be interpreted as causal explanations or proof of linguistic understanding.
 
 ---
 
-## Day 11 — Parameter-Efficient Fine-Tuning and LoRA
+## 13. Low-Rank Adaptation
 
-### Objective
+Low-Rank Adaptation, commonly known as LoRA, is a parameter-efficient fine-tuning technique.
 
-Implement and investigate a genuine LoRA configuration on the pretrained NLLB architecture.
+Rather than updating every pretrained model parameter, LoRA introduces smaller trainable matrices into selected model layers.
 
-### LoRA Configuration
+### Conceptual Formulation
 
-| Component | Configuration |
+```text
+W_adapted = W_frozen + ΔW
+
+ΔW = (alpha / rank) × B × A
+```
+
+Where:
+
+- `W_frozen` is the original pretrained weight matrix.
+- `A` is a trainable low-rank matrix.
+- `B` is a trainable low-rank matrix.
+- `rank` controls the adaptation dimension.
+- `alpha` controls adaptation scaling.
+
+### Research Advantages
+
+LoRA can reduce:
+
+- The number of trainable parameters.
+- Optimizer state requirements.
+- Adapter storage requirements.
+- Fine-tuning resource requirements relative to full-model training.
+
+However, parameter-efficient adaptation does not automatically establish better translation accuracy or faster inference.
+
+---
+
+## 14. LoRA Adaptation Architecture
+
+```mermaid
+flowchart LR
+    A[Input Representation] --> B[Frozen Pretrained Weights]
+    A --> C[Trainable LoRA Matrix A]
+    C --> D[Trainable LoRA Matrix B]
+    D --> E[LoRA Scaling]
+    B --> F[Combined Representation]
+    E --> F
+    F --> G[Model Output]
+```
+
+During controlled adaptation, the pretrained weights are intended to remain frozen while the selected LoRA parameters receive optimizer updates.
+
+The original model and trained adapter remain separately identifiable research artifacts.
+
+---
+
+## 15. Historical LoRA Configuration
+
+The historical pilot research investigated the following configuration.
+
+| Hyperparameter | Historical Value |
 |---|---|
-| Rank | 8 |
-| Alpha | 16 |
-| Dropout | 0.05 |
-| Target modules | q_proj, v_proj |
-| Adapted modules | 72 |
-| Base model parameters | 615,073,792 |
-| Adapter parameters | 1,179,648 |
-| Combined parameters | 616,253,440 |
-| Trainable parameter proportion | Approximately 0.1914% |
-
-### LoRA Rank Comparison
-
-| Rank | Adapter Parameters |
-|---:|---:|
-| 1 | 147,456 |
-| 2 | 294,912 |
-| 4 | 589,824 |
-| 8 | 1,179,648 |
-| 16 | 2,359,296 |
-| 32 | 4,718,592 |
-| 64 | 9,437,184 |
-
-### Verification Activities
-
-- Frozen base parameter verification.
-- Trainable adapter parameter verification.
-- Finite gradient verification.
-- Initial model equivalence investigation.
-- Adapter serialization.
-- Adapter restoration verification.
-- Parameter-efficiency analysis.
-
-### Research Outputs
-
-- 17 research CSV artifacts.
-- Five research visualizations.
-- LoRA configuration documentation.
-- Adapter verification records.
-
-### Research Finding
-
-LoRA enables adaptation of the NLLB architecture while making only a small fraction of the combined model parameters trainable.
-
-This stage established the technical foundation for controlled fine-tuning.
-
-No optimizer updates were performed during Day 11.
-
-**Notebook:** [Day 11 — Parameter-Efficient Fine-Tuning and LoRA](notebooks/11_parameter_efficient_finetuning_and_lora.ipynb)
-
-**Experiment:** [LoRA Configuration](experiments/lora_configuration/)
-
----
-
-## Day 12 — Responsible Corpus Preparation and LoRA Fine-Tuning
-
-### Objective
-
-Conduct a controlled Hausa–English fine-tuning pilot using parameter-efficient adaptation while preserving the protected figurative-language development dataset.
-
-### Experimental Corpus
-
-| Measurement | Configuration |
-|---|---:|
-| AI-assisted sentence pairs | 60 |
-| Sentence groups | 30 |
-| Training records | 48 |
-| Validation records | 6 |
-| Test records | 6 |
-| Protected development records | 20 |
-| External corpus training records | 0 |
-
-### Fine-Tuning Configuration
-
-| Component | Configuration |
-|---|---|
-| Model | NLLB-200 Distilled 600M |
-| Base parameters | 615,073,792 |
-| Adapter parameters | 1,179,648 |
+| Base model | `facebook/nllb-200-distilled-600M` |
 | LoRA rank | 8 |
 | LoRA alpha | 16 |
 | LoRA dropout | 0.05 |
-| Target modules | q_proj, v_proj |
-| Optimizer | AdamW |
+| Target modules | `q_proj`, `v_proj` |
 | Learning rate | 0.0001 |
-| Batch size | 2 |
-| Precision | FP32 |
-| Planned epochs | 5 |
-| Planned optimizer steps | 120 |
+| Optimizer | AdamW |
 | Random seed | 42 |
 | Checkpoint selection | Minimum validation loss |
+| Translation direction | Hausa to English |
 
-### Research Activities
+The final verified Day 12 configuration remains authoritative.
 
-- Controlled parallel corpus preparation.
-- Linguistic and provenance review procedures.
-- Protected dataset overlap screening.
+Historical pilot runs may differ in their corpus sizes, optimizer step counts, batch sizes and recorded evaluation outcomes.
+
+These runs must not be combined without verifying their experimental lineage.
+
+---
+
+## 16. Trainable and Frozen Parameters
+
+The parameter-efficient adaptation framework distinguishes between:
+
+### Frozen Parameters
+
+Original pretrained parameters that are not intended to receive optimizer updates.
+
+### Trainable Parameters
+
+Selected adapter parameters that are updated during controlled fine-tuning.
+
+### Parameter Accounting
+
+```python
+total_parameters = sum(
+    parameter.numel()
+    for parameter in model.parameters()
+)
+
+trainable_parameters = sum(
+    parameter.numel()
+    for parameter in model.parameters()
+    if parameter.requires_grad
+)
+
+frozen_parameters = (
+    total_parameters - trainable_parameters
+)
+
+trainable_percentage = (
+    trainable_parameters
+    / total_parameters
+    * 100
+)
+
+print("Total parameters:", total_parameters)
+print("Trainable parameters:", trainable_parameters)
+print("Frozen parameters:", frozen_parameters)
+print("Trainable percentage:", trainable_percentage)
+```
+
+This example assumes that `model` contains the intended training configuration.
+
+The trainable percentage during adaptation should not be confused with the trainable percentage after the model has been frozen for inference.
+
+---
+
+## 17. Parameter Efficiency
+
+Parameter efficiency is a central component of the HausaBridge model research.
+
+### Adapter Parameter Proportion
+
+```text
+Adapter parameter proportion (%) =
+Adapter parameters /
+Combined model parameters × 100
+```
+
+### Relative Parameter Overhead
+
+```text
+Relative parameter overhead (%) =
+Adapter parameters /
+Base-model parameters × 100
+```
+
+These quantities use different denominators.
+
+The actual parameter counts are preserved in:
+
+[Final Parameter Efficiency Summary](../experiments/final_research_synthesis/final_parameter_efficiency_summary.csv)
+
+![Parameter Efficiency](../figures/day30_parameter_efficiency.png)
+
+---
+
+## 18. Controlled Training Methodology
+
+The historical pilot training workflow includes:
+
+1. Recover the intended training corpus.
+2. Verify dataset identity.
+3. Review recorded training authorization.
+4. Audit protected evaluation overlap.
+5. Establish group-aware dataset partitions.
+6. Load the pinned pretrained model revision.
+7. Initialize the LoRA configuration.
+8. Freeze pretrained model parameters.
+9. Identify trainable adapter parameters.
+10. Configure the optimizer.
+11. Execute controlled training batches.
+12. Record training losses.
+13. Evaluate validation loss.
+14. Preserve epoch checkpoints.
+15. Select the checkpoint using validation evidence.
+16. Restore the selected historical adapter.
+17. Evaluate the selected model.
+18. Export model and training artifacts.
+
+Training must only use appropriately authorized records.
+
+Validation and test records must remain excluded from optimizer updates.
+
+---
+
+## 19. Training Data Governance
+
+Model adaptation depends on responsible dataset management.
+
+The research investigates:
+
+- Dataset provenance.
+- Linguistic quality.
+- Permission confirmation.
+- Training authorization.
+- Protected evaluation exclusion.
+- Exact overlap.
+- Normalized overlap.
+- Potential semantic contamination.
 - Group-aware dataset partitioning.
-- Pretrained model evaluation.
-- LoRA adapter initialization.
-- Controlled optimizer updates.
-- Epoch-level checkpoint preservation.
-- Best-checkpoint selection.
-- Adapter weight-change analysis.
-- Pretrained versus adapted translation comparison.
-- Independent model and adapter restoration procedures.
-- Research artifact integrity verification.
 
-### Research Integrity
+Recorded authorization declarations do not independently establish legal permission or linguistic correctness.
 
-An earlier interrupted training run demonstrated inconsistent training counters and checkpoint measurements.
+A technically valid corpus is not automatically suitable for model training.
 
-A clean experimental protocol was subsequently implemented to prevent these inconsistencies from contaminating the final research findings.
+Further dataset information is available in:
 
-The interrupted run is excluded from the reported clean experiment.
+[Dataset Documentation](../data/README.md)
 
-### Research Outputs
+---
 
-The clean-run protocol produces:
+## 20. Training Loss
 
-- 21 research CSV artifacts.
-- Five research visualizations.
-- Trained LoRA adapter.
+Training loss measures the optimization objective calculated on training examples.
+
+The historical training workflow records:
+
+- Epoch.
+- Batch.
+- Optimizer step.
+- Training loss.
+- Gradient norm.
+
+### Interpretation
+
+A reduction in training loss may indicate adaptation to the training corpus.
+
+It does not independently establish:
+
+- Improved generalization.
+- Improved translation accuracy.
+- Correct semantic interpretation.
+- Reduced evaluation contamination.
+- Better performance on unseen linguistic categories.
+
+Training loss must be interpreted alongside validation and test evidence.
+
+---
+
+## 21. Validation Loss
+
+Validation loss evaluates the model using the designated validation partition.
+
+Validation evidence supports:
+
+- Monitoring training behaviour.
+- Investigating overfitting.
+- Comparing historical checkpoints.
+- Selecting the final adapter checkpoint.
+
+The historical pilot framework uses minimum validation loss for checkpoint selection.
+
+The test partition should not determine the selected checkpoint.
+
+---
+
+## 22. Historical Training Evidence
+
+The authoritative historical training evidence includes:
+
+```text
+pilot_training_history.csv
+pilot_epoch_history.csv
+training_configuration.json
+```
+
+These artifacts may preserve:
+
+- Recorded optimizer steps.
+- Completed training epochs.
+- Training loss observations.
+- Validation loss observations.
+- Selected checkpoint.
 - Training configuration.
-- Experiment documentation.
-- Checkpoint restoration verification.
-- 32 artifact integrity hashes.
-- A complete 33-file research archive.
+- Dataset fingerprints.
+- Model revision.
+- Adapter identity.
 
-### Experimental Results
+Different historical pilot runs must remain distinguishable.
 
-Measured training losses, translation metrics, selected checkpoint information and adapter restoration results are maintained in the corresponding experimental CSV artifacts.
+The final model training summary is available in:
 
-Numerical results should be interpreted using the verified clean-run archive rather than the earlier interrupted experiment.
+[Final Model Training Summary](../experiments/final_research_synthesis/final_model_training_summary.csv)
 
-### Research Limitations
-
-The fine-tuning corpus is small and AI-assisted.
-
-The six-record test partition cannot establish broad translation generalization.
-
-Independent linguistic annotation and external replication remain necessary.
-
-Ordinary-sentence adaptation does not automatically establish improved figurative-language translation.
-
-**Notebook:** [Day 12 — LoRA Fine-Tuning Pilot](notebooks/12_lora_finetuning_pilot_clean.ipynb)
-
-**Experiment:** [Clean LoRA Fine-Tuning Pilot](experiments/lora_finetuning_pilot_clean/)
+The historical training experiment was not independently repeated during the final Day 29 and Day 30 research stages.
 
 ---
 
-## Day 13 — Comparative Figurative Translation Evaluation
+## 23. Checkpoint Management
 
-**Research Date:** December 13, 2026
+Checkpoint preservation supports experimental recovery and reproducibility.
 
-### Objective
+Historical checkpoint artifacts may include:
 
-Investigate whether parameter-efficient adaptation on ordinary Hausa–English sentence pairs transfers to figurative-language translation.
+```text
+epoch_01/
+epoch_02/
+epoch_03/
+epoch_04/
+epoch_05/
+```
 
-This stage compares pretrained NLLB against the LoRA-adapted model developed during Day 12.
+Each completed checkpoint may preserve:
 
-### Research Hypotheses
+```text
+adapter/
+    adapter_config.json
+    adapter_model.safetensors
 
-- LoRA adaptation may improve figurative-language translation.
-- LoRA adaptation may produce no measurable improvement.
-- LoRA adaptation may deteriorate figurative-language translation.
+training_state.pt
+checkpoint_complete.json
+```
 
-The investigation does not assume a favorable outcome.
+Checkpoint availability depends on the historical run.
 
-### Experimental Design
+### Checkpoint Metadata
+
+The checkpoint completion metadata may record:
+
+- Epoch number.
+- Optimizer step count.
+- Training state fingerprint.
+- Adapter fingerprint.
+- Dataset fingerprint.
+- Checkpoint completion status.
+
+Completed checkpoints should not be silently overwritten.
+
+New training runs should be stored separately from preserved historical runs.
+
+---
+
+## 24. Selected Historical Adapter
+
+The selected historical LoRA adapter is intended to correspond to the checkpoint associated with the recorded minimum validation loss.
+
+The principal inference artifacts are:
+
+```text
+adapter_config.json
+adapter_model.safetensors
+```
+
+Additional documentation may accompany these files.
+
+The adapter does not contain the complete pretrained NLLB model.
+
+It requires the compatible pretrained base model and tokenizer.
+
+The exact selected adapter identity is established through its recorded SHA-256 fingerprint.
+
+---
+
+## 25. Adapter Configuration
+
+The adapter configuration describes the structure and compatibility requirements of the trained adapter.
+
+Typical configuration fields include:
+
+- Base model identifier.
+- PEFT adaptation type.
+- LoRA rank.
+- LoRA alpha.
+- LoRA dropout.
+- Target modules.
+- Task type.
+- Inference configuration.
+- Bias handling.
+
+The original `adapter_config.json` should remain unchanged when restoring the historical research adapter.
+
+Configuration changes should be treated as a distinct experimental condition.
+
+---
+
+## 26. Safetensors Serialization
+
+HausaBridge uses Safetensors for historical adapter weight serialization.
+
+The principal adapter tensor file is:
+
+`adapter_model.safetensors`
+
+Safetensors provides a tensor-oriented serialization format that does not require arbitrary Python object execution during tensor loading.
+
+### Research Benefits
+
+- Explicit tensor storage.
+- Tensor name inspection.
+- Tensor shape inspection.
+- Parameter accounting.
+- Model artifact fingerprint verification.
+- Portable adapter preservation.
+
+Safetensors does not independently establish that model weights are scientifically valid or appropriate for every use.
+
+---
+
+## 27. Model Artifact Integrity
+
+HausaBridge uses SHA-256 fingerprints to verify historical model artifacts.
+
+Important model fingerprints include:
+
+- Adapter weight fingerprint.
+- Adapter configuration fingerprint.
+- Dataset fingerprint.
+- Historical archive fingerprint.
+- Evaluation prediction fingerprint.
+- Application configuration fingerprint.
+
+### Fingerprint Verification
+
+```python
+import hashlib
+
+
+def sha256_file(path):
+
+    digest = hashlib.sha256()
+
+    with open(path, "rb") as file:
+
+        for block in iter(
+            lambda: file.read(1024 * 1024),
+            b""
+        ):
+
+            digest.update(block)
+
+    return digest.hexdigest()
+
+
+adapter_hash = sha256_file(
+    "adapter_model.safetensors"
+)
+
+print("Adapter SHA-256:", adapter_hash)
+```
+
+The calculated fingerprint should be compared with the expected fingerprint recorded in the authoritative experimental configuration.
+
+Calculating a new fingerprint without comparing it to a trusted reference does not establish historical artifact identity.
+
+---
+
+## 28. Model Lineage
+
+Model lineage describes the relationship between historical research models and subsequent experimental stages.
+
+```mermaid
+flowchart TD
+    A[Pinned Pretrained NLLB Revision] --> B[Day 12 Controlled LoRA Training]
+    B --> C[Selected Historical Adapter]
+    A --> D[Day 20 Pretrained Evaluation]
+    C --> E[Day 22 Adapted Evaluation]
+    D --> F[Day 23 Comparative Evaluation]
+    E --> F
+    F --> G[Day 24 Semantic Robustness]
+    G --> H[Day 25 Generalization Analysis]
+    H --> I[Day 26 Statistical Evaluation]
+    A --> J[Day 27 Computational Benchmark]
+    C --> J
+    A --> K[Day 28 Translation Application]
+    C --> K
+    I --> L[Day 29 Reproducibility Audit]
+    J --> L
+    K --> L
+    L --> M[Day 30 Final Synthesis]
+```
+
+The same selected historical adapter is intended to remain identifiable throughout subsequent experiments.
+
+Model lineage should be verified using recorded configurations and fingerprints rather than filenames alone.
+
+[Final Model Lineage](../experiments/final_research_synthesis/final_model_lineage.csv)
+
+---
+
+## 29. Model Revision Management
+
+Pretrained model repositories may change over time.
+
+For reproducible research, HausaBridge records the exact pretrained model revision where available.
+
+Model loading should use the revision associated with the historical experiment.
+
+### Example
+
+```python
+model_id = "facebook/nllb-200-distilled-600M"
+
+model_revision = configuration["model_revision"]
+```
+
+The recorded revision should be supplied during tokenizer and model restoration.
+
+Using an unspecified or different model revision may alter experimental behaviour.
+
+---
+
+## 30. Historical Model Restoration
+
+The following example illustrates restoration of the historical HausaBridge model using the exported application configuration.
+
+### Required Artifacts
+
+```text
+system_configuration.json
+adapter_config.json
+adapter_model.safetensors
+```
+
+### Required Libraries
+
+```text
+torch
+transformers
+tokenizers
+peft
+accelerate
+sentencepiece
+safetensors
+```
+
+The exact dependency versions should be obtained from:
+
+[Application Requirements](../app/requirements.txt)
+
+### Model Restoration Example
+
+```python
+import json
+import hashlib
+from pathlib import Path
+
+import torch
+
+from transformers import (
+    NllbTokenizerFast,
+    AutoModelForSeq2SeqLM
+)
+
+from peft import PeftModel
+
+
+CONFIG_PATH = Path(
+    "app/system_configuration.json"
+)
+
+ADAPTER_DIR = Path(
+    "path/to/verified_adapter"
+)
+
+CONFIG = json.loads(
+    CONFIG_PATH.read_text(
+        encoding="utf-8"
+    )
+)
+
+
+def sha256_file(path):
+
+    digest = hashlib.sha256()
+
+    with open(path, "rb") as file:
+
+        for block in iter(
+            lambda: file.read(1024 * 1024),
+            b""
+        ):
+
+            digest.update(block)
+
+    return digest.hexdigest()
+
+
+weights_path = (
+    ADAPTER_DIR / "adapter_model.safetensors"
+)
+
+adapter_config_path = (
+    ADAPTER_DIR / "adapter_config.json"
+)
+
+if not weights_path.is_file():
+
+    raise FileNotFoundError(
+        "Historical adapter weights unavailable."
+    )
+
+if not adapter_config_path.is_file():
+
+    raise FileNotFoundError(
+        "Historical adapter configuration unavailable."
+    )
+
+if sha256_file(weights_path) != CONFIG["adapter_sha256"]:
+
+    raise RuntimeError(
+        "Adapter fingerprint mismatch."
+    )
+
+if (
+    sha256_file(adapter_config_path)
+    != CONFIG["adapter_config_sha256"]
+):
+
+    raise RuntimeError(
+        "Adapter configuration fingerprint mismatch."
+    )
+
+
+DEVICE = torch.device(
+    "cuda" if torch.cuda.is_available()
+    else "cpu"
+)
+
+
+tokenizer = NllbTokenizerFast.from_pretrained(
+    CONFIG["model_id"],
+    revision=CONFIG["model_revision"],
+    src_lang=CONFIG["source_language"],
+    tgt_lang=CONFIG["target_language"]
+)
+
+
+base_model = AutoModelForSeq2SeqLM.from_pretrained(
+    CONFIG["model_id"],
+    revision=CONFIG["model_revision"],
+    torch_dtype=torch.float32,
+    low_cpu_mem_usage=True
+)
+
+
+model = PeftModel.from_pretrained(
+    base_model,
+    str(ADAPTER_DIR),
+    is_trainable=False
+)
+
+model = model.to(DEVICE)
+
+model.eval()
+
+for parameter in model.parameters():
+
+    parameter.requires_grad_(False)
+
+    parameter.grad = None
+
+
+print("Historical adapter restored.")
+print("Device:", DEVICE)
+print("Model ready for inference.")
+```
+
+Run this example from the repository root after replacing the adapter path with the actual authorized adapter directory.
+
+This example requires access to the compatible pretrained model and historical adapter.
+
+---
+
+## 31. Hausa–English Translation Example
+
+After successfully restoring the model and tokenizer:
+
+```python
+text = "Ina son koyon ilimin kwamfuta."
+
+target_language_id = (
+    tokenizer.convert_tokens_to_ids(
+        CONFIG["target_language"]
+    )
+)
+
+if target_language_id == tokenizer.unk_token_id:
+
+    raise RuntimeError(
+        "Invalid target language token."
+    )
+
+inputs = tokenizer(
+    text,
+    return_tensors="pt",
+    truncation=False
+)
+
+source_length = inputs["input_ids"].shape[-1]
+
+if source_length > CONFIG["max_source_length"]:
+
+    raise ValueError(
+        "Input exceeds the configured token limit."
+    )
+
+inputs = {
+    key: value.to(DEVICE)
+    for key, value in inputs.items()
+}
+
+with torch.inference_mode():
+
+    generated = model.generate(
+        **inputs,
+        forced_bos_token_id=target_language_id,
+        max_new_tokens=CONFIG["max_new_tokens"],
+        num_beams=CONFIG["num_beams"],
+        do_sample=False
+    )
+
+translation = tokenizer.batch_decode(
+    generated,
+    skip_special_tokens=True
+)[0]
+
+print("Hausa:", text)
+print("English:", translation)
+```
+
+The generated translation depends on the restored model and recorded decoding configuration.
+
+No specific translation output is guaranteed.
+
+---
+
+## 32. Pretrained and Adapted Model Comparison
+
+The research investigates two principal inference conditions.
+
+### Condition A — Pretrained NLLB
+
+The original pretrained translation model without the active historical LoRA adaptation.
+
+### Condition B — Day 12 LoRA
+
+The pretrained NLLB model with the selected historical adapter enabled.
+
+Both conditions should use matched:
+
+- Hausa input sentences.
+- English reference translations.
+- Model revisions.
+- Tokenization settings.
+- Generation limits.
+- Decoding parameters.
+- Evaluation identifiers.
+
+Differences between generated translations do not automatically establish improved translation quality.
+
+---
+
+## 33. Adapter Selection During Inference
+
+The application uses a shared pretrained model with an adapter that can be enabled or temporarily disabled.
+
+An illustrative comparison procedure is:
+
+```python
+def freeze_model():
+
+    model.eval()
+
+    for parameter in model.parameters():
+
+        parameter.requires_grad_(False)
+
+        parameter.grad = None
+
+
+def generate_translation(inputs):
+
+    with torch.inference_mode():
+
+        output = model.generate(
+            **inputs,
+            forced_bos_token_id=target_language_id,
+            max_new_tokens=CONFIG["max_new_tokens"],
+            num_beams=CONFIG["num_beams"],
+            do_sample=False
+        )
+
+    return tokenizer.batch_decode(
+        output,
+        skip_special_tokens=True
+    )[0]
+
+
+freeze_model()
+
+try:
+
+    with model.disable_adapter():
+
+        freeze_model()
+
+        pretrained_translation = (
+            generate_translation(inputs)
+        )
+
+finally:
+
+    freeze_model()
+
+
+adapted_translation = generate_translation(
+    inputs
+)
+
+
+print("Pretrained:", pretrained_translation)
+print("Adapted:", adapted_translation)
+```
+
+This example is intended for sequential inference.
+
+The application additionally uses a request lock to prevent concurrent requests from interfering with adapter selection.
+
+---
+
+## 34. Inference Integrity and Parameter Freezing
+
+Inference mode and parameter freezing are related but distinct concepts.
+
+### Evaluation Mode
+
+```python
+model.eval()
+```
+
+Configures model modules for evaluation behaviour.
+
+### Parameter Freezing
+
+```python
+for parameter in model.parameters():
+
+    parameter.requires_grad_(False)
+```
+
+Disables gradient requirements for model parameters.
+
+### Inference Mode
+
+```python
+with torch.inference_mode():
+
+    output = model.generate(**inputs)
+```
+
+Disables autograd recording for the enclosed inference operations.
+
+### Historical Implementation Consideration
+
+During Day 27 research, the adapter-disabling context could restore parameter trainability flags when exiting.
+
+The recovery procedure explicitly froze the model again and checked adapter tensor values against the historical saved weights.
+
+This distinction is important:
+
+- Enabled trainability flags do not independently prove training occurred.
+- Final parameter freezing does not prove continuous freezing throughout an earlier experiment.
+- Unchanged adapter tensors support the conclusion that the inspected adapter weights were preserved.
+
+Day 28 incorporates explicit freezing after adapter selection operations.
+
+---
+
+## 35. Adapter Tensor Verification
+
+Restored adapter tensors can be compared with the historical serialized weights.
+
+```python
+from safetensors.torch import load_file
+
+from peft.utils.save_and_load import (
+    get_peft_model_state_dict
+)
+
+
+saved_weights = load_file(
+    str(weights_path),
+    device="cpu"
+)
+
+restored_weights = get_peft_model_state_dict(
+    model
+)
+
+if not saved_weights:
+
+    raise RuntimeError(
+        "Historical adapter contains no tensors."
+    )
+
+if set(saved_weights) != set(restored_weights):
+
+    raise RuntimeError(
+        "Adapter tensor names do not match."
+    )
+
+for name, original in saved_weights.items():
+
+    restored = (
+        restored_weights[name]
+        .detach()
+        .cpu()
+    )
+
+    if original.shape != restored.shape:
+
+        raise RuntimeError(
+            f"Tensor shape mismatch: {name}"
+        )
+
+    if not torch.isfinite(original).all():
+
+        raise RuntimeError(
+            f"Non-finite saved tensor: {name}"
+        )
+
+    if not torch.equal(
+        original.float(),
+        restored.float()
+    ):
+
+        raise RuntimeError(
+            f"Adapter tensor mismatch: {name}"
+        )
+
+print("Adapter tensor values verified.")
+```
+
+This procedure verifies restored tensor values under the stated comparison precision.
+
+It does not independently establish the scientific validity of the original training experiment.
+
+---
+
+## 36. Translation Evaluation Metrics
+
+HausaBridge investigates complementary automatic translation metrics.
+
+| Metric | Research Purpose |
+|---|---|
+| Corpus BLEU | Reference-based n-gram overlap |
+| Corpus chrF | Character n-gram similarity |
+| Normalized exact match | Identical normalized predictions and references |
+| Semantic similarity | Similarity between sentence representations |
+| Linguistic screening | Identification of candidate translation issues |
+
+The principal comparative evaluation investigates pretrained and LoRA-adapted NLLB.
+
+Actual numerical findings remain preserved in:
+
+[Final Translation Metric Comparison](../experiments/final_research_synthesis/final_translation_metric_comparison.csv)
+
+![Translation Performance](../figures/day30_translation_performance.png)
+
+---
+
+## 37. Exploratory Proverb Translation
+
+The foundational model research identified challenges involving Hausa figurative language.
+
+Previously recorded Day 2 findings include:
+
+| Assessment | Count |
+|---|---:|
+| Correct | 0 |
+| Partially correct | 4 |
+| Incorrect | 4 |
+| Total | 8 |
+
+The recorded weighted evaluation score was 25%.
+
+These results describe a small foundational assessment.
+
+They should not be interpreted as the final adapted model's translation accuracy or generalized to all Hausa proverbs.
+
+---
+
+## 38. Linguistic Robustness
+
+The model evaluation programme investigates translation behaviour across linguistic conditions including:
+
+- Greetings.
+- Ordinary sentences.
+- Questions.
+- Negation.
+- Numerical expressions.
+- Tense variation.
+- Hausa orthography.
+- Figurative language.
+- Proverbs.
+- Idiomatic expressions.
+- Context-dependent meanings.
+
+The research recognizes that model adaptation may affect different linguistic categories differently.
+
+Automatic evaluation does not independently establish meaning preservation.
+
+---
+
+## 39. Linguistic Failure Screening
+
+The research investigates potential model failure patterns.
+
+| Failure Pattern | Description |
+|---|---|
+| Potential omission | Information may be missing from the translation |
+| Potential addition | Information may be introduced without source support |
+| Repetition | Words or phrases may be unnecessarily repeated |
+| Polarity disagreement | Negation or affirmation may be altered |
+| Numerical disagreement | Numbers or quantities may be changed |
+| Figurative distortion | Intended nonliteral meaning may be lost |
+| Low reference similarity | Translation may require further investigation |
+
+These are candidate error categories.
+
+Human linguistic assessment is necessary before automatically flagged outputs are classified as confirmed translation errors.
+
+---
+
+## 40. Statistical Model Evaluation
+
+The Day 26 statistical framework investigates uncertainty associated with comparative model performance.
+
+Research methods include:
+
+- Paired group-bootstrap resampling.
+- Percentile confidence intervals.
+- Paired group-level randomization.
+- Holm–Bonferroni correction.
+- Paired effect size estimation.
+- Category-level uncertainty analysis.
+- Leave-one-group-out sensitivity.
+
+### Planned Configuration
 
 | Component | Configuration |
 |---|---|
-| Protected development records | 20 |
-| Traditional Hausa proverbs | 14 |
-| Contemporary figurative examples | 6 |
-| Pretrained model translations | 20 planned |
-| Adapted model translations | 20 planned |
-| Total candidate translations | 40 planned |
-| Additional optimizer steps | 0 |
 | Bootstrap iterations | 10,000 |
-| Statistical tests | 3 |
-| New human ratings | 0 |
-| Random seed | 42 |
+| Randomization iterations | 10,000 or exact enumeration |
+| Confidence level | 95% |
+| Significance level | 0.05 |
+| Resampling unit | Evaluation group |
+| Test direction | Two-sided |
 
-### Model Configuration
+Actual executed configurations remain authoritative in the original research artifacts.
 
-| Component | Configuration |
+![Statistical Confidence Intervals](../figures/day30_statistical_confidence_intervals.png)
+
+Statistical significance does not independently establish practical importance or universal translation improvement.
+
+---
+
+## 41. Computational Efficiency
+
+The Day 27 research investigates computational differences between pretrained and adapted model inference.
+
+The benchmark framework examines:
+
+- Model parameter counts.
+- Adapter parameter proportion.
+- Adapter storage overhead.
+- Model loading requirements.
+- Generation latency.
+- Sentence throughput.
+- Generated token throughput.
+- Batch-size scaling.
+- Runtime variability.
+- Memory requirements.
+
+### Benchmark Protocol
+
+| Property | Planned Configuration |
 |---|---|
-| Base model | NLLB-200 Distilled 600M |
-| Adapted model | NLLB with Day 12 LoRA adapter |
-| Source language | Hausa |
-| Target language | English |
+| Model conditions | 2 |
+| Benchmark sentences | 12 |
+| Batch sizes | 1, 2 and 4 |
+| Warm-up trials per condition | 3 |
+| Measured trials per condition | 10 |
+| Total measured trials | 60 |
+| Paired comparisons | 30 |
 | Precision | FP32 |
-| Decoding strategy | Greedy decoding |
-| Beam count | 1 |
-| Maximum source length | 128 tokens |
-| Maximum generated tokens | 128 |
-| Sampling | Disabled |
+| Additional training | None |
 
-### Semantic Evaluation Configuration
+Actual hardware, executed trial counts and measured results are recorded in the corresponding experiment artifacts.
 
-| Component | Configuration |
-|---|---|
-| Semantic model | all-MiniLM-L6-v2 |
-| Embedding dimensions | 384 |
-| Similarity measurement | Cosine similarity |
-| Embedding normalization | Enabled |
+[Computational Efficiency Findings](../experiments/final_research_synthesis/final_computational_efficiency_findings.csv)
 
-### Evaluation Methodology
-
-The pretrained and adapted models receive identical Hausa inputs under identical generation settings.
-
-The experiment includes:
-
-1. Day 12 research archive verification.
-2. Trained adapter integrity verification.
-3. Protected dataset fingerprint verification.
-4. Exact-source training overlap screening.
-5. Character-similarity screening.
-6. Pretrained translation generation.
-7. LoRA-adapted translation generation.
-8. Model isolation verification.
-9. Lexical evaluation.
-10. Semantic similarity evaluation.
-11. Translation completeness screening.
-12. Paired metric comparison.
-13. Category-level performance analysis.
-14. Automatic metric agreement analysis.
-15. Statistical uncertainty estimation.
-16. Preparation of linguistic annotation materials.
-
-### Automatic Evaluation Metrics
-
-| Metric | Purpose |
-|---|---|
-| Corpus BLEU | Corpus-level lexical overlap |
-| Corpus chrF | Character-level translation similarity |
-| Sentence BLEU | Individual translation lexical comparison |
-| Sentence chrF | Individual character-level comparison |
-| Semantic cosine similarity | Reference-based semantic relatedness |
-| Normalized exact match | Exact normalized reference agreement |
-
-### Experimental Results
-
-| Metric | Pretrained | LoRA Adapted |
-|---|---|---|
-| Corpus BLEU | Pending verification | Pending verification |
-| Corpus chrF | Pending verification | Pending verification |
-| Mean sentence BLEU | Pending verification | Pending verification |
-| Mean sentence chrF | Pending verification | Pending verification |
-| Mean semantic similarity | Pending verification | Pending verification |
-| Exact-match percentage | Pending verification | Pending verification |
-
-The Day 13 implementation automatically calculates and exports the measured results.
-
-No numerical improvement or deterioration is claimed before the experimental outputs are verified.
-
-### Statistical Analysis
-
-The experiment implements paired bootstrap resampling using 10,000 iterations.
-
-The bootstrap procedure estimates 95% percentile intervals for mean sentence-level changes in:
-
-- BLEU.
-- chrF.
-- Semantic cosine similarity.
-
-The Wilcoxon signed-rank test is applied to paired metric differences.
-
-Holm multiple-comparison correction is used to reduce the risk of false-positive conclusions across the three statistical tests.
-
-The statistical findings are exploratory because of the small, previously examined development dataset.
-
-### Model Isolation
-
-The experimental protocol verifies model isolation by disabling the LoRA adapter and comparing the resulting predictions against the original pretrained outputs.
-
-The adapted predictions are subsequently reproduced with the adapter enabled.
-
-No additional model training is performed.
-
-### Human Evaluation Preparation
-
-The implementation prepares 40 candidate translations for subsequent linguistic review.
-
-Model identities are stored separately from the annotation template.
-
-Historical human ratings are not automatically transferred to newly generated translations.
-
-The identity key remains private until linguistic annotation is completed.
-
-Model-identity separation does not guarantee independently blinded evaluation when the researcher has previously examined the translations.
-
-### Planned Research Outputs
-
-| Artifact | Quantity |
-|---|---:|
-| Research CSV files | 17 |
-| Research visualizations | 6 |
-| Evaluation configuration | 1 |
-| Documentation files | 2 |
-| Artifact integrity hashes | 26 |
-| Total archive files | 27 |
-
-### Research Visualizations
-
-- Overall lexical metric comparison.
-- Semantic similarity comparison.
-- Paired semantic changes.
-- Category-level comparison.
-- Metric change distribution.
-- Bootstrap uncertainty intervals.
-
-### Research Limitations
-
-The protected development dataset contains only 20 examples and has been examined during previous research.
-
-Automatic lexical and semantic metrics cannot establish human semantic correctness.
-
-Exact-source and character-similarity screening cannot eliminate all possible semantic overlap or pretraining exposure.
-
-The experiment does not establish general Hausa translation performance.
-
-Independent human annotation and evaluation on a larger unseen benchmark remain necessary.
-
-**Notebook:** `notebooks/13_pretrained_vs_finetuned_evaluation.ipynb`
-
-**Experiment:** `experiments/figurative_model_comparison/`
-
-**Next Research Stage:** Day 14 — Linguistic Error Analysis and Human Evaluation.
+![Computational Efficiency](../figures/day30_computational_efficiency.png)
 
 ---
 
-# 8. Major Research Findings
+## 42. Model Memory Requirements
 
-The completed HausaBridge experiments have established several important observations:
+Theoretical parameter memory can be estimated using:
 
-1. Pretrained translation demonstrates stronger performance on ordinary Hausa sentences than on the examined traditional proverbs.
-2. Lexical similarity does not necessarily establish semantic correctness.
-3. Semantic embeddings can assign high similarity scores to contradictory sentences.
-4. Additional context does not automatically improve figurative translation.
-5. Low neural network training loss does not guarantee extrapolation performance.
-6. Hausa orthographic characters require careful Unicode-preserving preprocessing.
-7. Automatic corpus-quality screening cannot replace linguistic review.
-8. Group-aware dataset partitioning reduces measured information leakage.
-9. LoRA provides a practical mechanism for parameter-efficient adaptation of NLLB.
-10. Checkpoint integrity and reproducibility are essential for trustworthy fine-tuning experiments.
-
-Day 13 investigates whether adaptation on ordinary-language data transfers to culturally dependent figurative translation.
-
-The outcome of that investigation remains subject to experimental verification.
-
----
-
-# 9. Protected Figurative-Language Dataset
-
-The HausaBridge protected development dataset contains:
-
-| Category | Records |
-|---|---:|
-| Traditional Hausa proverbs | 14 |
-| AI-assisted contemporary figurative expressions | 6 |
-| Total records | 20 |
-
-### Linguistic Rating Rubric
-
-| Rating | Interpretation |
-|---|---|
-| 0 | Incorrect meaning |
-| 1 | Partially preserved meaning |
-| 2 | Correctly preserved meaning |
-
-### Historical Development Results
-
-| Measurement | Result |
-|---|---:|
-| Correct translations | 6 |
-| Partially correct translations | 7 |
-| Incorrect translations | 7 |
-| Fully correct percentage | 30.00% |
-| Weighted semantic score | 47.50% |
-
-### Dataset Protection Principles
-
-- Preserve the original dataset.
-- Maintain documented dataset fingerprints.
-- Exclude protected records from controlled fine-tuning.
-- Screen training data for exact and approximate overlap.
-- Preserve historical annotation records.
-- Do not transfer historical ratings to new model predictions.
-- Distinguish development evaluation from unseen benchmark evaluation.
-- Maintain transparent dataset provenance.
-
-The protected dataset is a development resource and must not be represented as an independently unseen final test benchmark.
-
----
-
-# 10. Repository Structure
-
-The repository structure through the Day 13 milestone is organized as follows:
-
-```
-HausaBridge/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── notebooks/
-│   ├── 01_baseline_translation.ipynb
-│   ├── 02_tokenization_and_dataset.ipynb
-│   ├── 03_transformers_and_evaluation.ipynb
-│   ├── 04_semantic_evaluation_and_dataset_expansion.ipynb
-│   ├── 05_context_assisted_translation.ipynb
-│   ├── 06_neural_networks_and_backpropagation.ipynb
-│   ├── 07_translation_training_and_finetuning_preparation.ipynb
-│   ├── 08_corpus_discovery_and_data_collection.ipynb
-│   ├── 09_corpus_cleaning_and_linguistic_annotation.ipynb
-│   ├── 10_dataset_splitting_and_data_leakage.ipynb
-│   ├── 11_parameter_efficient_finetuning_and_lora.ipynb
-│   ├── 12_lora_finetuning_pilot_clean.ipynb
-│   └── 13_pretrained_vs_finetuned_evaluation.ipynb
-│
-├── data/
-│   ├── README.md
-│   ├── hausa_proverbs_development.csv
-│   ├── hausa_proverbs_evaluated.csv
-│   ├── hausa_proverbs_semantic_development.csv
-│   ├── hausa_context_experiment_raw.csv
-│   ├── hausa_context_experiment_annotated.csv
-│   ├── hausa_context_experiment_summary.csv
-│   ├── hausa_context_experiment_paired.csv
-│   └── hausa_translation_demonstration.csv
-│
-├── experiments/
-│   ├── quadratic/
-│   ├── finetuning_preparation/
-│   ├── corpus_quality/
-│   ├── corpus_cleaning/
-│   ├── dataset_splitting/
-│   ├── lora_configuration/
-│   ├── lora_finetuning_pilot_clean/
-│   └── figurative_model_comparison/
-│
-├── figures/
-│   └── README.md
-│
-└── models/
-    └── README.md
+```text
+Weight memory =
+Parameter count × Bytes per parameter
 ```
 
-The Day 13 paths describe the intended repository organization upon completion and publication of the current experiment.
+### Precision Estimates
 
-Large model weights, private annotation materials, restricted datasets and complete experimental backups are maintained separately when appropriate.
-
----
-
-# 11. Research Visualizations
-
-Research visualizations are generated programmatically to support experimental interpretation and reproducibility.
-
-## Context-Assisted Translation
-
-![Context Translation Completeness](figures/context_translation_completeness.png)
-
-## LoRA Fine-Tuning Loss
-
-![LoRA Training Loss](figures/pilot_lora_training_loss.png)
-
-## Validation Loss and Checkpoint Selection
-
-![LoRA Validation Loss](figures/pilot_lora_validation_loss.png)
-
-## Translation Metric Comparison
-
-![Translation Metric Comparison](figures/pilot_translation_metric_comparison.png)
-
-## Dataset Distribution
-
-![Dataset Distribution](figures/pilot_dataset_distribution.png)
-
-## Model Loss Comparison
-
-![Model Loss Comparison](figures/pilot_model_loss_comparison.png)
-
-## Day 13 — Comparative Evaluation Figures
-
-The following figures are generated by the Day 13 notebook and will become available after the experiment is completed and the artifacts are uploaded.
-
-| Visualization | Filename |
-|---|---|
-| Lexical metric comparison | `figurative_lexical_metric_comparison.png` |
-| Semantic similarity comparison | `figurative_semantic_comparison.png` |
-| Paired semantic changes | `figurative_paired_semantic_changes.png` |
-| Category-level comparison | `figurative_category_comparison.png` |
-| Metric change distribution | `figurative_metric_change_distribution.png` |
-| Bootstrap uncertainty | `figurative_bootstrap_uncertainty.png` |
-
-All newly generated Day 13 figures are configured for 300 DPI export.
-
----
-
-# 12. Research Methodology
-
-HausaBridge follows a structured experimental methodology.
-
-### Stage 1 — Problem Identification
-
-Identify weaknesses in Hausa–English machine translation.
-
-### Stage 2 — Baseline Establishment
-
-Evaluate pretrained translation systems using controlled linguistic examples.
-
-### Stage 3 — Linguistic Dataset Development
-
-Develop structured datasets containing ordinary and figurative Hausa expressions.
-
-### Stage 4 — Metric Investigation
-
-Examine the strengths and limitations of lexical and semantic evaluation methods.
-
-### Stage 5 — Architecture and Optimization
-
-Investigate transformer architecture, embeddings, attention mechanisms and neural network learning.
-
-### Stage 6 — Responsible Corpus Preparation
-
-Implement Unicode preservation, duplicate detection, provenance review, linguistic annotation and leakage-aware partitioning.
-
-### Stage 7 — Parameter-Efficient Adaptation
-
-Implement LoRA configuration, controlled fine-tuning, checkpoint selection and adapter restoration.
-
-### Stage 8 — Comparative Evaluation
-
-Compare pretrained and adapted models using identical inputs and controlled decoding conditions.
-
-### Stage 9 — Statistical and Linguistic Validation
-
-Investigate paired metric differences, statistical uncertainty, linguistic errors and human semantic judgments.
-
----
-
-# 13. Reproducibility and Experimental Integrity
-
-HausaBridge emphasizes reproducible artificial intelligence research.
-
-Research practices include:
-
-- Fixed random seeds.
-- Recorded model revisions.
-- Documented software dependencies.
-- Explicit experimental configurations.
-- Structured CSV research artifacts.
-- Programmatically generated visualizations.
-- Persistent Google Drive backups.
-- Dataset fingerprint verification.
-- SHA-256 artifact integrity verification.
-- Model checkpoint preservation.
-- Adapter weight verification.
-- Independent restoration procedures.
-- Separation of training and evaluation data.
-- Documented experimental limitations.
-- Preservation of unsuccessful experimental findings.
-
-### Checkpoint Integrity
-
-Model adaptation experiments use checkpoint preservation and validation-based selection procedures.
-
-Training counters, epoch histories and checkpoint restoration measurements must agree before an experimental run is treated as verified.
-
-Interrupted or inconsistent experimental runs are excluded from clean-run conclusions.
-
-### Statistical Integrity
-
-Statistical procedures are interpreted in relation to dataset size, sampling limitations and experimental assumptions.
-
-Statistical significance is not treated as proof of broad linguistic generalization.
-
----
-
-# 14. Research Ethics and Responsible AI
-
-HausaBridge recognizes the importance of ethical artificial intelligence research, particularly when working with underrepresented languages and culturally dependent expressions.
-
-The project is guided by the following principles:
-
-- Respect for Hausa language and cultural heritage.
-- Transparent documentation of dataset provenance.
-- Preservation of linguistic meaning.
-- Responsible use of pretrained models.
-- Respect for intellectual property and licensing.
-- Avoidance of fabricated experimental results.
-- Avoidance of fabricated human annotations.
-- Honest reporting of unsuccessful experiments.
-- Protection of evaluation datasets.
-- Clear distinction between measured results and research hypotheses.
-- Responsible publication of datasets and model artifacts.
-
-External datasets are not automatically approved for training or redistribution solely because they are publicly accessible.
-
-Model weights and derived artifacts remain subject to applicable upstream licensing requirements.
-
----
-
-# 15. AI-Assisted Research Disclosure
-
-HausaBridge is an AI-assisted independent research and learning project.
-
-Artificial intelligence tools are used to support:
-
-- Research planning.
-- Python programming assistance.
-- Mathematical explanations.
-- Experimental implementation.
-- Debugging.
-- Documentation.
-- Visualization development.
-- Dataset preparation assistance.
-- Preliminary linguistic evaluation assistance.
-
-The researcher participates in executing experiments, examining results, managing research artifacts, reviewing linguistic examples and maintaining project documentation.
-
-AI-generated or AI-assisted datasets are identified as such.
-
-Simulated annotation exercises are distinguished from genuine independent human evaluation.
-
-The project does not claim that AI-assisted implementations or explanations constitute independently authored scientific discoveries.
-
----
-
-# 16. Research Limitations
-
-Current limitations include:
-
-- Small figurative-language development dataset.
-- Limited ordinary-language fine-tuning corpus.
-- AI-assisted dataset preparation.
-- Limited independent linguistic annotation.
-- Limited dialect representation.
-- Potential domain bias.
-- Computational resource constraints.
-- Dependence on pretrained multilingual architectures.
-- Limitations of automatic translation evaluation.
-- Potential pretraining exposure to evaluation expressions.
-- Incomplete verification of external corpus provenance.
-- Limited evidence of generalization beyond controlled experiments.
-- Lack of a large independently unseen benchmark.
-- Lack of independent experimental replication.
-
-The project does not currently claim state-of-the-art Hausa translation performance.
-
-HausaBridge remains an exploratory research initiative focused on learning, experimental development and responsible investigation.
-
----
-
-# 17. Research Roadmap
-
-## Phase I — Artificial Intelligence and NLP Foundations
-
-- [x] Baseline translation implementation.
-- [x] Multilingual tokenization.
-- [x] Word embedding investigation.
-- [x] Transformer architecture analysis.
-- [x] Attention mechanism investigation.
-- [x] Lexical evaluation metrics.
-- [x] Semantic similarity evaluation.
-- [x] Context-assisted translation investigation.
-- [x] Neural network implementation.
-- [x] Backpropagation and optimization.
-
-## Phase II — Responsible Dataset Development
-
-- [x] Hausa proverb dataset development.
-- [x] Figurative-language dataset expansion.
-- [x] Structured linguistic rating rubric.
-- [x] External corpus discovery.
-- [x] Preliminary corpus-quality investigation.
-- [x] Unicode-preserving normalization.
-- [x] Duplicate and conflict detection.
-- [x] Linguistic annotation methodology.
-- [x] Dataset partitioning investigation.
-- [x] Data leakage analysis.
-- [x] Group-aware splitting.
-
-## Phase III — Parameter-Efficient Model Adaptation
-
-- [x] LoRA mathematical foundations.
-- [x] NLLB LoRA configuration.
-- [x] Trainable parameter analysis.
-- [x] Frozen parameter verification.
-- [x] Gradient verification.
-- [x] Adapter serialization.
-- [x] Controlled fine-tuning implementation.
-- [x] Checkpoint selection implementation.
-- [x] Adapter restoration verification implementation.
-- [ ] Independent experimental replication.
-
-## Phase IV — Comparative Translation Evaluation
-
-- [x] Comparative evaluation methodology.
-- [x] Protected dataset verification implementation.
-- [x] Pretrained versus adapted evaluation implementation.
-- [x] Paired lexical metric evaluation implementation.
-- [x] Semantic similarity comparison implementation.
-- [x] Category-level performance analysis implementation.
-- [x] Bootstrap uncertainty estimation implementation.
-- [x] Wilcoxon statistical testing implementation.
-- [x] Multiple-comparison correction implementation.
-- [ ] Verification of completed Day 13 experimental results.
-- [ ] Linguistic error categorization.
-- [ ] Human semantic evaluation.
-- [ ] Automatic metric and human judgment comparison.
-
-## Phase V — Advanced Research and Expansion
-
-- [ ] Larger independently reviewed parallel corpus.
-- [ ] Expanded Hausa proverb collection.
-- [ ] Dialect-sensitive translation evaluation.
-- [ ] Independently unseen evaluation benchmark.
-- [ ] Advanced context-aware translation.
-- [ ] Additional model comparisons.
-- [ ] Independent human annotation.
-- [ ] Improved adaptation strategies.
-- [ ] Research report preparation.
-- [ ] HausaBridge demonstration interface.
-- [ ] Responsible public research release.
-
----
-
-# 18. Historical Learning Assessment
-
-HausaBridge combines practical artificial intelligence experimentation with structured theoretical learning.
-
-The historical guided learning assessment through Day 10 remains preserved.
-
-| Measurement | Result |
+| Precision | Approximate Bytes per Parameter |
 |---|---:|
-| Total assessed points | 1,365 |
-| Achieved points | 1,313 |
-| Historical assessment score | 96.19% |
+| FP32 | 4 |
+| FP16 | 2 |
+| BF16 | 2 |
+| INT8 | 1 |
+| INT4 | 0.5 |
 
-This assessment reflects guided project learning activities rather than an independently accredited academic examination.
+### Important Limitations
 
-The historical score remains unchanged during subsequent implementation-focused research stages.
+Theoretical weight storage excludes:
 
----
+- Activation memory.
+- Temporary tensors.
+- Generation caches.
+- Framework overhead.
+- Quantization metadata.
+- Memory allocator behaviour.
+- Additional runtime allocations.
 
-# 19. Academic Vision
-
-HausaBridge represents a long-term commitment to artificial intelligence, natural language processing and inclusive multilingual technology.
-
-The project supports the researcher's academic development and aspiration to pursue undergraduate artificial intelligence studies at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI).
-
-Through HausaBridge, the researcher aims to develop practical experience in:
-
-- Artificial intelligence research.
-- Mathematical reasoning.
-- Python programming.
-- Deep learning.
-- Natural language processing.
-- Transformer architectures.
-- Low-resource machine translation.
-- Responsible dataset development.
-- Statistical evaluation.
-- Scientific documentation.
-- Experimental reproducibility.
-- Ethical artificial intelligence.
-
-The broader vision is to contribute toward artificial intelligence systems that better represent African languages and culturally diverse communities.
+Theoretical INT8 and INT4 estimates do not establish that actual quantized inference was performed.
 
 ---
 
-# 20. Academic References
+## 43. CPU and GPU Compatibility
+
+HausaBridge supports research execution using CPU or GPU environments where sufficient resources and compatible dependencies are available.
+
+### CPU
+
+Suitable for:
+
+- Artifact verification.
+- Dataset analysis.
+- Statistical analysis.
+- Configuration inspection.
+- Model inference when sufficient memory is available.
+
+CPU inference may be substantially slower than GPU inference.
+
+### GPU
+
+Useful for:
+
+- Controlled fine-tuning.
+- Faster translation generation.
+- Computational benchmarking.
+- Model evaluation.
+
+GPU availability depends on the execution environment.
+
+Historical GPU usage limitations and runtime interruptions should be documented rather than concealed.
+
+---
+
+## 44. Model Dependency Compatibility
+
+Historical model experiments require compatible software versions.
+
+A later HausaBridge model restoration environment used the following pinned dependencies:
+
+| Package | Version |
+|---|---|
+| Transformers | 4.48.3 |
+| Tokenizers | 0.21.0 |
+| PEFT | 0.14.0 |
+| Accelerate | 1.3.0 |
+
+These versions correspond to a documented compatibility configuration.
+
+They should not automatically be attributed to every historical experiment.
+
+The authoritative application dependencies are preserved in:
+
+[Application Requirements](../app/requirements.txt)
+
+### Compatibility Considerations
+
+- Restart the notebook runtime after changing core model dependencies.
+- Avoid mixing incompatible Transformers and Tokenizers versions.
+- Use the tokenizer implementation associated with the recorded configuration.
+- Preserve model revisions.
+- Verify adapter compatibility before inference.
+- Record unexpected dependency errors.
+
+---
+
+## 45. Functional Translation Application
+
+The Day 28 research integrates the pretrained and adapted models into an experimental translation application.
+
+The application supports:
+
+- Hausa text input.
+- English translation output.
+- Pretrained model selection.
+- Historical LoRA model selection.
+- Side-by-side comparison.
+- Input validation.
+- Token length validation.
+- Generation timing.
+- Error handling.
+- Adapter fingerprint verification.
+- Concurrent model access protection.
+
+![System Architecture](../figures/day28_system_architecture.png)
+
+Application source and instructions are available in:
+
+[HausaBridge Application](../app/)
+
+The application is a research prototype.
+
+It is not an independently validated production translation service.
+
+---
+
+## 46. Model Functional Testing
+
+The Day 28 testing framework defines the following test inventory.
+
+| Test Suite | Planned Checks |
+|---|---:|
+| Input validation | 12 |
+| Model integration | 20 |
+| Comparison mode | 3 |
+| Same-runtime repeatability | 2 |
+| Error handling | 4 |
+| Application handler | 5 |
+| Exported application logic | 2 |
+| Total | 48 |
+
+Actual completed test outcomes are recorded in:
+
+[Final Application Functional Findings](../experiments/final_research_synthesis/final_application_functional_findings.csv)
+
+Functional success does not establish:
+
+- Human translation accuracy.
+- Independent deployment reliability.
+- Production security.
+- Browser-based end-to-end reliability.
+- Universal Hausa language coverage.
+
+---
+
+## 47. Intended Model Usage
+
+The HausaBridge model research is intended for:
+
+- Educational artificial intelligence investigation.
+- Low-resource machine translation research.
+- Multilingual transformer experimentation.
+- Parameter-efficient adaptation research.
+- Hausa linguistic analysis.
+- Comparative translation evaluation.
+- Computational benchmarking.
+- Experimental application demonstrations.
+
+Usage remains subject to the applicable model, adapter and dataset permissions.
+
+---
+
+## 48. Out-of-Scope Usage
+
+HausaBridge should not be treated as a verified translation authority for:
+
+- Medical communication.
+- Legal documentation.
+- Financial decisions.
+- Emergency communication.
+- Official government translation.
+- Safety-critical instructions.
+- Other high-stakes communication.
+
+The current research does not establish:
+
+- Production-grade reliability.
+- Universal Hausa dialect coverage.
+- Guaranteed semantic correctness.
+- English-to-Hausa translation support.
+- Independent commercial deployment suitability.
+
+Important translations should be reviewed by qualified human translators.
+
+---
+
+## 49. Model Bias and Linguistic Limitations
+
+Multilingual translation models may exhibit uneven performance across languages, dialects and cultural contexts.
+
+Potential limitations include:
+
+- Limited Hausa representation.
+- Regional linguistic variation.
+- Orthographic variation.
+- Cultural meaning distortion.
+- Figurative language errors.
+- Context-dependent ambiguity.
+- Uneven translation quality.
+- Bias inherited from pretrained datasets.
+- Unknown original pretraining exposure.
+
+Parameter-efficient adaptation may reduce some observed limitations while introducing or preserving others.
+
+The available research does not establish elimination of model bias.
+
+---
+
+## 50. Model Research Artifact Inventory
+
+Historical model-related artifacts may include:
+
+```text
+adapter_config.json
+adapter_model.safetensors
+training_configuration.json
+pilot_training_history.csv
+pilot_epoch_history.csv
+parameter_summary.json
+adapter_weight_changes.csv
+checkpoint_restoration_test.csv
+training_progress.json
+checkpoint_complete.json
+```
+
+These filenames represent artifacts recorded or specified during historical research workflows.
+
+Their exact availability and directory locations depend on the preserved experimental run.
+
+Only authorized artifacts should be publicly distributed.
+
+---
+
+## 51. Model Directory Structure
+
+The conceptual model directory structure is:
+
+```text
+models/
+│
+├── Historical model documentation
+│
+├── Historical adapter artifacts, where authorized
+│   ├── adapter_config.json
+│   └── adapter_model.safetensors
+│
+├── Historical model configurations, where available
+│
+└── README.md
+```
+
+This structure summarizes the principal model research components.
+
+Existing historical model directories and files should be preserved.
+
+The complete pretrained NLLB model does not need to be duplicated in this repository.
+
+It can be restored from its original model repository using the recorded revision.
+
+---
+
+## 52. Final Model Research Artifacts
+
+The Day 30 synthesis consolidates model-related evidence into the following artifacts.
+
+| Artifact | Purpose |
+|---|---|
+| `final_model_lineage.csv` | Historical model and adapter identity |
+| `final_model_training_summary.csv` | Recorded optimizer and epoch evidence |
+| `final_parameter_efficiency_summary.csv` | Model parameter accounting |
+| `final_translation_metric_comparison.csv` | Comparative translation metrics |
+| `final_category_generalization_findings.csv` | Category-level model performance |
+| `final_linguistic_screening_findings.csv` | Candidate linguistic failure patterns |
+| `final_statistical_evidence_summary.csv` | Statistical uncertainty |
+| `final_computational_efficiency_findings.csv` | Inference benchmarking |
+| `final_application_functional_findings.csv` | Functional system evidence |
+| `final_reproducibility_audit_status.csv` | Historical audit status |
+| `final_research_evidence_gaps.csv` | Outstanding evidence limitations |
+| `day30_experiment_summary.csv` | Consolidated final research results |
+
+Location:
+
+[Final Research Synthesis](../experiments/final_research_synthesis/)
+
+These artifacts remain authoritative for the final recovered numerical results.
+
+---
+
+## 53. Historical Reproducibility Audit
+
+The Day 29 audit framework investigates:
+
+- Model revision continuity.
+- Adapter fingerprint continuity.
+- Adapter configuration identity.
+- Tensor inventory.
+- Finite tensor values.
+- Parameter accounting.
+- Historical optimizer step sequences.
+- Training and validation history.
+- Evaluation identity preservation.
+- Historical prediction consistency.
+- Numerical metric reproduction.
+
+The initial audit encountered an incomplete Day 10 archive containing five research figures but not the required CSV files and integrity manifest.
+
+The outstanding archive issue limits the comprehensive audit verdict unless subsequently resolved.
+
+The final audit status is available in:
+
+[Final Reproducibility Audit Status](../experiments/final_research_synthesis/final_reproducibility_audit_status.csv)
+
+---
+
+## 54. Model Reproducibility Requirements
+
+Reproducing the historical model adaptation experiment may require:
+
+1. The exact pretrained model identifier.
+2. The recorded pretrained model revision.
+3. The compatible tokenizer.
+4. The authorized historical training corpus.
+5. Dataset fingerprints.
+6. Training and validation partitions.
+7. The recorded LoRA configuration.
+8. The recorded optimizer configuration.
+9. Random seed information.
+10. Training batch configuration.
+11. Training source code.
+12. Package versions.
+13. Hardware information.
+14. Historical training logs.
+15. Selected checkpoint metadata.
+16. Adapter fingerprints.
+17. Evaluation inputs and references.
+18. Documented research limitations.
+
+Restoring the historical trained adapter is distinct from independently reproducing the original training experiment.
+
+---
+
+## 55. Model Restoration and Research Recovery
+
+Historical research execution may encounter:
+
+- Runtime interruptions.
+- GPU resource limitations.
+- Missing runtime variables.
+- Dependency incompatibility.
+- Tokenizer initialization errors.
+- Missing adapter directories.
+- Missing historical configurations.
+- Incomplete checkpoints.
+- Fingerprint mismatches.
+
+### Recovery Principles
+
+- Preserve original model artifacts.
+- Restore verified historical checkpoints.
+- Verify model revision compatibility.
+- Verify adapter fingerprints.
+- Avoid unnecessary retraining.
+- Do not fabricate missing training evidence.
+- Do not force failed integrity assertions to pass.
+- Distinguish restored model state from historical runtime state.
+- Record unresolved evidence limitations.
+
+A recovered model should not be described as independently retrained unless training was genuinely repeated.
+
+---
+
+## 56. Model Evidence Classification
+
+HausaBridge distinguishes between different types of model evidence.
+
+| Classification | Interpretation |
+|---|---|
+| Pretrained model | Original externally developed model |
+| Historically trained adapter | Adapter produced by a recorded training experiment |
+| Restored model | Historical adapter loaded into a compatible base model |
+| Verified artifact | File matches the recorded reference fingerprint |
+| Numerically reproduced result | Metric recalculated from preserved evidence |
+| Independently retrained model | Training repeated through a separate execution |
+| Theoretical estimate | Calculated value rather than measured observation |
+| Planned experiment | Defined but not necessarily executed |
+| Unavailable evidence | Required artifact could not be recovered |
+
+These classifications should remain distinct in research documentation.
+
+---
+
+## 57. Model Research Contributions
+
+The HausaBridge model research investigates:
+
+- Practical multilingual transformer usage.
+- Hausa and English tokenization.
+- Contextual linguistic representations.
+- Transformer attention mechanisms.
+- Model parameter accounting.
+- Theoretical memory estimation.
+- Controlled parameter-efficient adaptation.
+- Historical checkpoint management.
+- Model and adapter restoration.
+- Comparative translation evaluation.
+- Linguistic robustness.
+- Statistical uncertainty.
+- Computational efficiency.
+- Functional translation application integration.
+- Research artifact verification.
+
+The project provides an exploratory foundation for continued low-resource language technology research.
+
+---
+
+## 58. Claims Not Established
+
+The available model research does not independently establish that:
+
+- LoRA improves every Hausa–English translation.
+- The adapted model outperforms all alternative translation models.
+- The evaluation resource represents all Hausa speakers.
+- All model outputs preserve semantic meaning.
+- The model is completely free from linguistic bias.
+- All datasets are completely leakage-free.
+- Original NLLB pretraining contamination has been excluded.
+- Every historical training permission was independently verified.
+- The historical training experiment has been independently replicated.
+- The translation application is production-ready.
+- The research constitutes a peer-reviewed publication.
+
+These limitations are preserved to maintain scientific transparency.
+
+---
+
+## 59. Model Research Limitations
+
+| Limitation | Research Implication |
+|---|---|
+| Limited pilot corpus | Restricted adaptation coverage |
+| Limited evaluation resource | Reduced statistical precision |
+| AI-assisted references | Potential reference translation errors |
+| Limited independent human validation | Incomplete linguistic assessment |
+| Limited trained adapter inventory | Training variability not fully established |
+| Unknown pretraining exposure | Potential historical contamination |
+| Automatic evaluation metrics | Incomplete semantic assessment |
+| Limited dialect coverage | Restricted linguistic generalization |
+| Hardware-specific measurements | Limited computational generalization |
+| Shared model residency | Limited isolated memory interpretation |
+| Incomplete archive coverage | Restricted historical verification |
+| Incomplete application testing | Production reliability not established |
+| Model licensing restrictions | Potential usage and distribution limitations |
+
+[Final Research Limitations](../experiments/final_research_synthesis/final_research_limitations.csv)
+
+---
+
+## 60. Responsible Model Development
+
+HausaBridge emphasizes responsible artificial intelligence research.
+
+### Model Governance
+
+- Preserve model identity.
+- Record model revisions.
+- Respect applicable model licenses.
+- Verify historical adapter fingerprints.
+- Document adaptation procedures.
+- Preserve training configurations.
+- Maintain reproducible research evidence.
+
+### Dataset Governance
+
+- Respect applicable dataset permissions.
+- Preserve protected evaluation separation.
+- Document training authorization.
+- Avoid unauthorized training data usage.
+- Protect confidential research information.
+
+### Linguistic Responsibility
+
+- Respect Hausa linguistic diversity.
+- Recognize cultural meaning.
+- Avoid unsupported translation accuracy claims.
+- Encourage native-speaker assessment.
+
+### Scientific Responsibility
+
+- Report actual experimental findings.
+- Preserve unsuccessful experimental evidence.
+- Document statistical uncertainty.
+- Distinguish planned and completed experiments.
+- Avoid fabricating missing numerical results.
+
+---
+
+## 61. Model Licensing
+
+The principal pretrained model is:
+
+`facebook/nllb-200-distilled-600M`
+
+Its model card identifies the license as:
+
+**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).**
+
+Original model documentation:
+
+https://huggingface.co/facebook/nllb-200-distilled-600M
+
+License information:
+
+https://creativecommons.org/licenses/by-nc/4.0/
+
+### Important Usage Considerations
+
+Users must review and comply with:
+
+- The original pretrained model license.
+- Applicable adapter distribution requirements.
+- Dataset licenses.
+- Training data usage permissions.
+- Third-party software licenses.
+- Applicable attribution requirements.
+
+The historical HausaBridge adapter should not be assumed to grant unrestricted commercial rights.
+
+The repository does not assert a blanket license covering every model artifact, dataset or third-party component.
+
+---
+
+## 62. Model Distribution Policy
+
+The complete pretrained model weights do not need to be duplicated in the HausaBridge repository.
+
+The preferred research restoration approach is:
+
+1. Obtain the compatible pretrained model from its original repository.
+2. Restore the recorded model revision.
+3. Obtain the authorized historical HausaBridge adapter.
+4. Verify the adapter configuration.
+5. Verify the adapter weight fingerprint.
+6. Restore the model using compatible dependencies.
+7. Run the intended research inference workflow.
+
+Only artifacts with appropriate distribution permissions should be published.
+
+Private checkpoints, optimizer states and restricted research data should remain outside the public repository unless their publication is authorized.
+
+---
+
+## 63. Future Model Research Roadmap
+
+Future HausaBridge model research may investigate:
+
+1. Larger human-validated Hausa–English training corpora.
+2. Multiple independently trained LoRA adapters.
+3. Training-seed variability.
+4. Alternative LoRA ranks.
+5. Alternative learning rates.
+6. Alternative adapter target modules.
+7. Comparative parameter-efficient adaptation methods.
+8. Improved checkpoint selection methodology.
+9. Independent protected evaluation benchmarks.
+10. Blinded native-speaker translation assessment.
+11. Hausa dialect robustness.
+12. Orthographic variation.
+13. Improved proverb and idiom translation.
+14. Alternative multilingual transformer architectures.
+15. Actual INT8 and INT4 inference.
+16. Resource-constrained hardware deployment.
+17. English-to-Hausa translation support.
+18. Bidirectional multilingual translation.
+19. Independent application deployment testing.
+20. Production security and reliability assessment.
+
+Future model development should remain grounded in authorized data and reproducible experimental methodology.
+
+---
+
+## 64. Technical References
 
 ### Transformer Architecture
 
-Vaswani, A., et al. (2017). *Attention Is All You Need.*
+Vaswani, A., et al. (2017).
+
+Attention Is All You Need.
 
 https://arxiv.org/abs/1706.03762
 
-### Multilingual Neural Machine Translation
+### No Language Left Behind
 
-NLLB Team. (2022). *No Language Left Behind: Scaling Human-Centered Machine Translation.*
+Costa-jussà, M. R., et al. (2022).
+
+No Language Left Behind: Scaling Human-Centered Machine Translation.
 
 https://arxiv.org/abs/2207.04672
 
-### Parameter-Efficient Fine-Tuning
+### M2M100
 
-Hu, E. J., et al. (2021). *LoRA: Low-Rank Adaptation of Large Language Models.*
+Fan, A., et al. (2020).
+
+Beyond English-Centric Multilingual Machine Translation.
+
+https://arxiv.org/abs/2010.11125
+
+### Low-Rank Adaptation
+
+Hu, E. J., et al. (2021).
+
+LoRA: Low-Rank Adaptation of Large Language Models.
 
 https://arxiv.org/abs/2106.09685
 
-### BLEU Evaluation
+### SentencePiece
 
-Papineni, K., Roukos, S., Ward, T., and Zhu, W. J. (2002). *BLEU: A Method for Automatic Evaluation of Machine Translation.*
+Kudo, T., and Richardson, J. (2018).
+
+SentencePiece: A Simple and Language Independent Subword Tokenizer and Detokenizer for Neural Text Processing.
+
+https://arxiv.org/abs/1808.06226
+
+### BLEU
+
+Papineni, K., Roukos, S., Ward, T., and Zhu, W. J. (2002).
+
+BLEU: A Method for Automatic Evaluation of Machine Translation.
 
 https://aclanthology.org/P02-1040/
 
-### Character-Level Evaluation
+### chrF
 
-Popović, M. (2015). *chrF: Character n-gram F-score for Automatic MT Evaluation.*
+Popović, M. (2015).
+
+chrF: Character n-gram F-score for Automatic MT Evaluation.
 
 https://aclanthology.org/W15-3049/
 
-### Semantic Sentence Embeddings
+### SacreBLEU
 
-Reimers, N., and Gurevych, I. (2019). *Sentence-BERT: Sentence Embeddings Using Siamese BERT-Networks.*
+Post, M. (2018).
 
-https://arxiv.org/abs/1908.10084
+A Call for Clarity in Reporting BLEU Scores.
 
-### Statistical Resampling
+https://aclanthology.org/W18-6319/
 
-Efron, B., and Tibshirani, R. J. (1993). *An Introduction to the Bootstrap.*
+### Model Cards
 
-### Paired Statistical Testing
+Mitchell, M., et al. (2019).
 
-Wilcoxon, F. (1945). *Individual Comparisons by Ranking Methods.*
+Model Cards for Model Reporting.
 
-### Multiple-Comparison Correction
+https://arxiv.org/abs/1810.03993
 
-Holm, S. (1979). *A Simple Sequentially Rejective Multiple Test Procedure.*
+### Technical Documentation
 
-### Technical Resources
-
-- NLLB-200 Distilled 600M: https://huggingface.co/facebook/nllb-200-distilled-600M
-- Hugging Face Transformers: https://huggingface.co/docs/transformers
-- Hugging Face PEFT: https://huggingface.co/docs/peft
-- Sentence Transformers: https://www.sbert.net/
-- SacreBLEU: https://github.com/mjpost/sacrebleu
 - PyTorch: https://pytorch.org/
-- SciPy: https://scipy.org/
+- Hugging Face Transformers: https://huggingface.co/docs/transformers/
+- Hugging Face PEFT: https://huggingface.co/docs/peft/
+- Hugging Face Accelerate: https://huggingface.co/docs/accelerate/
+- Safetensors: https://huggingface.co/docs/safetensors/
+- NLLB Model: https://huggingface.co/facebook/nllb-200-distilled-600M
+- SentencePiece: https://github.com/google/sentencepiece
+- SacreBLEU: https://github.com/mjpost/sacrebleu
+- Gradio: https://www.gradio.app/
 
 ---
 
-# 21. License
+## 65. Related Repository Documentation
 
-Original HausaBridge project code is provided under the MIT License, subject to the repository's license file.
-
-Third-party models, datasets, libraries and research resources remain governed by their respective licenses.
-
-The MIT License does not automatically extend to:
-
-- Pretrained model weights.
-- Third-party datasets.
-- Derived model artifacts.
-- Restricted research materials.
-- External copyrighted resources.
-
-Redistribution of model weights and datasets requires compliance with applicable upstream licensing and usage conditions.
+- [Main HausaBridge README](../README.md)
+- [Dataset Documentation](../data/README.md)
+- [Experimental Research Documentation](../experiments/README.md)
+- [Research Figure Documentation](../figures/README.md)
+- [Application Documentation](../app/README.md)
+- [Research Notebooks](../notebooks/)
+- [Final Research Synthesis](../experiments/final_research_synthesis/)
+- [Final Research Report](../reports/HausaBridge_Final_Research_Report.md)
 
 ---
 
-# 22. Acknowledgments
+## 66. Citation
 
-HausaBridge acknowledges the contributions of:
+If referencing the HausaBridge model research, the following citation format may be used:
 
-- Hausa-speaking communities.
-- African language technology researchers.
-- The open-source artificial intelligence community.
-- The NLLB research team.
-- Hugging Face.
-- PyTorch contributors.
-- Sentence Transformers contributors.
-- Google Colab.
-- Researchers advancing low-resource natural language processing.
-- Developers of open-source scientific computing tools.
+```bibtex
+@misc{darma2026hausabridgemodels,
+  author = {Darma},
+  title = {HausaBridge: Parameter-Efficient Adaptation
+           of Multilingual Transformer Models for
+           Low-Resource Hausa-English Neural
+           Machine Translation},
+  year = {2026},
+  note = {Independent exploratory AI research project}
+}
+```
 
-The project also acknowledges the use of AI-assisted educational, programming and research support.
+The original NLLB and LoRA research publications should also be cited when referencing their respective model architecture and adaptation methodology.
 
----
-
-# 23. Current Research Status
-
-**Current milestone:** Day 13 — Comparative Figurative Translation Evaluation.
-
-**Previous milestone:** Day 12 — Responsible Corpus Preparation and LoRA Fine-Tuning.
-
-**Current research direction:** Investigating whether parameter-efficient adaptation on ordinary Hausa sentences transfers to figurative-language translation.
-
-**Next milestone:** Day 14 — Linguistic Error Analysis and Human Evaluation.
-
-**Historical learning assessment:** 96.19%.
-
-**Project status:** Active Research and Development.
+HausaBridge is an independent exploratory research project rather than a peer-reviewed academic publication.
 
 ---
 
-## HausaBridge
+## 67. Acknowledgements
 
-*Bridging languages, preserving meaning and advancing inclusive artificial intelligence.*
+The HausaBridge model research acknowledges the contributions of:
 
-**Researcher: Darma**
+- The No Language Left Behind research team.
+- The M2M100 research team.
+- The researchers behind transformer architectures.
+- The researchers behind Low-Rank Adaptation.
+- The Hugging Face open-source community.
+- The PyTorch development community.
+- The PEFT development community.
+- The Safetensors development community.
+- The SentencePiece development community.
+- Researchers working on African and low-resource languages.
+- The Hausa-speaking community.
 
-**Research Focus: Hausa–English Neural Machine Translation | Low-Resource NLP | Semantic Evaluation | Parameter-Efficient Fine-Tuning | Responsible AI**
+AI-assisted learning and programming tools were used throughout the development of the research project.
+
+Experimental findings remain subject to the available evidence and documented verification procedures.
 
 ---
 
-*Building artificial intelligence that understands not only words, but also meaning, language and culture.*
+## 68. Final Model Research Statement
 
-## Day 14 — Human Evaluation of Pretrained and Adapted Models
+The HausaBridge model research component integrates multilingual transformer investigation, tokenization analysis, contextual representations, attention mechanisms, controlled parameter-efficient adaptation, historical checkpoint preservation, comparative translation evaluation, statistical uncertainty assessment, computational benchmarking and functional application development.
 
-Day 14 evaluates existing pretrained NLLB and LoRA-adapted translation outputs using structured human semantic annotation.
+Across the 30-day research programme, HausaBridge investigates how pretrained multilingual translation models can be adapted and evaluated for low-resource Hausa–English machine translation.
 
-No additional model parameters are updated, and no additional optimizer steps are performed.
+The project recognizes that successful model development requires more than increasing model size or obtaining favourable automatic evaluation scores.
 
-The experiment investigates linguistic error patterns, semantic preservation and the relationship between automatic evaluation metrics and human judgments.
+Dataset quality, linguistic meaning, experimental controls, model identity, computational efficiency, statistical uncertainty, reproducibility and responsible artificial intelligence development remain essential.
 
-Existing model configurations and adapter artifacts remain unchanged.
+Although larger datasets, independent human evaluation, additional training experiments and stronger external validation remain necessary, HausaBridge provides an exploratory foundation for continued research into Hausa language technologies and multilingual artificial intelligence.
 
-## Day 15 — Model Improvement Strategy
+---
 
-Day 15 consolidates experimental findings from pretrained NLLB and the Day 12 LoRA-adapted model.
+<div align="center">
 
-No additional model training, optimizer updates or adapter modifications are performed.
+### HausaBridge — Model Research
 
-The analysis investigates:
+**Developed by Darma**
 
-- Ordinary-to-figurative adaptation transfer.
-- Persistent semantic failures.
-- Newly introduced linguistic errors.
-- Human and automatic evaluation agreement.
-- Annotation consistency.
-- Evidence-informed future adaptation priorities.
+*Advancing Low-Resource Language Technologies Through Parameter-Efficient Adaptation and Responsible Artificial Intelligence.*
 
-The proposed future experimental design compares:
-
-1. Pretrained NLLB.
-2. Ordinary-language LoRA adaptation.
-3. Mixed ordinary and figurative-language LoRA adaptation.
-
-Future comparisons should use controlled training budgets, documented configurations, multiple random seeds and a common independently unseen evaluation set.
-
-The effectiveness of these proposed interventions remains unverified.
-
-Research artifacts are maintained in `experiments/research_consolidation/`.
-
-## Day 16 — Future Adaptation Corpus Development
-
-Day 16 prepares a controlled AI-assisted Hausa–English candidate corpus for future parameter-efficient model adaptation research.
-
-No additional NLLB fine-tuning, optimizer updates or adapter modifications are performed.
-
-The proposed future adaptation experiment will investigate whether combining ordinary-language and figurative-language training resources improves semantic preservation compared with ordinary-language adaptation alone.
-
-The candidate corpus contains 200 records organized into 50 original construction groups.
-
-All candidate records remain unapproved for training until genuine linguistic review, provenance assessment, permission verification and final leakage auditing are completed.
-
-Existing pretrained and Day 12 LoRA-adapted model artifacts remain unchanged.
-
-The effectiveness of future mixed-corpus adaptation has not yet been experimentally established.
-
-Add Day 17 corpus validation, linguistic quality control and training authorization safeguards
+</div>
