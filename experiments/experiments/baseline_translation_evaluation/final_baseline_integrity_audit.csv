@@ -1,0 +1,13 @@
+integrity_check,passed
+Historical archive integrity,True
+Frozen evaluation fingerprint verified,True
+Evaluation record identities preserved,True
+Original reference text preserved,True
+All eligible predictions generated,True
+Unique prediction identifiers,True
+Automatic metric values finite,True
+Model parameters frozen,True
+No additional optimizer updates,True
+No fabricated human annotations,True
+No formal benchmark approval,True
+Evaluation records excluded from training,True

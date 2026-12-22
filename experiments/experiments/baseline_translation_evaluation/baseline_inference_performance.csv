@@ -1,0 +1,2 @@
+device,precision,evaluation_records,configured_batch_size,total_generation_seconds,mean_estimated_seconds_per_record,median_estimated_seconds_per_record,translations_per_second,model_loading_included,tokenization_included,semantic_evaluation_included,independent_latency_benchmark
+cuda,FP32,53,4,4.458839199000295,0.0841290414905716,0.06743414225002198,11.886501763033527,False,False,False,False

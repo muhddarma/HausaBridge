@@ -1,0 +1,6 @@
+group_id,affirmative_id,negative_id,identical_normalized_outputs,affirmative_marker_correct,negative_marker_correct,both_markers_preserved,semantic_contrast_verified
+CON18_001,HB18_041,HB18_042,False,True,True,True,False
+CON18_002,HB18_043,HB18_044,False,True,True,True,False
+CON18_003,HB18_045,HB18_046,False,True,True,True,False
+CON18_004,HB18_047,HB18_048,False,True,True,True,False
+CON18_005,HB18_049,HB18_050,False,True,True,True,False

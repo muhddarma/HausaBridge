@@ -1,0 +1,2 @@
+model_id,model_revision,total_parameters,trainable_parameters,precision,device,additional_optimizer_steps
+facebook/nllb-200-distilled-600M,f8d333a098d19b4fd9a8b18f94170487ad3f821d,615073792,0,torch.float32,cuda,0
