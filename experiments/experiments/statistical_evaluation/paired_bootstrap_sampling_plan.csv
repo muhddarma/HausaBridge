@@ -1,0 +1,2 @@
+bootstrap_iterations,evaluation_groups,evaluation_records,sampling_with_replacement,paired_model_sampling,resampling_unit,random_seed,confidence_level,inference_scope
+10000,48,53,True,True,Evaluation group,42,0.95,Exploratory evaluation resource

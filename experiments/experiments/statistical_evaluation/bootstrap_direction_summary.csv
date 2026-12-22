@@ -1,0 +1,5 @@
+metric,positive_resamples,negative_resamples,unchanged_resamples,positive_resample_percent,negative_resample_percent,unchanged_resample_percent,bootstrap_iterations,is_p_value
+corpus_bleu,9948,52,0,99.48,0.52,0.0,10000,False
+corpus_chrf,9794,206,0,97.94,2.06,0.0,10000,False
+mean_semantic_similarity,8462,1538,0,84.61999999999999,15.379999999999999,0.0,10000,False
+normalized_exact_match_percent,9543,0,457,95.43,0.0,4.569999999999999,10000,False

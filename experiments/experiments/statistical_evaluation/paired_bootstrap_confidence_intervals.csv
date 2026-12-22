@@ -1,0 +1,5 @@
+metric,observed_change,bootstrap_mean_change,bootstrap_standard_error,confidence_level,ci_lower,ci_upper,ci_width,ci_excludes_zero,evaluation_groups,bootstrap_iterations,interval_method,limited_group_count
+corpus_bleu,8.060327683606289,8.232827970120855,3.5021323640712585,0.95,1.6554606735068118,15.416780337028557,13.761319663521746,True,48,10000,Percentile group bootstrap,False
+corpus_chrf,4.652172228811658,4.622851880208889,2.3017537110343294,0.95,0.17539205237621297,9.218343286879747,9.042951234503535,True,48,10000,Percentile group bootstrap,False
+mean_semantic_similarity,0.013029616226415075,0.01303666113433385,0.012927964179048923,0.95,-0.011857920739779957,0.03967648001999996,0.051534400759779914,False,48,10000,Percentile group bootstrap,False
+normalized_exact_match_percent,5.660377358490566,5.691741583626704,3.2020252794066963,0.95,0.0,12.5,12.5,False,48,10000,Percentile group bootstrap,False

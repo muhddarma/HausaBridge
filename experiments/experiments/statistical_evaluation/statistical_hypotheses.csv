@@ -1,0 +1,5 @@
+metric,null_hypothesis,alternative_hypothesis,test_direction,resampling_unit,significance_level,multiple_testing_family,analysis_status
+corpus_bleu,Model labels are exchangeable within evaluation groups,The models differ on this metric,Two-sided,Evaluation group,0.05,Four overall translation metrics,Exploratory
+corpus_chrf,Model labels are exchangeable within evaluation groups,The models differ on this metric,Two-sided,Evaluation group,0.05,Four overall translation metrics,Exploratory
+mean_semantic_similarity,Model labels are exchangeable within evaluation groups,The models differ on this metric,Two-sided,Evaluation group,0.05,Four overall translation metrics,Exploratory
+normalized_exact_match_percent,Model labels are exchangeable within evaluation groups,The models differ on this metric,Two-sided,Evaluation group,0.05,Four overall translation metrics,Exploratory

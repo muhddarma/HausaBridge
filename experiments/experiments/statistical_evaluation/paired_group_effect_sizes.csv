@@ -1,0 +1,5 @@
+metric,evaluation_groups,mean_group_change,median_group_change,group_change_standard_deviation,paired_cohens_dz,matched_rank_biserial,positive_groups,negative_groups,unchanged_groups,effect_size_unit,practical_importance_established
+sentence_bleu_change,48,7.507071273602072,0.0,22.040857420311163,0.3405979690556018,0.549407114624506,16,6,26,Equal-weight evaluation group,False
+sentence_chrf_change,48,3.660913003223552,0.0,14.834591951811467,0.24678218417571737,0.43448275862068964,19,10,19,Equal-weight evaluation group,False
+semantic_similarity_change,48,0.011259405312499993,0.0,0.09342474350090112,0.12051845036525459,0.09425287356321839,14,15,19,Equal-weight evaluation group,False
+exact_match_change,48,0.0625,0.0,0.24462302739504083,0.2554951619459315,1.0,3,0,45,Equal-weight evaluation group,False

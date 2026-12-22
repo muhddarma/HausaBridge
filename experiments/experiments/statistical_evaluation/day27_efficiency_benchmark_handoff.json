@@ -1,0 +1,22 @@
+{
+  "research_day": 27,
+  "model_id": "facebook/nllb-200-distilled-600M",
+  "model_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "adapter_sha256": "98391e451fed54d96df463d25d016afef0cd7b0a5be8fa108d820ea1cfcfe0f2",
+  "evaluation_input_sha256": "b2a9c9ffd45dd25d7c9f8f828efc83a8b5c459e92b9c519933f2d4ca1270b8c2",
+  "baseline_predictions_sha256": "ed4b0def1eed75fc760485d372416f43e924e72ee6e63aad5b73a4ad82adf6bf",
+  "adapted_predictions_sha256": "e5f864724bbece18a2369263bc1e1a32cd33ff0412c6d86c9e5ed127a3e4e63d",
+  "statistical_summary_sha256": "a5e452bf5f99178387deb91dc054ba78c9901876067080b1f9fee92d8c4c0fdf",
+  "statistical_evidence_sha256": "b195cb11d98e993957964559cac0c558790e12aa93f0b2f9ddec4da6c51e2898",
+  "additional_training_required": false,
+  "additional_model_inference_required": true,
+  "planned_analysis": [
+    "Pretrained versus adapted inference latency",
+    "Throughput benchmarking",
+    "Model parameter efficiency",
+    "Adapter storage overhead",
+    "Memory measurement",
+    "Warm-up and repeated timing trials"
+  ],
+  "formal_benchmark_approved": false
+}

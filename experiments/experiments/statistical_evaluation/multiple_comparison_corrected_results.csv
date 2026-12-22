@@ -1,0 +1,5 @@
+metric,observed_change,extreme_randomizations,randomization_iterations,randomization_method,raw_p_value,raw_significant,test_direction,evaluation_groups,holm_adjusted_p_value,significant_after_correction,correction_method,hypotheses_in_family
+corpus_bleu,8.060327683606289,225,10000,Monte Carlo randomization,0.0225977402259774,True,Two-sided,48,0.0903909609039096,False,Holm-Bonferroni,4
+corpus_chrf,4.652172228811658,524,10000,Monte Carlo randomization,0.0524947505249475,False,Two-sided,48,0.1574842515748425,False,Holm-Bonferroni,4
+mean_semantic_similarity,0.013029616226415075,3375,10000,Monte Carlo randomization,0.33756624337566243,False,Two-sided,48,0.49795020497950204,False,Holm-Bonferroni,4
+normalized_exact_match_percent,5.660377358490566,2489,10000,Monte Carlo randomization,0.24897510248975102,False,Two-sided,48,0.49795020497950204,False,Holm-Bonferroni,4

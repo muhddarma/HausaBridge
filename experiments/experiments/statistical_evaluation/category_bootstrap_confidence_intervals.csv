@@ -1,0 +1,9 @@
+category,metric,records,groups,observed_change,ci_lower,ci_upper,confidence_level,bootstrap_iterations,small_sample_flag,simultaneous_interval,confirmatory_inference
+cultural_context,mean_sentence_chrf_change,8,8,1.6076831669137643,-13.741690709264299,17.38043010181027,0.95,10000,False,False,False
+cultural_context,mean_semantic_similarity_change,8,8,0.012695067500000004,-0.06053242715624995,0.09927934374999998,0.95,10000,False,False,False
+figurative,mean_sentence_chrf_change,18,18,4.485715835033651,0.018934400723665267,11.415567238192676,0.95,10000,False,False,False
+figurative,mean_semantic_similarity_change,18,18,0.032301740555555535,-0.008539584625000006,0.07905388902777773,0.95,10000,False,False,False
+ordinary,mean_sentence_chrf_change,17,17,2.1903146444663832,-3.4420581223946973,7.687627741019691,0.95,10000,False,False,False
+ordinary,mean_semantic_similarity_change,17,17,-0.017215212941176474,-0.056304518235294115,0.01525654764705882,0.95,10000,False,False,False
+semantic_contrast,mean_sentence_chrf_change,10,5,8.976824966577228,1.2998897393673672,18.767055295489502,0.95,10000,False,False,False
+semantic_contrast,mean_semantic_similarity_change,10,5,0.03002364100000001,-0.01608008999999999,0.07632402,0.95,10000,False,False,False

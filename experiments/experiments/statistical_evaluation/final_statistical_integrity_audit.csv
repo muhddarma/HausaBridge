@@ -1,0 +1,18 @@
+integrity_check,passed
+Historical artifact integrity,True
+Baseline prediction fingerprint,True
+Adapted prediction fingerprint,True
+Day25 analysis fingerprint,True
+All evaluation records retained,True
+Unique evaluation identifiers,True
+Group membership accounting,True
+Observed metrics reproduced,True
+Bootstrap iteration accounting,True
+Finite bootstrap distributions,True
+Randomization iteration accounting,True
+Finite randomization distributions,True
+Valid p-value ranges,True
+Holm correction monotonicity,True
+All original prediction text preserved,True
+Evaluation training exclusion,True
+Eight verified figures,True

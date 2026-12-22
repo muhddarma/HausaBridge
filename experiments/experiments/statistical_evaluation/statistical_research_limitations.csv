@@ -1,0 +1,10 @@
+limitation,present,implication
+Small evaluation resource,True,Limited statistical precision and external validity
+Few evaluation groups,False,Potentially unstable resampling estimates
+AI-assisted reference translations,True,Automatic scores may not reflect human correctness
+Single trained adapter,True,Training-seed variability not estimated
+Independent benchmark unavailable,True,Results remain exploratory
+Human evaluation unavailable,True,Semantic improvement not independently verified
+Group exchangeability assumption,True,Randomization inference depends on this assumption
+Multiple exploratory analyses,True,Overall correction does not cover all historical analyses
+Pretraining contamination unknown,True,Unseen evaluation status cannot be guaranteed
