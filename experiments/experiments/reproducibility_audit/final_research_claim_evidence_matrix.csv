@@ -1,0 +1,15 @@
+claim,status,evidence_day,evidence
+Group-aware splitting reduced detected group leakage,Supported,10,Reproduced partition assignments
+Historical LoRA adapter identity is preserved,Supported,12,Verified adapter hashes and tensor inventory
+Historical training logs contain optimizer updates,Supported,12,Sequential recorded optimizer steps
+Evaluation records are marked as excluded from training,Supported,19,Training authorization fields
+Historical corpus BLEU and chrF are reproducible,Supported,23,Independent metric recalculation
+Saved statistical summaries are numerically reproducible,Supported,26,Confidence interval and p-value recalculation
+Historical computational summaries are reproducible,Supported,27,Latency and throughput recalculation
+Recorded application functional tests passed,Supported,28,Functional test accounting
+All datasets are completely leakage-free,Not established,29,Undetected leakage remains possible
+All training permissions independently verified,Not established,29,Recorded declarations are not independent legal verification
+LoRA improves all Hausa-English translations,Not established,29,Limited exploratory evaluation
+Automatic metrics prove semantic correctness,Not established,29,Human linguistic validation unavailable
+The translation system is production-ready,Not established,29,Deployment and security testing incomplete
+Independent model training reproduction completed,Not established,29,Training was not repeated during this audit

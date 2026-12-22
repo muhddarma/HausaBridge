@@ -1,0 +1,29 @@
+research_day,archive_candidates,unique_archive_versions,archive_sha256,recovery_status
+1,0,0,,Archive unavailable
+2,0,0,,Archive unavailable
+3,0,0,,Archive unavailable
+4,0,0,,Archive unavailable
+5,0,0,,Archive unavailable
+6,0,0,,Archive unavailable
+7,0,0,,Archive unavailable
+8,0,0,,Archive unavailable
+9,0,0,,Archive unavailable
+10,1,1,0ffbc1cd3e52388765565cdde30eb8392bf3e642aa778eb3458eb23691b9ecbd,Recovered
+11,0,0,,Archive unavailable
+12,13,1,3f9d9524f9edefc096d0ce5a201b4ea5e960078c09fc1b6d8bbc63eb5365fca1,Recovered
+13,3,1,d641fc3a534a423177c572ef57ff73f9e602349b4148daeea9b7b6a101400546,Recovered
+14,2,1,767d692a18dcf83399c5c0bf7a28e04dd6a012884c90b204a98e83655f727b1d,Recovered
+15,2,1,0d7ee20172c53d9ee9f4aadab315990642a7fc01ce0414f1821847d93b01040a,Recovered
+16,5,1,7542176ba26dbe00bbb0f7caf9dad03aa8b33dc3b845923abaf1bd2d5b94ed9c,Recovered
+17,3,1,50857e32ecc034941074561c6cefbcc23059b7cc16bcc97b62712a5ee7f84d28,Recovered
+18,2,1,36460e658ba9cef30b69c87e2bc72945d65f664a936011a97ccbda9b65d5c7dc,Recovered
+19,6,1,e926cd344424545c3d998298d0d0c76ea52fe229921a114593695364ac08a14e,Recovered
+20,7,1,531f254f34a6894a1d632a57fabb34c1543e1bf2de249641e845e851e3edb6e6,Recovered
+21,3,1,e708b57e2b511a492e06bfb2f8da44398b279be99e1db85a8ef1ed09cd0d5d84,Recovered
+22,6,1,1ba2e5552327cec5d6a9d04aa630f50f8e231ad48aabd74dcf9122ef2770c715,Recovered
+23,4,1,36147074113e8443883067d902b1dd7fb26e81dfa5fdb8e59eced36a17a6ea44,Recovered
+24,2,1,58aa86a4e6a5a0d00f3220b8ffa106ef8dc86483646ed9c03bbb1cac99eb5bb9,Recovered
+25,2,1,962555e3349469fca8793c45588b788f8a41f933a3c75fb1407367e40658b9f2,Recovered
+26,2,1,7af8c355dd0cb7caea33584deada73af071feeaea67b83362e39fa15462703db,Recovered
+27,2,1,d16958d1f5886a05d5d154c3f54b71386e1bdd29e1a174c3357db77b67a8c27a,Recovered
+28,1,1,05762528356463c6111c94d0f0a89a141f3945e034bdaab26e49142748e663ac,Recovered

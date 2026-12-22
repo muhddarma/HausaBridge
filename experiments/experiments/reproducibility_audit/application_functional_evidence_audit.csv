@@ -1,0 +1,8 @@
+test_suite,total_tests,passed_tests,failed_tests,summary_matches
+Input validation,12,12,0,True
+Model integration,20,20,0,True
+Comparison mode,3,3,0,True
+Repeatability,2,2,0,True
+Error handling,4,4,0,True
+Application handler,5,5,0,True
+Exported application logic,2,2,0,True

@@ -1,0 +1,5 @@
+metric,recalculated_lower,recalculated_upper,status
+corpus_bleu,1.6554606735068118,15.416780337028557,Verified
+corpus_chrf,0.17539205237621294,9.218343286879747,Verified
+mean_semantic_similarity,-0.011857920739779914,0.0396764800199999,Verified
+normalized_exact_match_percent,0.0,12.5,Verified

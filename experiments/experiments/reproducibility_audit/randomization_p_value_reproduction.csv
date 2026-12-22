@@ -1,0 +1,5 @@
+metric,historical_p_value,recalculated_p_value,extreme_randomizations,passed
+corpus_bleu,0.0225977402259774,0.0225977402259774,225,True
+corpus_chrf,0.0524947505249475,0.0524947505249475,524,True
+mean_semantic_similarity,0.3375662433756624,0.33756624337566243,3375,True
+normalized_exact_match_percent,0.248975102489751,0.24897510248975102,2489,True

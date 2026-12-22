@@ -1,0 +1,15 @@
+limitation,implication
+Historical archive coverage,Some early research archives may be unavailable.
+Artifact verification,"Matching hashes establish file integrity, not scientific validity."
+Training reproducibility,Original training was not independently repeated.
+Training authorization,Recorded permission fields do not independently establish legal permission.
+Evaluation size,The exploratory evaluation resource is limited.
+Reference quality,AI-assisted references require independent linguistic validation.
+Pretraining contamination,Exposure during original NLLB pretraining is unknown.
+Semantic evaluation,Embedding scores do not establish meaning preservation.
+Statistical inference,Results depend on group exchangeability and sampling assumptions.
+Training variability,Only one trained adapter is evaluated.
+Computational benchmarking,Measurements are hardware-specific.
+Application testing,Independent startup and browser end-to-end testing remain incomplete.
+Model licensing,NLLB and adapter distribution must respect applicable license terms.
+External validity,Population-level Hausa-English generalization is not established.

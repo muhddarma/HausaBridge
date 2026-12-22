@@ -1,0 +1,24 @@
+integrity_check,passed
+Essential historical archives verified,True
+Historical artifact hashes verified,True
+No detected archive lineage mismatches,True
+Research fingerprint continuity,True
+Group-aware partition isolation,True
+Pilot partition isolation,True
+Evaluation training exclusion recorded,True
+No normalized exact training-evaluation source overlap,True
+Historical model revision continuity,True
+Historical adapter identity continuity,True
+Adapter tensor values finite,True
+Training optimizer step accounting,True
+Evaluation identity preservation,True
+Translation metric reproduction,True
+Historical semantic scores preserved,True
+Confidence interval reproduction,True
+Randomization p-value reproduction,True
+Holm correction reproduction,True
+Computational summary reproduction,True
+Application test accounting,True
+Application static source audit,True
+Research limitations documented,True
+Eight verified research figures,True

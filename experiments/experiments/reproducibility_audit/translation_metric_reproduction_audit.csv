@@ -1,0 +1,5 @@
+model,metric,historical_value,recalculated_value,absolute_difference,passed
+Pretrained NLLB,corpus_bleu,35.63428017504331,35.63428017504331,0.0,True
+Pretrained NLLB,corpus_chrf,56.96941513217263,56.96941513217263,0.0,True
+Day12 LoRA,corpus_bleu,43.6946078586496,43.6946078586496,0.0,True
+Day12 LoRA,corpus_chrf,61.621587360984286,61.621587360984286,0.0,True

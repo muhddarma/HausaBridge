@@ -1,0 +1,16 @@
+research_component,assessment,verification_method
+Historical artifact hashes,Verified,SHA-256 recalculation
+Historical archive lineage,Verified,Cross-day archive fingerprints
+Dataset partition integrity,Reproduced,Partition and overlap recalculation
+Training authorization,Recorded evidence available,Historical authorization declarations
+Model and adapter identity,Verified,"Revision, hashes and tensor inspection"
+Historical optimizer updates,Recorded evidence available,Training history inspection
+Corpus BLEU and chrF,Reproduced,Metric recalculation
+Semantic similarity,Verified,Historical score preservation
+Statistical summaries,Reproduced,Recalculation from saved distributions
+Computational summaries,Reproduced,Recalculation from measured trials
+Application functional results,Verified,Historical test accounting
+Application source,Verified,Fingerprint and static inspection
+Independent training rerun,Not performed,No additional model training
+Independent inference rerun,Not performed,No additional model inference
+Independent human evaluation,Not performed,No new human annotations

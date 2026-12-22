@@ -1,0 +1,5 @@
+artifact,records,evaluation_identity_preserved
+Pretrained predictions,53,True
+Adapted predictions,53,True
+Paired predictions,53,True
+Generalization analysis,53,True

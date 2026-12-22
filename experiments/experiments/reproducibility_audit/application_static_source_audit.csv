@@ -1,0 +1,12 @@
+static_check,passed,runtime_security_verified
+Python syntax valid,True,False
+HausaBridge class available,True,False
+Translation method available,True,False
+Validation method available,True,False
+Response handler available,True,False
+Interface builder available,True,False
+Inference mode present,True,False
+Adapter disabling present,True,False
+Adapter hash verification present,True,False
+Request lock present,True,False
+Public sharing disabled in source,True,False
