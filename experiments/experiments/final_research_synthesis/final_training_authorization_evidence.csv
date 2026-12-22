@@ -1,0 +1,4 @@
+authorization_field,field_available,training_records,records_marked_confirmed,status,independently_verified
+linguistic_review_completed,True,48,48,Recorded confirmation,False
+permission_confirmed,True,48,48,Recorded confirmation,False
+training_approved,True,48,48,Recorded confirmation,False

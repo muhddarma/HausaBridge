@@ -1,0 +1,14 @@
+claim,status,source
+Group-aware splitting reduced detected group overlap,Recalculated,Day 10
+Historical LoRA training updates were recorded,Recorded evidence available,Day 12
+Model lineage is consistent across recovered configurations,Supported by configuration evidence,"Days 22, 27, 28 and 29"
+Comparative translation metrics are available,Recorded evidence available,"Days 20, 22 and 26"
+Statistical uncertainty was investigated,Recorded evidence available,Day 26
+Computational inference was benchmarked,Recorded evidence available,Day 27
+Recorded application functional checks passed,Supported by recorded tests,Day 28
+All historical research artifacts were verified,Incomplete evidence coverage,Day 30
+All datasets are completely leakage-free,Not established,Research limitations
+LoRA improves every Hausa-English translation,Not established,Research limitations
+Automatic metrics prove semantic correctness,Not established,Research limitations
+HausaBridge is production-ready,Not established,Research limitations
+Independent model training reproduction completed,Not established,Research limitations

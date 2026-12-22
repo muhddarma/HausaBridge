@@ -1,0 +1,31 @@
+research_day,research_milestone,archive_verified,verified_artifacts,experiment_summary_available,evidence_status
+1,Hausa-English translation foundations,False,0,False,Historical evidence unavailable
+2,"Tokenization, embeddings and proverb evaluation",False,0,False,Historical evidence unavailable
+3,Transformer architecture and attention,False,0,False,Historical evidence unavailable
+4,Consult original research notebook,False,0,False,Historical evidence unavailable
+5,Consult original research notebook,False,0,False,Historical evidence unavailable
+6,Consult original research notebook,False,0,False,Historical evidence unavailable
+7,Consult original research notebook,False,0,False,Historical evidence unavailable
+8,Consult original research notebook,False,0,False,Historical evidence unavailable
+9,Consult original research notebook,False,0,False,Historical evidence unavailable
+10,Dataset splitting and leakage prevention,True,28,True,Archive verified
+11,LoRA parameter-efficient adaptation preparation,False,0,False,Historical evidence unavailable
+12,Controlled pilot LoRA fine-tuning,True,32,True,Archive verified
+13,Consult original research notebook,True,26,True,Archive verified
+14,Consult original research notebook,True,31,True,Archive verified
+15,Consult original research notebook,True,31,True,Archive verified
+16,Consult original research notebook,True,34,True,Archive verified
+17,Consult original research notebook,True,26,True,Archive verified
+18,Consult original research notebook,True,23,True,Archive verified
+19,Exploratory evaluation resource preparation,True,28,True,Archive verified
+20,Pretrained NLLB baseline evaluation,True,27,True,Archive verified
+21,Protected evaluation overlap auditing,True,28,True,Archive verified
+22,Trained adapter evaluation,True,30,True,Archive verified
+23,Comparative translation evaluation,True,31,True,Archive verified
+24,Semantic robustness analysis,True,30,True,Archive verified
+25,Translation generalization and linguistic screening,True,32,True,Archive verified
+26,Statistical uncertainty and significance testing,True,32,True,Archive verified
+27,Computational efficiency benchmarking,True,36,True,Archive verified
+28,Functional translation system integration,True,29,True,Archive verified
+29,Comprehensive reproducibility audit,True,41,True,Archive verified
+30,Final research synthesis and publication,False,0,False,Current synthesis

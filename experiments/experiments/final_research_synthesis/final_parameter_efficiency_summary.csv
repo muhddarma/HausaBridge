@@ -1,0 +1,2 @@
+model_id,base_parameters,adapter_parameters,combined_parameters,adapter_parameter_percent,additional_optimizer_steps
+facebook/nllb-200-distilled-600M,615073792,1179648,616253440,0.1914225419983051,0

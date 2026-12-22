@@ -1,0 +1,3 @@
+strategy,total_records,total_groups,cross_partition_groups,affected_records,group_overlap_percent,record_overlap_percent,unique_record_ids
+Conventional random,30,10,5,15,50.0,50.0,True
+Group-aware,30,10,0,0,0.0,0.0,True

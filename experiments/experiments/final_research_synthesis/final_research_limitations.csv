@@ -1,0 +1,14 @@
+limitation,implication
+Dataset size,The pilot and exploratory evaluation datasets are limited.
+Historical evidence coverage,Unavailable or incomplete archives restrict verification.
+Reference quality,AI-assisted references require independent linguistic review.
+Training variability,Multiple independently trained adapters were not evaluated.
+Data leakage,Zero detected overlap does not prove absence of all leakage.
+Pretraining contamination,Original NLLB pretraining exposure is unknown.
+Automatic evaluation,"BLEU, chrF and embedding similarity cannot establish semantic correctness."
+Statistical assumptions,Inference depends on evaluation groups and exchangeability assumptions.
+Legal permission,Recorded authorization is not independent legal verification.
+Computational measurements,Performance results are hardware-specific.
+Application deployment,"Independent startup, security and production testing remain incomplete."
+External validity,Population-level Hausa-English generalization is not established.
+Model licensing,Distribution and usage must comply with the applicable NLLB license.

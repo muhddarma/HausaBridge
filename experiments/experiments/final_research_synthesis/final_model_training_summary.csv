@@ -1,0 +1,2 @@
+recorded_optimizer_steps,completed_epochs,minimum_validation_loss_epoch,minimum_validation_loss,training_reexecuted_today,additional_optimizer_steps
+120,5,5,0.7194189586729374,False,0

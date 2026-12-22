@@ -1,0 +1,2 @@
+evaluation_records,evaluation_groups,bootstrap_iterations,randomization_iterations,confidence_level,corrected_significant_metrics,overall_hypotheses_tested,population_generalization_established,evidence_available
+53,48,10000,10000,0.95,0,4,False,True

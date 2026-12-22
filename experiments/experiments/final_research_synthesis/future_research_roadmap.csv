@@ -1,0 +1,11 @@
+priority,research_direction,objective
+1,Expand human-validated Hausa-English parallel corpus,Improve linguistic coverage and reference reliability
+2,Develop independent protected evaluation benchmark,Reduce evaluation contamination risk
+3,Train adapters using multiple random seeds,Estimate training variability
+4,Conduct blinded human translation evaluation,"Measure adequacy, fluency and cultural meaning"
+5,Investigate Hausa dialect and orthographic variation,Improve robustness across language varieties
+6,Investigate figurative language translation,Improve proverb and idiom interpretation
+7,Compare alternative multilingual translation architectures,Establish stronger comparative baselines
+8,Investigate actual quantized inference,Measure efficiency on resource-constrained hardware
+9,Develop English-to-Hausa translation support,Extend translation direction coverage
+10,Conduct independent application deployment testing,Improve system reliability and security
