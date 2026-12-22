@@ -1691,3 +1691,5 @@ All candidate records remain unapproved for training until genuine linguistic re
 Existing pretrained and Day 12 LoRA-adapted model artifacts remain unchanged.
 
 The effectiveness of future mixed-corpus adaptation has not yet been experimentally established.
+
+Add Day 17 corpus validation, linguistic quality control and training authorization safeguards
