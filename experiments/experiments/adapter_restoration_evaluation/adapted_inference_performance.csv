@@ -1,0 +1,2 @@
+model,device,precision,evaluation_records,configured_batch_size,total_generation_seconds,mean_estimated_seconds_per_record,median_estimated_seconds_per_record,translations_per_second,model_loading_included,tokenization_included,controlled_latency_benchmark
+Day12 LoRA-adapted NLLB,cuda,FP32,53,4,7.202753311000208,0.13590100586792847,0.09445939825000949,7.35829726655461,False,False,False

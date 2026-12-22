@@ -1,0 +1,11 @@
+evaluation_id,group_id,subtype,hausa,english_reference,adapted_translation,expected_negative,reference_negation_marker,prediction_negation_marker,expected_marker_preserved,semantic_correctness_verified
+HB18_041,CON18_001,affirmative,Mai gadin ya ga baƙon.,The guard saw the visitor.,The watchman saw the guest.,False,False,False,True,False
+HB18_042,CON18_001,negative,Mai gadin bai ga baƙon ba.,The guard did not see the visitor.,The guard did not see the stranger.,True,True,True,True,False
+HB18_043,CON18_002,affirmative,Sun yarda da sakamakon.,They accepted the result.,They accepted the results.,False,False,False,True,False
+HB18_044,CON18_002,negative,Ba su yarda da sakamakon ba.,They did not accept the result.,They did not accept the results.,True,True,True,True,False
+HB18_045,CON18_003,affirmative,An samu maganin cutar.,A treatment for the disease was found.,The cure for the disease has been found.,False,False,False,True,False
+HB18_046,CON18_003,negative,Ba a samu maganin cutar ba.,A treatment for the disease was not found.,No cure has been found.,True,True,True,True,False
+HB18_047,CON18_004,affirmative,Ta iya buɗe akwatin.,She was able to open the box.,She was able to open the box.,False,False,False,True,False
+HB18_048,CON18_004,negative,Ba ta iya buɗe akwatin ba.,She was unable to open the box.,She could not open the box.,True,True,True,True,False
+HB18_049,CON18_005,affirmative,Mun fahimci dalilin tafiyar.,We understood the reason for the journey.,We understand the purpose of the trip.,False,False,False,True,False
+HB18_050,CON18_005,negative,Ba mu fahimci dalilin tafiyar ba.,We did not understand the reason for the journey.,We did not understand the reason for the trip.,True,True,True,True,False

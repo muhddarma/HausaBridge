@@ -1,0 +1,2 @@
+model,evaluation_records,corpus_bleu,corpus_chrf,mean_sentence_bleu,mean_sentence_chrf,mean_semantic_similarity,median_semantic_similarity,normalized_exact_matches,normalized_exact_match_percent,empty_translations,human_evaluation_completed,formal_benchmark_approved
+Day12 LoRA-adapted NLLB,53,43.6946078586496,61.621587360984286,44.95548151479433,61.42362972575731,0.8360730409622192,0.8613690733909607,9,16.9811320754717,0,False,False

@@ -1,0 +1,17 @@
+{
+  "research_day": 23,
+  "comparison_conditions": [
+    "Pretrained NLLB",
+    "Day12 ordinary-language LoRA"
+  ],
+  "mixed_corpus_condition_available": false,
+  "evaluation_records": 53,
+  "evaluation_input_sha256": "b2a9c9ffd45dd25d7c9f8f828efc83a8b5c459e92b9c519933f2d4ca1270b8c2",
+  "baseline_predictions_sha256": "ed4b0def1eed75fc760485d372416f43e924e72ee6e63aad5b73a4ad82adf6bf",
+  "adapted_predictions_sha256": "e5f864724bbece18a2369263bc1e1a32cd33ff0412c6d86c9e5ed127a3e4e63d",
+  "paired_predictions_sha256": "ca6c42fdb5716adcb56403ad013eac754356e14ebb7b0df069b99f8709bdc082",
+  "adapter_sha256": "98391e451fed54d96df463d25d016afef0cd7b0a5be8fa108d820ea1cfcfe0f2",
+  "additional_model_training_required": false,
+  "additional_model_inference_required": false,
+  "formal_benchmark_approved": false
+}

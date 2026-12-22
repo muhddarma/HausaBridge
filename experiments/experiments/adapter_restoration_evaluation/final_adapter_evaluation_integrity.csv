@@ -1,0 +1,16 @@
+integrity_check,passed
+Historical archive integrity,True
+Frozen evaluation fingerprint,True
+Baseline fingerprint verified,True
+Adapter fingerprint verified,True
+Adapter restoration identical,True
+Adapter weights unchanged,True
+All evaluation predictions generated,True
+Unique evaluation identifiers,True
+Paired predictions aligned,True
+Automatic metrics finite,True
+Model parameters frozen,True
+No additional optimizer updates,True
+No unauthorized mixed-corpus training,True
+Evaluation training exclusion,True
+Metric signatures consistent,True

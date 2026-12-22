@@ -1,0 +1,4 @@
+metric,records,improved,unchanged,deteriorated,mean_change,median_change
+sentence_bleu,53,17,29,7,7.5643861563502774,0.0
+sentence_chrf,53,20,22,11,4.162414131841823,0.0
+semantic_similarity,53,24,12,17,0.01302961588960611,1.5968322220061282e-09
