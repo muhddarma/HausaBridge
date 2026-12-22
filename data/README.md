@@ -638,3 +638,30 @@ The candidate corpus requires genuine linguistic review and permission verificat
 The protected 20-record figurative-language development dataset remains excluded from future training.
 
 Research artifacts are maintained in `experiments/figurative_corpus_development/`.
+
+## Day 17 — Corpus Validation and Training Authorization
+
+Day 17 introduces a responsible corpus validation pipeline for the 200 AI-assisted Hausa–English candidate records developed during Day 16.
+
+The validation methodology includes:
+
+- Structural corpus validation.
+- Linguistic diversity assessment.
+- Automated review prioritization.
+- Persistent human linguistic review.
+- Preservation of original and corrected sentence pairs.
+- Duplicate and translation conflict screening.
+- Protected dataset overlap reassessment.
+- Internal and cross-partition similarity analysis.
+- Permission verification.
+- Explicit training authorization safeguards.
+
+Human review progress is recorded using actual researcher annotations. Missing ratings are not fabricated.
+
+The original corpus and protected development dataset remain preserved.
+
+No candidate records receive automatic training approval.
+
+Private linguistic review materials and permission documentation are maintained separately.
+
+Research artifacts are maintained in `experiments/corpus_validation/`.
