@@ -1,1 +1,1 @@
-experiments/translation_generalization/
+experiments/translation_generalization
