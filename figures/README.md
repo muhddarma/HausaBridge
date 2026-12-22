@@ -428,6 +428,42 @@ Displays provisional training, validation, test, quarantine and pending partitio
 
 `day16_corpus_authorization_status.png`
 
+## Day 17 — Corpus Validation and Training Authorization
+
+### Human Review Progress
+
+`day17_human_review_progress.png`
+
+Displays actual completed and pending linguistic reviews.
+
+### Corpus Authorization Status
+
+`day17_authorization_status.png`
+
+Displays the current authorization status of candidate records.
+
+### Category-Level Readiness
+
+`day17_category_readiness.png`
+
+Compares candidate availability, human review completion, confirmed linguistic quality and training approval across corpus categories.
+
+### Protected Dataset Overlap Reassessment
+
+`day17_protected_overlap_reassessment.png`
+
+Displays maximum character-similarity scores between candidate sources and the protected development dataset.
+
+### Training Authorization Requirements
+
+`day17_training_authorization_gate.png`
+
+Displays satisfied and outstanding requirements for responsible model training.
+
+All figures are generated programmatically and exported at 300 DPI.
+
+Completion of automated validation does not establish linguistic correctness or training authorization.
+
 Distinguishes candidate corpus construction from genuine linguistic review, permission verification and training approval.
 
 All figures are generated programmatically and exported at 300 DPI.
