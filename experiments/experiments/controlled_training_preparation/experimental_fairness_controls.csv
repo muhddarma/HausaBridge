@@ -1,0 +1,14 @@
+experimental_control,status
+Identical pretrained model revision,Specified
+Identical LoRA rank and alpha,Specified
+Identical adapter initialization seed,Specified
+Equal proposed training record counts,Specified
+Equal proposed optimizer steps,Specified
+Equal proposed validation record counts,Specified
+Common validation resource,Pending construction and approval
+Comparable training token budgets,Pending corpus selection
+Matched ordinary-language control data,Pending corpus selection
+Identical exploratory evaluation resource,Verified
+Identical evaluation metric settings,Specified
+Multiple-seed replication,Not performed
+Independent human evaluation,Pending

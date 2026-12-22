@@ -1,0 +1,33 @@
+{
+  "evaluation_input_sha256": "b2a9c9ffd45dd25d7c9f8f828efc83a8b5c459e92b9c519933f2d4ca1270b8c2",
+  "evaluation_records": 53,
+  "evaluation_groups": 48,
+  "baseline_predictions_sha256": "ed4b0def1eed75fc760485d372416f43e924e72ee6e63aad5b73a4ad82adf6bf",
+  "model_id": "facebook/nllb-200-distilled-600M",
+  "model_revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "semantic_model_id": "sentence-transformers/all-MiniLM-L6-v2",
+  "semantic_model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "source_language": "hau_Latn",
+  "target_language": "eng_Latn",
+  "precision": "FP32",
+  "decoding": "greedy",
+  "num_beams": 1,
+  "do_sample": false,
+  "max_source_length": 128,
+  "max_new_tokens": 128,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "metrics": [
+    "Corpus BLEU",
+    "Corpus chrF",
+    "Sentence semantic cosine similarity",
+    "Normalized exact match",
+    "Negation marker preservation"
+  ],
+  "paired_group_bootstrap_iterations": 10000,
+  "random_seed": 42,
+  "evaluation_data_used_for_training": false,
+  "evaluation_data_used_for_checkpoint_selection": false,
+  "formal_benchmark_approved": false,
+  "independent_human_validation": false
+}

@@ -1,0 +1,4 @@
+split,records,groups,historical_training_resource
+test,6,3,False
+train,48,24,True
+validation,6,3,False

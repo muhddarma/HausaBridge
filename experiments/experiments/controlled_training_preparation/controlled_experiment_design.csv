@@ -1,0 +1,4 @@
+condition,model,adaptation,proposed_training_records,proposed_validation_records,proposed_optimizer_steps,status
+A,Pretrained NLLB,None,0,0,0,Baseline evaluated on Day20
+B,Ordinary-language LoRA,Ordinary corpus only,48,12,120,Proposed — authorization pending
+C,Mixed-corpus LoRA,Ordinary and figurative corpus,48,12,120,Proposed — authorization pending

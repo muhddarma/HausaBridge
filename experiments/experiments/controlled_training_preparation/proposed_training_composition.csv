@@ -1,0 +1,9 @@
+condition,category,proposed_records,currently_approved_records,record_shortfall
+B,ordinary,48,0,48
+B,figurative,0,0,0
+B,semantic_contrast,0,0,0
+B,cultural_context,0,0,0
+C,ordinary,20,0,20
+C,figurative,16,0,16
+C,semantic_contrast,8,0,8
+C,cultural_context,4,0,4

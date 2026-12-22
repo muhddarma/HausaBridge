@@ -1,0 +1,11 @@
+requirement,passed
+Historical artifact integrity,True
+Frozen evaluation fingerprint verified,True
+Protected source registry established,True
+Controlled hyperparameters specified,True
+New corpus linguistic review completed,False
+Sufficient approved training records,False
+Final training corpus frozen,False
+Common validation corpus approved,False
+Final semantic leakage audit completed,False
+Explicit new training authorization,False

@@ -1,0 +1,5 @@
+precision,base_weight_memory_gib,adapter_fp32_memory_mib,activation_memory_included,optimizer_memory_included,quantization_overhead_included,estimate_only
+FP32,2.2913284301757812,4.5,False,False,False,True
+FP16,1.1456642150878906,4.5,False,False,False,True
+INT8,0.5728321075439453,4.5,False,False,False,True
+INT4,0.28641605377197266,4.5,False,False,False,True
