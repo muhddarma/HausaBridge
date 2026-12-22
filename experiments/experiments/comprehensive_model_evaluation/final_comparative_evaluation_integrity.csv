@@ -1,0 +1,15 @@
+integrity_check,passed
+Historical artifact integrity,True
+Baseline prediction fingerprint verified,True
+Adapted prediction fingerprint verified,True
+Historical paired fingerprint verified,True
+Evaluation configuration consistency,True
+Corpus lexical metrics reproduced,True
+Sentence lexical metrics reproduced,True
+All evaluation records retained,True
+Unique evaluation identifiers,True
+All evaluation groups retained,True
+No fabricated human reviews,True
+No training authorization,True
+Seven verified figures available,True
+Final paired dataset fingerprint,True

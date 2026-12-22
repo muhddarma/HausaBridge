@@ -1,0 +1,15 @@
+configuration,pretrained,adapted,matches
+model_id,facebook/nllb-200-distilled-600M,facebook/nllb-200-distilled-600M,True
+model_revision,f8d333a098d19b4fd9a8b18f94170487ad3f821d,f8d333a098d19b4fd9a8b18f94170487ad3f821d,True
+source_language,hau_Latn,hau_Latn,True
+target_language,eng_Latn,eng_Latn,True
+semantic_model_id,sentence-transformers/all-MiniLM-L6-v2,sentence-transformers/all-MiniLM-L6-v2,True
+semantic_model_revision,1110a243fdf4706b3f48f1d95db1a4f5529b4d41,1110a243fdf4706b3f48f1d95db1a4f5529b4d41,True
+semantic_embedding_dimension,384,384,True
+precision,FP32,FP32,True
+num_beams,1,1,True
+do_sample,False,False,True
+max_source_length,128,128,True
+max_new_tokens,128,128,True
+bleu_signature,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,True
+chrf_signature,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,True

@@ -1,0 +1,4 @@
+metric_a,metric_b,pearson_correlation,spearman_correlation,records,human_ground_truth_available
+sentence_bleu_change,sentence_chrf_change,0.888315607059263,0.9081111444450193,53,False
+sentence_bleu_change,semantic_similarity_change,0.6485226365136293,0.6380109833969895,53,False
+sentence_chrf_change,semantic_similarity_change,0.7728158923783454,0.6986063474145792,53,False

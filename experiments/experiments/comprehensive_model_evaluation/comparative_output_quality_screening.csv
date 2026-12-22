@@ -1,0 +1,7 @@
+screening_flag,pretrained_flagged,adapted_flagged,resolved_flags,new_flags,persistent_flags,human_error_verified
+empty_translation,0,0,0,0,0,False
+short_output_flag,0,0,0,0,0,False
+long_output_flag,0,0,0,0,0,False
+repeated_trigram_flag,0,0,0,0,0,False
+source_copy_flag,0,0,0,0,0,False
+output_screening_flag,0,0,0,0,0,False
